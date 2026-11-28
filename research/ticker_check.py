@@ -48,7 +48,7 @@ def ttm(facts, tags, unit="USD"):
     es = [e for e in entries(facts, tags, unit) if "start" in e]
     if not es:
         return None, None
-    latest = max(es, key=lambda e: (e["end"], -days(e["start"], e["end"])))
+    latest = max(es, key=lambda e: (e["end"], days(e["start"], e["end"])))  # latest period, longest span (year-to-date)
     dur = days(latest["start"], latest["end"])
     if dur > 330:
         return latest["val"], latest["end"]
