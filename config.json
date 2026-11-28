@@ -95,6 +95,12 @@
    "name": "Broadcom",
    "cik": "0001730168",
    "news_query": "\"Broadcom\""
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials",
+   "cik": "0001801368",
+   "news_query": "\"MP Materials\""
   }
  ],
  "topics": [
