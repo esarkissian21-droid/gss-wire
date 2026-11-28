@@ -119,6 +119,7 @@ def main():
             addr = (sub.get("addresses") or {}).get("business") or {}
             forms = set(sub.get("filings", {}).get("recent", {}).get("form", [])[:60])
             row["name"] = sub.get("name")
+            row["cik"] = f"{cik:010d}"
             row["loc"] = addr.get("stateOrCountry")
             foreign_forms = bool(forms & {"20-F", "40-F", "6-K"})
             us_states = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR".split())
