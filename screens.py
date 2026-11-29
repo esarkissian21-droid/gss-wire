@@ -379,7 +379,11 @@ def yahoo_daily(sym, fetch):
     rets = [math.log(b / a) for a, b in zip(closes[-64:-1], closes[-63:]) if a > 0 and b > 0]
     vol = st.pstdev(rets) * math.sqrt(252) if len(rets) > 20 else None
     jump = max((closes[i] / closes[i - 5] - 1 for i in range(len(closes) - 63, len(closes)) if i >= 5), default=0)
-    return {"price": closes[-1], "ma200": st.mean(closes[-200:]),
+    # composite-v1 inputs: 12-1 momentum (12-month return skipping the latest month) and 1-year volatility
+    mom121 = (closes[-22] / closes[-253] - 1) if len(closes) >= 253 and closes[-253] > 0 else None
+    r1y = [math.log(b / a) for a, b in zip(closes[-253:-1], closes[-252:]) if a > 0 and b > 0]
+    vol1y = st.pstdev(r1y) * math.sqrt(252) if len(r1y) > 200 else None
+    return {"price": closes[-1], "ma200": st.mean(closes[-200:]), "mom12_1": mom121, "vol1y": vol1y,
             "chg52": 100 * (closes[-1] / closes[-252] - 1) if len(closes) >= 252 else None, "hist": hist,
             "vol3m": vol, "jump5d63": jump}
 

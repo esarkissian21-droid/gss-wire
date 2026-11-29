@@ -213,6 +213,31 @@ class DecisionRules20261129(unittest.TestCase):
         cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")))
         self.assertEqual(screens.pick_cap_violations(cfg["shortlist"], cfg["pickCaps"]), [])
 
+class CompositeV1(unittest.TestCase):
+    def test_spec_frozen_fields(self):
+        sp = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "strategies", "strategies.json")))
+        c = next(s for s in sp["strategies"] if s["id"] == "composite-v1")
+        self.assertEqual([k for k, _, _ in c["rank"]], ["roe", "margin", "pe", "de", "mom12_1", "vol1y"])
+        self.assertTrue(all(w == 1 for _, _, w in c["rank"]))
+        self.assertTrue(any(s["id"] == "gradeA-v1" for s in sp["strategies"]))
+
+    def test_ranking_prefers_better_on_all_factors(self):
+        import strategies_engine as se
+        spec = {"prefilters": [], "filters": [], "rank": [["roe", "desc", 1], ["mom12_1", "desc", 1], ["vol1y", "asc", 1]], "top": 1}
+        rows = {"GOOD": {"roe": 30, "mom12_1": 0.2, "vol1y": 0.2}, "BAD": {"roe": 5, "mom12_1": -0.1, "vol1y": 0.5},
+                "NODATA": {"roe": 40, "mom12_1": None, "vol1y": 0.1}}
+        self.assertEqual([p["t"] for p in se.pick(spec, rows)], ["GOOD"])
+
+    def test_price_fields(self):
+        import math as _m
+        closes = [100 * _m.exp(0.001 * i) for i in range(300)]
+        base = int(dt.datetime(2025, 1, 1, tzinfo=dt.timezone.utc).timestamp())
+        j = {"chart": {"result": [{"timestamp": [base + 86400 * i for i in range(300)],
+                                    "indicators": {"quote": [{"close": closes}]}}]}}
+        p = screens.yahoo_daily("X", lambda u: json.dumps(j).encode())
+        self.assertAlmostEqual(p["mom12_1"], closes[-22] / closes[-253] - 1)
+        self.assertLess(p["vol1y"], 0.01)
+
 
 if __name__ == "__main__":
     unittest.main()
