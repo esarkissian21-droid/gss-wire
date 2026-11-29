@@ -11,6 +11,7 @@ Outcome: gold / silver futures (Yahoo GC=F, SI=F) over the next 4, 13, 26 weeks 
 Writes research/cot_backtest.json.
 """
 import csv
+import daily_bars  # weekly bars built from daily closes
 import datetime as dt
 import io
 import json
@@ -72,9 +73,10 @@ def weekly_px(sym):
     j = None
     for host in ("query1", "query2"):
         url = (f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(sym)}?period1=1072915200"
-               f"&period2={int(time.time())}&interval=1wk")
+               f"&period2={int(time.time())}&interval=1d")
         try:
             j = json.loads(get(url, 2))["chart"]["result"][0]
+            j = daily_bars.collapse(j)
             if j.get("timestamp"):
                 break
         except Exception as e:

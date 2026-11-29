@@ -37,6 +37,8 @@ TICKERS = "https://www.sec.gov/files/company_tickers.json"
 REV = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet",
        "RevenueFromContractWithCustomerIncludingAssessedTax", "RevenuesNetOfInterestExpense"]
 NI = ["NetIncomeLoss"]
+OPI = ["OperatingIncomeLoss"]
+ONEOFF_K = 1.25  # warn when net income > 1.25x operating income (approved 2026-11-29, warning only)
 EPS = ["EarningsPerShareDiluted", "EarningsPerShareBasicAndDiluted"]
 EQUITY = ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
 DEBT_PARTS = {
@@ -119,9 +121,19 @@ def grade_a(m):
     return not why, why
 
 
+def pick_cap_violations(shortlist, caps):
+    """Sector caps for Tier A/B picks (config pickCaps). Returns a list of plain-English problems."""
+    count = {}
+    for t, v in shortlist.items():
+        if v.get("tier") in ("A", "B"):
+            count.setdefault(v.get("sector") or "unknown", []).append(t)
+    return [f"{len(ts)} {sec} picks ({', '.join(ts)}); cap is {caps[sec]}"
+            for sec, ts in sorted(count.items()) if isinstance(caps.get(sec), int) and len(ts) > caps[sec]]
+
+
 def grade_a_report(rows, prev, today):
     """Build the Grade A list and what changed since the previous list (prev = last grade_a.json or None)."""
-    keep = ("name", "price", "pe", "roe", "margin", "de", "chg52", "ma200", "mktCap", "cik", "period", "us", "loc")
+    keep = ("name", "price", "pe", "roe", "margin", "de", "chg52", "ma200", "mktCap", "cik", "period", "us", "loc", "warnings")
     now = {}
     for t, m in rows.items():
         ok, _ = grade_a(m)
@@ -242,6 +254,7 @@ def fundamentals(fr, today):
 
 def fundamentals_at(fr, y, q):
     ni, rev, eps = ttm(fr, NI, "USD", y, q), ttm(fr, REV, "USD", y, q), ttm(fr, EPS, "USD-per-shares", y, q)
+    opi = ttm(fr, OPI, "USD", y, q)
     py, pq = back(y, q, 4)
     eps_prev = ttm(fr, EPS, "USD-per-shares", py, pq)
     eps_q, eps_q_prev = quarterly(fr, EPS, "USD-per-shares", y, q), quarterly(fr, EPS, "USD-per-shares", py, pq)
@@ -275,7 +288,7 @@ def fundamentals_at(fr, y, q):
         total_debt = None if d is None else (d.get("lt", 0) + d.get("ltc", 0) + d.get("st", 0))
         m = {
             "period": f"CY{y}Q{q}",
-            "revenue": r, "netIncome": n, "epsTTM": eps.get(cik), "equity": e, "shares": shares.get(cik),
+            "revenue": r, "netIncome": n, "opIncome": opi.get(cik), "epsTTM": eps.get(cik), "equity": e, "shares": shares.get(cik),
             "roe": None if (n is None or not avg_eq) else 100 * n / avg_eq,
             "margin": None if (n is None or not r or r <= 0) else 100 * n / r,
             "de": de_ratio(total_debt, e),
@@ -300,6 +313,20 @@ def de_ratio(total_debt, equity):
     if equity is None or equity <= 0 or total_debt is None:
         return None
     return total_debt / equity
+
+
+def warnings(m):
+    """Warnings for a human look; they never fail Grade A.
+    One-off profit: net income above ONEOFF_K x operating income, or positive net income with zero/negative
+    operating income. Usually a one-time gain (asset sale, stake revaluation) inflating profit and shrinking P/E.
+    Backtest (research/oneoff_flag_backtest.py, non-blind) found no return edge, so it is not a reject rule.
+    Unknown operating income (many insurers don't report it) gives no warning."""
+    w = []
+    n, o = m.get("netIncome"), m.get("opIncome")
+    if n is not None and o is not None and n > 0 and (o <= 0 or n > ONEOFF_K * o):
+        ratio = "" if o <= 0 else f" ({n / o:.2f}x)"
+        w.append(f"one-off profit? net income above operating income{ratio}: check for one-time gains")
+    return w
 
 
 def red_flags(m):
@@ -428,6 +455,7 @@ def run(fetch_sec, fetch_px, today, always=(), sleep=time.sleep, spec=None, ledg
     for t, m in rows.items():
         m["flags"] = red_flags(m)
         m["oneOff"] = bool(m["flags"])
+        m["warnings"] = warnings(m)
         m["screens"] = {}
         for s, rules in SCREENS.items():
             c = check(m, rules)

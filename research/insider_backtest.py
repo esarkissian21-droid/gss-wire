@@ -20,6 +20,7 @@ companies drop out (survivorship; coverage % is reported). Non-blind: the rule c
 Runs on GitHub Actions (needs SEC_CONTACT). Writes research/insider_backtest.json.
 """
 import bisect
+import daily_bars  # weekly bars built from daily closes
 import csv
 import datetime as dt
 import io
@@ -127,8 +128,9 @@ def find_events(buys, rng):
 
 def yahoo_weekly(sym, fetch):
     url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?period1=1136073600&period2={int(time.time())}"
-           f"&interval=1wk&events=div%2Csplit")
+           f"&interval=1d&events=div%2Csplit")
     j = json.loads(fetch(url))["chart"]["result"][0]
+    j = daily_bars.collapse(j)
     ts = j.get("timestamp") or []
     q = j["indicators"]["quote"][0]["close"]
     adj = (j["indicators"].get("adjclose") or [{}])[0].get("adjclose") or q

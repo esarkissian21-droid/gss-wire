@@ -187,6 +187,33 @@ class StrategyTests(unittest.TestCase):
         self.assertEqual(len(res["strategies"]["q"]["picks"]), 1)  # preview still shown
 
 
+class DecisionRules20261129(unittest.TestCase):
+    def test_oneoff_warning_only(self):
+        m = {"netIncome": 200.0, "opIncome": 100.0}
+        self.assertTrue(screens.warnings(m))
+        self.assertFalse(screens.warnings({"netIncome": 110.0, "opIncome": 100.0}))
+        self.assertTrue(screens.warnings({"netIncome": 50.0, "opIncome": -5.0}))
+        self.assertFalse(screens.warnings({"netIncome": 200.0, "opIncome": None}))  # insurers: unknown, no warning
+
+    def test_warning_does_not_fail_grade_a(self):
+        m = {"screens": {"Quality": "pass"}, "pe": 15, "de": 0.2, "momentum": True, "chg52": 10,
+             "flags": [], "oneOff": False, "revenue": 1e9, "netIncome": 300.0, "opIncome": 100.0}
+        m["warnings"] = screens.warnings(m)
+        self.assertTrue(m["warnings"])
+        self.assertTrue(screens.grade_a(m)[0])
+
+    def test_pick_caps(self):
+        caps = {"insurance": 1, "housing": 1}
+        self.assertEqual(screens.pick_cap_violations({"A": {"tier": "A", "sector": "insurance"},
+                                                      "B": {"tier": "B", "sector": "insurance"},
+                                                      "C": {"tier": "watch", "sector": "insurance"}}, caps),
+                         ["2 insurance picks (A, B); cap is 1"])
+
+    def test_live_config_within_caps(self):
+        cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")))
+        self.assertEqual(screens.pick_cap_violations(cfg["shortlist"], cfg["pickCaps"]), [])
+
+
 if __name__ == "__main__":
     unittest.main()
 

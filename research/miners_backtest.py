@@ -11,6 +11,7 @@ Tests:
 Writes research/miners_backtest.json.
 """
 import datetime as dt
+import daily_bars  # weekly bars built from daily closes
 import json
 import os
 import statistics as st
@@ -23,10 +24,11 @@ UA = "Mozilla/5.0 (gss-wire research; personal use)"
 
 def weekly(sym):
     url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?period1=1072915200&period2={int(time.time())}"
-           f"&interval=1wk&events=div%2Csplit")
+           f"&interval=1d&events=div%2Csplit")
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:
         j = json.loads(r.read())["chart"]["result"][0]
+        j = daily_bars.collapse(j)
     ts = j["timestamp"]
     adj = (j["indicators"].get("adjclose") or [{}])[0].get("adjclose") or j["indicators"]["quote"][0]["close"]
     out = []
