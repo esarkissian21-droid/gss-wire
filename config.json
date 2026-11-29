@@ -206,6 +206,11 @@
       "tier": "watch",
       "sell": "not a candidate since Nov 24 (below its 200-day average). Back on the list only if the price recovers above the 200-day and China rates hold in the Q4 report (Feb 23).",
       "sector": "shipping"
+    },
+    "FSS": {
+      "tier": "B",
+      "sector": "municipal equipment",
+      "sell": "Buy only after the Q4 report if orders keep growing, price is above the 200-day and P/E is 25 or less. Sell if orders fall year over year two quarters running or operating margin drops below 15%."
     }
   },
   "watch": {
@@ -234,8 +239,7 @@
     "CTSH",
     "FSLR",
     "PYPL",
-    "AOS",
-    "FSS"
+    "AOS"
   ],
   "watch_extra_note": "Watch only (2026-11-29): Grade A near-misses, PayPal, and AOS/FSS pending deep dives. Price alerts only; not candidates."
 }
