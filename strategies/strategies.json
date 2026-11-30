@@ -319,7 +319,7 @@
   {
    "id": "gradeA-v2",
    "name": "Grade A v2 (no banks or insurers)",
-   "description": "Grade A rules version v2-2026-11-30: same as v1 but excluding banks, credit firms, insurers and holding companies/REITs, whose accounting doesn't fit ROE / margin / debt tests. Top 20 by market value. Frozen 2026-11-30; v1 keeps running for comparison.",
+   "description": "Grade A rules version v2-2026-11-30: same as v1 but excluding banks, credit firms, insurers and holding companies/REITs, whose accounting doesn't fit ROE / margin / debt tests. Top 20 by revenue (always known; market value is missing for some companies, which silently dropped A. O. Smith on day one). Frozen 2026-11-30; v1 keeps running for comparison.",
    "createdOn": "2026-11-30",
    "startDate": "2026-11-30",
    "prefilters": [
@@ -363,7 +363,7 @@
    ],
    "rank": [
     [
-     "mktCap",
+     "revenue",
      "desc",
      1
     ]
