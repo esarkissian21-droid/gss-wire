@@ -506,16 +506,16 @@ def run(cfg, state, fetch, push, ts=None, sec_contact=None, sleep=time.sleep):
             state["errors"]["watch"] = state["errors"].get("watch", 0) + 1
             if state["errors"]["watch"] == 6:
                 problems.append(f"market watch: {type(e).__name__}: {e}")
+        held_titles = set()
         for title, msg, prio, tags, click in w_pushes:
             if push_allowed(cfg, prio):
                 push(title, msg, prio, tags, click)
                 pushes.append({"title": title, "kind": "watch"})
-                log_lines.append({"id": f"watch:{stamp}:{title[:40]}", "date": stamp[:10], "kind": "watch", "asset": "WATCH",
-                                  "title": title, "priority": prio, "seenAt": stamp, "pushed": True, "note": "watch alert"})
             else:
-                log_lines.append({"id": f"watch:{stamp}:{title[:40]}", "date": stamp[:10], "kind": "watch", "asset": "WATCH",
-                                  "title": title, "priority": prio, "seenAt": stamp, "pushed": False, "held": True,
-                                  "note": "urgent-only mode: held for the Sunday digest", "url": click})
+                held_titles.add(title)
+        for l in w_logs:  # market_watch already logs each alert; mark the held ones for the digest
+            if l.get("title") in held_titles:
+                l.update(pushed=False, held=True, note="urgent-only mode: held for the Sunday digest")
         log_lines += w_logs
 
     for src in sorted(fetched_ok):
