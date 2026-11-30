@@ -133,51 +133,8 @@
 "warnings": []
 }
 },
-"previousAsOf": "2026-11-29",
-"removed": {
-"ACGL": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"ALL": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"CB": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"CINF": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"HCI": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"HIG": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"HRTG": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"KNSL": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"PGR": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"PLMR": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"SPNT": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"THG": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"TRV": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-],
-"UVE": [
-"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
-]
-},
+"previousAsOf": "2026-11-30",
+"removed": {},
 "rules": [
 "passes the Quality screen",
 "P/E above 0 and at most 25",
