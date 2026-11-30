@@ -1,5 +1,5 @@
 {
-"asOf": "2026-11-29",
+"asOf": "2026-11-30",
 "list": [
 {
 "t": "TRV",
@@ -38,42 +38,6 @@
 "note": "Grade A. Check the earnings date first; one contract is 100 shares."
 },
 {
-"t": "PGR",
-"name": "PROGRESSIVE CORP/OH/",
-"price": 239.14,
-"move3m": 11.5,
-"callPct": 4.6,
-"contractCost": 1100,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "ALL",
-"name": "ALLSTATE CORP",
-"price": 272.51,
-"move3m": 13.0,
-"callPct": 5.2,
-"contractCost": 1417,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "HIG",
-"name": "HARTFORD INSURANCE GROUP, INC.",
-"price": 139.58,
-"move3m": 10.0,
-"callPct": 4.0,
-"contractCost": 558,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "CINF",
-"name": "CINCINNATI FINANCIAL CORP",
-"price": 193.12,
-"move3m": 9.0,
-"callPct": 3.6,
-"contractCost": 695,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
 "t": "SEIC",
 "name": "SEI INVESTMENTS CO",
 "price": 104.76,
@@ -83,66 +47,12 @@
 "note": "Grade A. Check the earnings date first; one contract is 100 shares."
 },
 {
-"t": "KNSL",
-"name": "Kinsale Capital Group, Inc.",
-"price": 416.04,
-"move3m": 15.5,
-"callPct": 6.2,
-"contractCost": 2579,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "THG",
-"name": "HANOVER INSURANCE GROUP, INC.",
-"price": 246.93,
-"move3m": 10.0,
-"callPct": 4.0,
-"contractCost": 988,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
 "t": "FSS",
 "name": "FEDERAL SIGNAL CORP /DE/",
 "price": 117.81,
 "move3m": 15.5,
 "callPct": 6.2,
 "contractCost": 730,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "PLMR",
-"name": "Palomar Holdings, Inc.",
-"price": 167.57,
-"move3m": 16.0,
-"callPct": 6.4,
-"contractCost": 1072,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "HCI",
-"name": "HCI Group, Inc.",
-"price": 185.13,
-"move3m": 12.0,
-"callPct": 4.8,
-"contractCost": 889,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "UVE",
-"name": "UNIVERSAL INSURANCE HOLDINGS, INC.",
-"price": 47.66,
-"move3m": 12.0,
-"callPct": 4.8,
-"contractCost": 229,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "HRTG",
-"name": "Heritage Insurance Holdings, Inc.",
-"price": 31.36,
-"move3m": 13.5,
-"callPct": 5.4,
-"contractCost": 169,
 "note": "Grade A. Check the earnings date first; one contract is 100 shares."
 },
 {

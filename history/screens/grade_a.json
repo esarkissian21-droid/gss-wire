@@ -1,44 +1,7 @@
 {
-"added": [
-"AOS",
-"CBOE",
-"FSS",
-"G"
-],
-"asOf": "2026-11-29",
+"added": [],
+"asOf": "2026-11-30",
 "list": {
-"ACGL": {
-"chg52": 16.88,
-"cik": 947484,
-"de": 0.19,
-"loc": "BM-",
-"ma200": 98.11,
-"margin": 23.31,
-"mktCap": 35915210916.93,
-"name": "ARCH CAPITAL GROUP LTD.",
-"pe": 9.04,
-"period": "CY2026Q3",
-"price": 110.33,
-"roe": 18.74,
-"us": false,
-"warnings": []
-},
-"ALL": {
-"chg52": 27.42,
-"cik": 899051,
-"de": 0.23,
-"loc": "US-IL",
-"ma200": 234.64,
-"margin": 16.41,
-"mktCap": 67432464571.46,
-"name": "ALLSTATE CORP",
-"pe": 6.17,
-"period": "CY2026Q3",
-"price": 272.51,
-"roe": 38.52,
-"us": true,
-"warnings": []
-},
 "AMZN": {
 "chg52": 10.89,
 "cik": 1018724,
@@ -73,22 +36,6 @@
 "us": true,
 "warnings": []
 },
-"CB": {
-"chg52": 27.9,
-"cik": 896159,
-"de": 0.25,
-"loc": "CH-",
-"ma200": 339.74,
-"margin": 18.15,
-"mktCap": 145579820968.79,
-"name": "Chubb Ltd",
-"pe": 13.36,
-"period": "CY2026Q3",
-"price": 381.02,
-"roe": 15.48,
-"us": false,
-"warnings": []
-},
 "CBOE": {
 "chg52": 36.03,
 "cik": 1374310,
@@ -102,22 +49,6 @@
 "period": "CY2026Q3",
 "price": 351.12,
 "roe": 27.39,
-"us": true,
-"warnings": []
-},
-"CINF": {
-"chg52": 14.62,
-"cik": 20286,
-"de": 0.05,
-"loc": "US-OH",
-"ma200": 170.6,
-"margin": 20.07,
-"mktCap": 29645913021.32,
-"name": "CINCINNATI FINANCIAL CORP",
-"pe": 11.33,
-"period": "CY2026Q3",
-"price": 193.12,
-"roe": 16.87,
 "us": true,
 "warnings": []
 },
@@ -153,70 +84,6 @@
 "us": false,
 "warnings": []
 },
-"HCI": {
-"chg52": 4.89,
-"cik": 1400810,
-"de": 0.03,
-"loc": "US-FL",
-"ma200": 173.43,
-"margin": 35.66,
-"mktCap": 2301292219.36,
-"name": "HCI Group, Inc.",
-"pe": 7.48,
-"period": "CY2026Q3",
-"price": 185.13,
-"roe": 36.0,
-"us": true,
-"warnings": []
-},
-"HIG": {
-"chg52": 1.59,
-"cik": 874766,
-"de": 0.23,
-"loc": "US-CT",
-"ma200": 135.59,
-"margin": 15.56,
-"mktCap": 37325562442.91,
-"name": "HARTFORD INSURANCE GROUP, INC.",
-"pe": 8.46,
-"period": "CY2026Q3",
-"price": 139.58,
-"roe": 24.69,
-"us": true,
-"warnings": []
-},
-"HRTG": {
-"chg52": 9.57,
-"cik": 1598665,
-"de": 0.12,
-"loc": "US-FL",
-"ma200": 29.33,
-"margin": 25.07,
-"mktCap": 929272583.85,
-"name": "Heritage Insurance Holdings, Inc.",
-"pe": 4.41,
-"period": "CY2026Q3",
-"price": 31.36,
-"roe": 41.68,
-"us": true,
-"warnings": []
-},
-"KNSL": {
-"chg52": 9.12,
-"cik": 1669162,
-"de": 0.12,
-"loc": "US-VA",
-"ma200": 350.89,
-"margin": 26.89,
-"mktCap": 9365037710.15,
-"name": "Kinsale Capital Group, Inc.",
-"pe": 18.14,
-"period": "CY2026Q3",
-"price": 416.04,
-"roe": 27.76,
-"us": true,
-"warnings": []
-},
 "NUTX": {
 "chg52": 50.4,
 "cik": 1479681,
@@ -230,38 +97,6 @@
 "period": "CY2026Q3",
 "price": 169.65,
 "roe": 43.76,
-"us": true,
-"warnings": []
-},
-"PGR": {
-"chg52": 4.36,
-"cik": 80661,
-"de": 0.24,
-"loc": "US-OH",
-"ma200": 211.9,
-"margin": 12.67,
-"mktCap": 138548670175.89,
-"name": "PROGRESSIVE CORP/OH/",
-"pe": 12.05,
-"period": "CY2026Q3",
-"price": 239.14,
-"roe": 33.24,
-"us": true,
-"warnings": []
-},
-"PLMR": {
-"chg52": 35.19,
-"cik": 1761312,
-"de": 0.3,
-"loc": "US-CA",
-"ma200": 129.3,
-"margin": 17.6,
-"mktCap": 4406244796.52,
-"name": "Palomar Holdings, Inc.",
-"pe": 21.0,
-"period": "CY2026Q3",
-"price": 167.57,
-"roe": 23.3,
 "us": true,
 "warnings": []
 },
@@ -281,22 +116,6 @@
 "us": true,
 "warnings": []
 },
-"SPNT": {
-"chg52": 28.95,
-"cik": 1576018,
-"de": 0.3,
-"loc": "BM-",
-"ma200": 23.63,
-"margin": 14.94,
-"mktCap": 3104715273.07,
-"name": "SiriusPoint Ltd",
-"pe": 6.65,
-"period": "CY2026Q3",
-"price": 26.99,
-"roe": 22.62,
-"us": false,
-"warnings": []
-},
 "SSD": {
 "chg52": 19.8,
 "cik": 920371,
@@ -312,58 +131,53 @@
 "roe": 18.33,
 "us": true,
 "warnings": []
-},
-"THG": {
-"chg52": 32.91,
-"cik": 944695,
-"de": 0.25,
-"loc": "US-MA",
-"ma200": 207.24,
-"margin": 10.97,
-"mktCap": 8487820200.15,
-"name": "HANOVER INSURANCE GROUP, INC.",
-"pe": 11.81,
-"period": "CY2026Q3",
-"price": 246.93,
-"roe": 21.83,
-"us": true,
-"warnings": []
-},
-"TRV": {
-"chg52": 38.29,
-"cik": 86312,
-"de": 0.34,
-"loc": "US-NY",
-"ma200": 340.73,
-"margin": 17.03,
-"mktCap": 83472599420.88,
-"name": "TRAVELERS COMPANIES, INC.",
-"pe": 10.71,
-"period": "CY2026Q3",
-"price": 407.29,
-"roe": 27.5,
-"us": true,
-"warnings": []
-},
-"UVE": {
-"chg52": 42.91,
-"cik": 891166,
-"de": 0.15,
-"loc": "US-FL",
-"ma200": 40.6,
-"margin": 13.94,
-"mktCap": 1318762013.74,
-"name": "UNIVERSAL INSURANCE HOLDINGS, INC.",
-"pe": 5.96,
-"period": "CY2026Q3",
-"price": 47.66,
-"roe": 40.76,
-"us": true,
-"warnings": []
 }
 },
-"previousAsOf": "2026-11-24",
-"removed": {},
+"previousAsOf": "2026-11-29",
+"removed": {
+"ACGL": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"ALL": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"CB": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"CINF": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"HCI": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"HIG": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"HRTG": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"KNSL": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"PGR": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"PLMR": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"SPNT": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"THG": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"TRV": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+],
+"UVE": [
+"financial company (Fire, Marine & Casualty Insurance): accounting doesn't fit these tests"
+]
+},
 "rules": [
 "passes the Quality screen",
 "P/E above 0 and at most 25",
@@ -371,7 +185,8 @@
 "price above its 200-day average and up over 52 weeks",
 "up no more than 60% over 52 weeks",
 "no red flags (one-off profits)",
-"TTM revenue at least $500M"
+"TTM revenue at least $500M",
+"not a bank, credit firm, insurer or holding company/REIT (their accounting doesn't fit these tests)"
 ],
-"version": "v1-2026-11-22"
+"version": "v2-2026-11-30"
 }
