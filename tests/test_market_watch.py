@@ -194,8 +194,11 @@ class GradeATests(unittest.TestCase):
     def test_rules(self):
         import screens
         good = {"screens": {"Quality": "pass"}, "pe": 12, "de": 0.2, "momentum": True, "chg52": 20,
-                "flags": [], "oneOff": False, "revenue": 1e9}
+                "flags": [], "oneOff": False, "revenue": 1e9, "sic": "3490"}
         self.assertEqual(screens.grade_a(good), (True, []))
+        self.assertFalse(screens.grade_a(dict(good, sic="6331"))[0])  # insurer: excluded in v2
+        self.assertTrue(screens.grade_a(dict(good, sic="6200"))[0])   # exchanges/brokers stay
+        self.assertIn("industry unknown", screens.grade_a(dict(good, sic=None))[1])
         self.assertFalse(screens.grade_a(dict(good, pe=25.4))[0])
         self.assertIn("up 96% in a year (chasing)", screens.grade_a(dict(good, chg52=96))[1])
         self.assertIn("debt/equity unknown", screens.grade_a(dict(good, de=None))[1])

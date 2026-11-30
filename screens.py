@@ -63,10 +63,16 @@ SCREENS = {
 MIN_REVENUE = 500e6  # skip micro-caps: TTM revenue of at least $500M
 
 # Grade A (frozen 2026-11-22): passes Quality, sensibly priced, trend up but not chased, no one-off profits.
-GRADE_A_VERSION = "v1-2026-11-22"
+GRADE_A_VERSION = "v2-2026-11-30"
+# v2 (decided 2026-11-30 after an outside review): banks, credit firms, insurers and holding companies/REITs are
+# excluded. Their balance sheets don't fit the ROE / net margin / debt-to-equity tests (an insurer's policy reserves
+# and a bank's deposits are liabilities that don't count as debt), so they looked like low-debt, high-return firms:
+# 14 of 18 v1 names were insurers. Brokers, exchanges and asset managers (SIC 62xx) stay in.
+FINANCIAL_SIC2 = {"60", "61", "63", "64", "67"}
 GRADE_A_RULES = ["passes the Quality screen", "P/E above 0 and at most 25", "debt/equity known and under 0.5",
                  "price above its 200-day average and up over 52 weeks", "up no more than 60% over 52 weeks",
-                 "no red flags (one-off profits)", "TTM revenue at least $500M"]
+                 "no red flags (one-off profits)", "TTM revenue at least $500M",
+                 "not a bank, credit firm, insurer or holding company/REIT (their accounting doesn't fit these tests)"]
 
 
 
@@ -118,6 +124,11 @@ def grade_a(m):
         why.append("red flags: " + ", ".join(m.get("flags") or ["one-off"]))
     if (m.get("revenue") or 0) < MIN_REVENUE:
         why.append("revenue under $500M")
+    sic = str(m.get("sic") or "")
+    if len(sic) < 2:
+        why.append("industry unknown")
+    elif sic[:2] in FINANCIAL_SIC2:
+        why.append(f"financial company ({m.get('industry') or 'SIC ' + sic}): accounting doesn't fit these tests")
     return not why, why
 
 
@@ -373,6 +384,11 @@ def yahoo_daily(sym, fetch):
     for t, c in zip(ts, raw):
         if c is not None:
             hist[dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()] = c
+    adj_raw = ((j["indicators"].get("adjclose") or [{}])[0] or {}).get("adjclose") or []
+    adj_hist = {}
+    for t, c in zip(ts, adj_raw):
+        if c is not None:
+            adj_hist[dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()] = c
     closes = [c for c in raw if c is not None]
     if len(closes) < 210:
         return None
@@ -385,6 +401,7 @@ def yahoo_daily(sym, fetch):
     vol1y = st.pstdev(r1y) * math.sqrt(252) if len(r1y) > 200 else None
     return {"price": closes[-1], "ma200": st.mean(closes[-200:]), "mom12_1": mom121, "vol1y": vol1y,
             "chg52": 100 * (closes[-1] / closes[-252] - 1) if len(closes) >= 252 else None, "hist": hist,
+            "adjHist": adj_hist,
             "vol3m": vol, "jump5d63": jump}
 
 
@@ -429,7 +446,8 @@ def run(fetch_sec, fetch_px, today, always=(), sleep=time.sleep, spec=None, ledg
     spy_hist = {}
     try:
         spy = yahoo_daily("SPY", fetch_px)
-        spy_hist = spy["hist"] if spy else {}
+        # total return (dividends reinvested) for strategy scoring: Yahoo adjusted closes (decided 2026-11-30)
+        spy_hist = (spy.get("adjHist") or spy["hist"]) if spy else {}
     except Exception as e:
         px_fail.append(f"SPY: {type(e).__name__}")
     for t in sorted(need_px):
@@ -440,7 +458,8 @@ def run(fetch_sec, fetch_px, today, always=(), sleep=time.sleep, spec=None, ledg
         sleep(0.3)
         if not p:
             continue
-        histories[t] = p.pop("hist")
+        raw_hist, adj_hist = p.pop("hist"), p.pop("adjHist", None)
+        histories[t] = adj_hist or raw_hist
         if t not in rows:  # past strategy pick no longer in the universe: price only, for scoring
             continue
         m = rows[t]
@@ -469,6 +488,19 @@ def run(fetch_sec, fetch_px, today, always=(), sleep=time.sleep, spec=None, ledg
                 results[s].append(t)
     for s in results:
         results[s].sort(key=lambda t: (not rows[t].get("momentum"), -(rows[t].get("mktCap") or 0)))
+    # Grade A v2 needs each candidate's industry code (SEC submissions JSON, one call each, only near-passes)
+    for t, m in rows.items():
+        if m.get("sic") or not m.get("cik"):
+            continue
+        if grade_a(m)[1] == ["industry unknown"]:
+            try:
+                sub = json.loads(fetch_sec(f"https://data.sec.gov/submissions/CIK{int(m['cik']):010d}.json"))
+                m["sic"], m["industry"] = sub.get("sic"), sub.get("sicDescription")
+            except Exception:
+                pass
+            sleep(0.15)
+    for m in rows.values():
+        m["gradeA"] = grade_a(m)[0]
     strat_out, new_entries, scored = {}, [], 0
     if spec:
         # industry codes for the top of each capped strategy's ranking (SEC submissions JSON, one call each)

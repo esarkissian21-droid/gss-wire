@@ -145,14 +145,23 @@ def log_and_score(spec, rows, today, histories, spy_hist, ledger):
             spy1 = price_on(spy_hist if bench == "SPY" else histories.get(bench, {}), d1)
             if not spy1 or not e.get("spyAt"):
                 continue
-            ex = []
+            # Total return (decided 2026-11-30): histories are adjusted closes, which Yahoo rescales after each
+            # dividend, so entry prices are re-read from the same history as the exit price. The logged px is kept
+            # for audit and used only if the history no longer reaches back to the entry date.
+            spy0 = price_on(spy_hist if bench == "SPY" else histories.get(bench, {}), d0) or e["spyAt"]
+            ex, missing = [], 0
             for p in e["picks"]:
-                p1 = price_on(histories.get(p["t"], {}), d1)
-                if p1 and p.get("px"):
-                    ex.append((p1 / p["px"]) / (spy1 / e["spyAt"]) - 1)
+                h = histories.get(p["t"], {})
+                p1 = price_on(h, d1)
+                p0 = price_on(h, d0) or p.get("px")
+                if p1 and p0:
+                    ex.append((p1 / p0) / (spy1 / spy0) - 1)
+                else:
+                    missing += 1
             if not ex:
                 continue
-            e["out"][k] = {"meanExcess": round(sum(ex) / len(ex), 4), "beat": sum(1 for x in ex if x > 0), "n": len(ex)}
+            e["out"][k] = {"meanExcess": round(sum(ex) / len(ex), 4), "beat": sum(1 for x in ex if x > 0), "n": len(ex),
+                           "missing": missing, "basis": "total return"}
             scored += 1
     return ledger, new, scored
 

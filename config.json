@@ -241,5 +241,12 @@
     "PYPL",
     "AOS"
   ],
-  "watch_extra_note": "Watch only (2026-11-29): Grade A near-misses, PayPal, and AOS/FSS pending deep dives. Price alerts only; not candidates."
+  "watch_extra_note": "Watch only (2026-11-29): Grade A near-misses, PayPal, and AOS/FSS pending deep dives. Price alerts only; not candidates.",
+  "push_policy": {
+    "mode": "urgent",
+    "min_priority": 5,
+    "holdings": [],
+    "note": "Decided 2026-11-30: push only urgent items (priority 5: urgent 8-K items, Fed rate decisions) or items about something held; everything else waits for the Sunday digest. Add tickers to holdings once bought."
+  },
+  "shortlist_note": "Decided 2026-11-30: stock picks are PAPER ONLY. Real money goes to the index fund until a multi-year forward-test rule says otherwise."
 }

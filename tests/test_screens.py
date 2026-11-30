@@ -197,7 +197,7 @@ class DecisionRules20261129(unittest.TestCase):
 
     def test_warning_does_not_fail_grade_a(self):
         m = {"screens": {"Quality": "pass"}, "pe": 15, "de": 0.2, "momentum": True, "chg52": 10,
-             "flags": [], "oneOff": False, "revenue": 1e9, "netIncome": 300.0, "opIncome": 100.0}
+             "flags": [], "oneOff": False, "revenue": 1e9, "netIncome": 300.0, "opIncome": 100.0, "sic": "3490"}
         m["warnings"] = screens.warnings(m)
         self.assertTrue(m["warnings"])
         self.assertTrue(screens.grade_a(m)[0])
@@ -237,6 +237,23 @@ class CompositeV1(unittest.TestCase):
         p = screens.yahoo_daily("X", lambda u: json.dumps(j).encode())
         self.assertAlmostEqual(p["mom12_1"], closes[-22] / closes[-253] - 1)
         self.assertLess(p["vol1y"], 0.01)
+
+class TotalReturnScoring(unittest.TestCase):
+    def test_entry_reread_from_adjusted_history(self):
+        import strategies_engine as se
+        d0, d1 = dt.date(2026, 1, 5), dt.date(2026, 4, 6)
+        spec = {"strategies": [{"id": "x", "startDate": "2026-01-01", "horizonsWeeks": [13], "prefilters": [],
+                                "filters": [], "rank": [], "top": 1}]}
+        # logged px 100 (pre-dividend scale); history later rescaled so entry reads 98 -> return measured on one scale
+        ledger = [{"strategy": "x", "date": d0.isoformat(), "bench": "SPY", "spyAt": 500, "out": {},
+                   "picks": [{"t": "A", "px": 100.0}, {"t": "GONE", "px": 50.0}]}]
+        hist = {"A": {d0.isoformat(): 98.0, d1.isoformat(): 107.8}}
+        spy = {d0.isoformat(): 490.0, d1.isoformat(): 490.0}
+        led, _, scored = se.log_and_score(spec, {}, d1, hist, spy, ledger)
+        out = led[0]["out"]["13"]
+        self.assertAlmostEqual(out["meanExcess"], 0.1, places=4)
+        self.assertEqual(out["missing"], 1)
+        self.assertEqual(out["basis"], "total return")
 
 
 if __name__ == "__main__":

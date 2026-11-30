@@ -36,6 +36,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(HERE, "config.json")
 STATE_PATH = os.path.join(HERE, "state.json")
 LOG_PATH = os.path.join(HERE, "wire_log.jsonl")
+QUEUE_PATH = os.path.join(HERE, "digest_queue.jsonl")  # pushed + held-for-digest items, kept 21 days
+QUEUE_DAYS = 21
+
+
+def push_allowed(cfg, prio, asset=None):
+    """push_policy (decided 2026-11-30): mode 'urgent' pushes only priority >= min_priority (5: urgent 8-K items,
+    Fed rate decisions) or items about something held (holdings list); everything else waits for the Sunday digest.
+    Mode 'all' (or no policy) keeps the old behaviour."""
+    pol = (cfg or {}).get("push_policy") or {}
+    if pol.get("mode") != "urgent":
+        return True
+    return int(prio) >= int(pol.get("min_priority", 5)) or (asset is not None and asset in set(pol.get("holdings", [])))
 LOG_KEEP = 1500
 SEEN_DAYS = 45
 GENERIC_UA = "gss-wire/1.0 (personal news monitor; +https://github.com)"
@@ -447,6 +459,9 @@ def run(cfg, state, fetch, push, ts=None, sec_contact=None, sleep=time.sleep):
                     reason = "same story already sent"
                 elif state["news_count"].get(a, 0) >= per_day or run_count.get(a, 0) >= per_run:
                     reason = "news limit reached: logged only"
+            if not reason and not push_allowed(cfg, it["priority"], it.get("asset")):
+                reason = "urgent-only mode: held for the Sunday digest"
+                it["_held"] = True
             if not reason:
                 tag = {"filing": ["page_facing_up"], "fed": ["bank"], "news": ["newspaper"], "insider": ["moneybag"]}[it["kind"]]
                 if it["priority"] >= 5:
@@ -461,6 +476,8 @@ def run(cfg, state, fetch, push, ts=None, sec_contact=None, sleep=time.sleep):
                 recent.append((words, stamp))
         entry = {k: it.get(k) for k in ("id", "date", "kind", "asset", "source", "title", "url", "priority", "form", "items")}
         entry.update(seenAt=stamp, pushed=pushed, note=reason)
+        if it.get("_held"):
+            entry["held"] = True
         log_lines.append({k: v for k, v in entry.items() if v not in (None, [], "")})
 
     # Price snapshot for the analyzer (every pass, day and night)
@@ -490,8 +507,15 @@ def run(cfg, state, fetch, push, ts=None, sec_contact=None, sleep=time.sleep):
             if state["errors"]["watch"] == 6:
                 problems.append(f"market watch: {type(e).__name__}: {e}")
         for title, msg, prio, tags, click in w_pushes:
-            push(title, msg, prio, tags, click)
-            pushes.append({"title": title, "kind": "watch"})
+            if push_allowed(cfg, prio):
+                push(title, msg, prio, tags, click)
+                pushes.append({"title": title, "kind": "watch"})
+                log_lines.append({"id": f"watch:{stamp}:{title[:40]}", "date": stamp[:10], "kind": "watch", "asset": "WATCH",
+                                  "title": title, "priority": prio, "seenAt": stamp, "pushed": True, "note": "watch alert"})
+            else:
+                log_lines.append({"id": f"watch:{stamp}:{title[:40]}", "date": stamp[:10], "kind": "watch", "asset": "WATCH",
+                                  "title": title, "priority": prio, "seenAt": stamp, "pushed": False, "held": True,
+                                  "note": "urgent-only mode: held for the Sunday digest", "url": click})
         log_lines += w_logs
 
     for src in sorted(fetched_ok):
@@ -512,6 +536,25 @@ def run(cfg, state, fetch, push, ts=None, sec_contact=None, sleep=time.sleep):
     state["lastRun"] = stamp
     state["lastCounts"] = {"checked": len(collected), "new": len(log_lines), "pushed": len(pushes)}
     return state, log_lines, pushes
+
+
+def append_queue(lines, now=None):
+    """Digest queue: every pushed or held item, trimmed to QUEUE_DAYS (the main log keeps only LOG_KEEP lines)."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    cut = (now - dt.timedelta(days=QUEUE_DAYS)).isoformat()
+    keep = []
+    if os.path.exists(QUEUE_PATH):
+        with open(QUEUE_PATH, encoding="utf-8") as f:
+            for line in f:
+                try:
+                    l = json.loads(line)
+                except ValueError:
+                    continue
+                if l.get("seenAt", "") >= cut:
+                    keep.append(l)
+    keep += [l for l in lines if l.get("pushed") or l.get("held")]
+    with open(QUEUE_PATH, "w", encoding="utf-8") as f:
+        f.write("".join(json.dumps(l, ensure_ascii=False, sort_keys=True) + "\n" for l in keep))
 
 
 def append_log(lines):
@@ -557,6 +600,7 @@ def main():
 
     state, lines, pushes = run(cfg, state, fetch, push, sec_contact=sec_contact)
     append_log(lines)
+    append_queue(lines)
     save_json(STATE_PATH, state)
     print(json.dumps(state.get("lastCounts", {})), "errors:", {k: v for k, v in state["errors"].items() if v})
     return 0

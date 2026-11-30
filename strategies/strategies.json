@@ -315,6 +315,79 @@
     26,
     52
    ]
+  },
+  {
+   "id": "gradeA-v2",
+   "name": "Grade A v2 (no banks or insurers)",
+   "description": "Grade A rules version v2-2026-11-30: same as v1 but excluding banks, credit firms, insurers and holding companies/REITs, whose accounting doesn't fit ROE / margin / debt tests. Top 20 by market value. Frozen 2026-11-30; v1 keeps running for comparison.",
+   "createdOn": "2026-11-30",
+   "startDate": "2026-11-30",
+   "prefilters": [
+    [
+     "revenue",
+     ">=",
+     500000000.0
+    ],
+    [
+     "roe",
+     ">",
+     15
+    ],
+    [
+     "margin",
+     ">",
+     10
+    ],
+    [
+     "eps5y",
+     ">",
+     10
+    ],
+    [
+     "de",
+     "<",
+     0.5
+    ],
+    [
+     "us",
+     "==",
+     true
+    ]
+   ],
+   "filters": [
+    [
+     "gradeA",
+     "==",
+     true
+    ]
+   ],
+   "rank": [
+    [
+     "mktCap",
+     "desc",
+     1
+    ]
+   ],
+   "top": 20,
+   "horizonsWeeks": [
+    13,
+    26,
+    52
+   ]
   }
- ]
+ ],
+ "protocol": {
+  "writtenOn": "2026-11-30",
+  "source": "Changes after an outside review (Grok), approved by the user 2026-11-30, before any outcome was scored.",
+  "rules": [
+   "Scoring is total return (Yahoo adjusted closes, dividends reinvested) for picks and benchmark alike, from 2026-11-30. Entries logged 2026-11-29 are scored the same way.",
+   "Every logged pick is held for the full horizon: no swaps, no mid-period removal; a pick that leaves the screen keeps being priced. Picks with no price at the horizon are counted in 'missing', never silently dropped.",
+   "Results are for learning only. A pass extends the test by another year; it never raises the real-money weight. Real money in stock picks needs a separately written multi-year rule, approved by the user.",
+   "A fail stays on the record. A revised version may be tested as a new id with its own start date, but cannot use real money until it passes its own full test.",
+   "If price sources disagree, the week is recorded blank rather than guessed.",
+   "Also report turnover, worst drawdown and how many picks are financials or energy, since those are what this sample size can support.",
+   "Composite-v1's six factors are not six independent votes: ROE, margin, low P/E and low debt are largely one quality/value cluster; momentum and low volatility are the other two. Describe a result that way.",
+   "Statistical power: a 20-stock portfolio's yearly tracking error is several percentage points, so 52 weeks cannot tell a 1-point edge from luck. Treat every pass as provisional."
+  ]
+ }
 }

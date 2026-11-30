@@ -9,6 +9,8 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import wire  # noqa: E402
 
 CFG = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json")))
+REAL_POLICY = CFG.get("push_policy")
+CFG["push_policy"] = {"mode": "all"}  # these tests check push mechanics; the urgent-only policy has its own test
 CFG["watch"] = {"enabled": False}  # the market watch has its own tests (test_market_watch.py)
 UTC = dt.timezone.utc
 
@@ -218,6 +220,18 @@ class WireTests(unittest.TestCase):
         json.dumps(lines)  # serializable
         self.assertTrue(all("seenAt" in l and "id" in l for l in lines))
         json.dumps(state)
+
+class PushPolicyTests(unittest.TestCase):
+    def test_urgent_only(self):
+        pol = {"push_policy": {"mode": "urgent", "min_priority": 5, "holdings": ["SLV"]}}
+        self.assertTrue(wire.push_allowed(pol, 5))
+        self.assertFalse(wire.push_allowed(pol, 4))
+        self.assertTrue(wire.push_allowed(pol, 3, "SLV"))
+        self.assertTrue(wire.push_allowed({"push_policy": {"mode": "all"}}, 1))
+        self.assertTrue(wire.push_allowed({}, 1))
+
+    def test_live_config_is_urgent_only(self):
+        self.assertEqual((REAL_POLICY or {}).get("mode"), "urgent")
 
 
 if __name__ == "__main__":

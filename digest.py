@@ -268,7 +268,7 @@ def wire_week(log_path, since):
                     l = json.loads(line)
                 except ValueError:
                     continue
-                if l.get("pushed") and l.get("seenAt", "") >= since:
+                if (l.get("pushed") or l.get("held")) and l.get("seenAt", "") >= since:
                     pushed.append(l)
     return pushed
 
@@ -321,8 +321,11 @@ def build_digest(cfg, prices, today, ledger, wire_pushed, failed):
         for l in wire_pushed:
             kinds[l.get("kind", "other")] = kinds.get(l.get("kind", "other"), 0) + 1
         names = {"filing": "filings", "insider": "insider buys", "news": "headlines", "fed": "Fed"}
-        lines.append("Wire alerts this week: " + ", ".join(f"{n} {names.get(k, k)}" for k, n in kinds.items()))
-        for l in sorted(wire_pushed, key=lambda x: -x.get("priority", 0))[:3]:
+        names["watch"] = "price/watch alerts"
+        held = sum(1 for l in wire_pushed if l.get("held"))
+        lines.append("Wire items this week: " + ", ".join(f"{n} {names.get(k, k)}" for k, n in kinds.items())
+                     + (f" ({held} held for this digest, not pushed)" if held else ""))
+        for l in sorted(wire_pushed, key=lambda x: -x.get("priority", 0))[:8]:
             lines.append(f"  • {l.get('asset')}: {l.get('title', '')[:110]}")
     else:
         lines.append("Wire alerts this week: none")
@@ -382,7 +385,7 @@ def main():
     fstate.update(rulesHash=rhash, lastRun=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                   lastNew=len(new), lastScored=scored_now)
     since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).isoformat(timespec="seconds")
-    msg = build_digest(cfg, prices, today, ledger, wire_week(wire.LOG_PATH, since), failed)
+    msg = build_digest(cfg, prices, today, ledger, wire_week(wire.QUEUE_PATH if os.path.exists(wire.QUEUE_PATH) else wire.LOG_PATH, since), failed)
     print(msg)
     print(f"\nforward: +{len(new)} signals, {scored_now} outcomes filled, rules {rhash}; failed: {failed}")
     if os.environ.get("DRY_RUN") == "1":
