@@ -1,0 +1,162 @@
+[
+ {
+  "label": "Weekly 2012-01-06 to 2026-11-21",
+  "bars": 777,
+  "playbookTrades": 11,
+  "fixed": {
+   "real": 1.617,
+   "shuffledMedian": 1.209,
+   "shuffledP5": 0.994,
+   "shuffledP95": 1.823,
+   "shuffledBeatGold": 0.928,
+   "p": 0.1259
+  },
+  "selected": {
+   "realBest": 1.907,
+   "realBestLines": {
+    "buy": [
+     87.0,
+     90.0,
+     93.0
+    ],
+    "sell": [
+     78.0,
+     69.0,
+     60.0
+    ]
+   },
+   "shuffledMedianBest": 1.563,
+   "shuffledP95Best": 2.381,
+   "p": 0.1988,
+   "gridSize": 190
+  }
+ },
+ {
+  "label": "Monthly 1972-01 to 2026-10",
+  "bars": 658,
+  "playbookTrades": 14,
+  "fixed": {
+   "real": 2.369,
+   "shuffledMedian": 1.534,
+   "shuffledP5": 1.0,
+   "shuffledP95": 3.333,
+   "shuffledBeatGold": 0.852,
+   "p": 0.1678
+  },
+  "selected": {
+   "realBest": 5.014,
+   "realBestLines": {
+    "buy": [
+     72.0,
+     75.0,
+     78.0
+    ],
+    "sell": [
+     60.0,
+     57.0,
+     54.0
+    ]
+   },
+   "shuffledMedianBest": 2.145,
+   "shuffledP95Best": 5.232,
+   "p": 0.0589,
+   "gridSize": 190
+  }
+ },
+ {
+  "label": "Monthly 1972-01 to 1991-12",
+  "bars": 240,
+  "playbookTrades": 3,
+  "fixed": {
+   "real": 0.926,
+   "shuffledMedian": 1.053,
+   "shuffledP5": 0.937,
+   "shuffledP95": 1.707,
+   "shuffledBeatGold": 0.579,
+   "p": 0.996
+  },
+  "selected": {
+   "realBest": 1.009,
+   "realBestLines": {
+    "buy": [
+     75.0,
+     81.0,
+     87.0
+    ],
+    "sell": [
+     69.0,
+     63.0,
+     57.0
+    ]
+   },
+   "shuffledMedianBest": 1.385,
+   "shuffledP95Best": 2.352,
+   "p": 0.9221,
+   "gridSize": 190
+  }
+ },
+ {
+  "label": "Monthly 1992-01 to 2011-12",
+  "bars": 240,
+  "playbookTrades": 6,
+  "fixed": {
+   "real": 1.436,
+   "shuffledMedian": 1.553,
+   "shuffledP5": 1.28,
+   "shuffledP95": 2.228,
+   "shuffledBeatGold": 1.0,
+   "p": 0.6184
+  },
+  "selected": {
+   "realBest": 3.932,
+   "realBestLines": {
+    "buy": [
+     72.0,
+     75.0,
+     78.0
+    ],
+    "sell": [
+     60.0,
+     54.0,
+     48.0
+    ]
+   },
+   "shuffledMedianBest": 2.213,
+   "shuffledP95Best": 3.226,
+   "p": 0.005,
+   "gridSize": 190
+  }
+ },
+ {
+  "label": "Monthly 2012-01 to 2026-10",
+  "bars": 178,
+  "playbookTrades": 8,
+  "fixed": {
+   "real": 1.692,
+   "shuffledMedian": 1.234,
+   "shuffledP5": 1.0,
+   "shuffledP95": 1.673,
+   "shuffledBeatGold": 0.723,
+   "p": 0.046
+  },
+  "selected": {
+   "realBest": 2.291,
+   "realBestLines": {
+    "buy": [
+     87.0,
+     91.5,
+     96.0
+    ],
+    "sell": [
+     78.0,
+     69.0,
+     60.0
+    ]
+   },
+   "shuffledMedianBest": 1.52,
+   "shuffledP95Best": 2.069,
+   "p": 0.013,
+   "gridSize": 190
+  }
+ }
+]
