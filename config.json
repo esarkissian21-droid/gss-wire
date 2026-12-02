@@ -211,6 +211,11 @@
       "tier": "B",
       "sector": "municipal equipment",
       "sell": "Buy only after the Q4 report if orders keep growing, price is above the 200-day and P/E is 25 or less. Sell if orders fall year over year two quarters running or operating margin drops below 15%."
+    },
+    "SEIC": {
+      "tier": "A",
+      "sector": "financial technology / asset servicing",
+      "sell": "Sell if GAAP operating margin falls below 25%, or revenue declines year over year for two quarters, or net sales events turn negative for two quarters."
     }
   },
   "watch": {
@@ -239,7 +244,10 @@
     "CTSH",
     "FSLR",
     "PYPL",
-    "AOS"
+    "AOS",
+    "FIX",
+    "WTS",
+    "SNA"
   ],
   "watch_extra_note": "Watch only (2026-11-29): Grade A near-misses, PayPal, and AOS/FSS pending deep dives. Price alerts only; not candidates.",
   "push_policy": {
