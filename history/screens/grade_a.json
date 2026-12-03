@@ -101,12 +101,8 @@
 "warnings": []
 }
 },
-"previousAsOf": "2026-11-30",
-"removed": {
-"AOS": [
-"price trend not up"
-]
-},
+"previousAsOf": "2026-12-03",
+"removed": {},
 "rules": [
 "passes the Quality screen",
 "P/E above 0 and at most 25",
