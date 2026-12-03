@@ -1,264 +1,283 @@
 {
-  "timezone": "America/Los_Angeles",
-  "quiet_hours": {
-    "start": 21,
-    "end": 5,
-    "min_priority": 4
+ "timezone": "America/Los_Angeles",
+ "quiet_hours": {
+  "start": 21,
+  "end": 5,
+  "min_priority": 4
+ },
+ "companies": [
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "cik": "0001045810",
+   "news_query": "\"Nvidia\""
   },
-  "companies": [
-    {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "cik": "0001045810",
-      "news_query": "\"Nvidia\""
-    },
-    {
-      "ticker": "TSM",
-      "name": "TSMC",
-      "cik": "0001046179",
-      "news_query": "\"TSMC\" OR \"Taiwan Semiconductor\""
-    },
-    {
-      "ticker": "PDD",
-      "name": "PDD Holdings",
-      "cik": "0001737806",
-      "news_query": "\"PDD Holdings\""
-    },
-    {
-      "ticker": "AEM",
-      "name": "Agnico Eagle",
-      "cik": "0000002809",
-      "news_query": "\"Agnico Eagle\""
-    },
-    {
-      "ticker": "DINO",
-      "name": "HF Sinclair",
-      "cik": "0001915657",
-      "news_query": "\"HF Sinclair\""
-    },
-    {
-      "ticker": "PGR",
-      "name": "Progressive",
-      "cik": "0000080661",
-      "news_query": "\"Progressive Corp\" OR \"Progressive insurance\""
-    },
-    {
-      "ticker": "TRV",
-      "name": "Travelers",
-      "cik": "0000086312",
-      "news_query": "\"Travelers Companies\" OR \"Travelers insurance\""
-    },
-    {
-      "ticker": "WRB",
-      "name": "W. R. Berkley",
-      "cik": "0000011544",
-      "news_query": "\"W. R. Berkley\" OR \"WR Berkley\""
-    },
-    {
-      "ticker": "PHM",
-      "name": "PulteGroup",
-      "cik": "0000822416",
-      "news_query": "\"PulteGroup\""
-    },
-    {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "cik": "0001374310",
-      "news_query": "\"Cboe Global Markets\" OR \"Cboe\""
-    },
-    {
-      "ticker": "SSD",
-      "name": "Simpson Manufacturing",
-      "cik": "0000920371",
-      "news_query": "\"Simpson Manufacturing\""
-    },
-    {
-      "ticker": "TMUS",
-      "name": "T-Mobile US",
-      "cik": "0001283699",
-      "news_query": "\"T-Mobile US\" OR \"T-Mobile\""
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe",
-      "cik": "0000796343",
-      "news_query": "\"Adobe Inc\" OR \"Adobe\""
-    },
-    {
-      "ticker": "MATX",
-      "name": "Matson",
-      "cik": "0000003453",
-      "news_query": "\"Matson Inc\" OR \"Matson shipping\""
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "cik": "0001730168",
-      "news_query": "\"Broadcom\""
-    },
-    {
-      "ticker": "MP",
-      "name": "MP Materials",
-      "cik": "0001801368",
-      "news_query": "\"MP Materials\""
-    }
-  ],
-  "topics": [
-    {
-      "key": "METALS",
-      "name": "Gold & silver",
-      "news_query": "\"gold price\" OR \"silver price\" OR \"gold prices\" OR \"silver prices\"",
-      "strict": true
-    }
-  ],
-  "fed_feed": "https://www.federalreserve.gov/feeds/press_monetary.xml",
-  "trusted_sources": [
-    "Reuters",
-    "Associated Press",
-    "AP News",
-    "Bloomberg",
-    "Bloomberg.com",
-    "The Wall Street Journal",
-    "WSJ",
-    "CNBC",
-    "Financial Times",
-    "Barron's",
-    "MarketWatch",
-    "Business Wire",
-    "GlobeNewswire",
-    "PR Newswire",
-    "Kitco",
-    "Kitco NEWS",
-    "Nikkei Asia",
-    "Yahoo Finance",
-    "Investor's Business Daily",
-    "Fortune",
-    "Axios",
-    "The Information"
-  ],
-  "limits": {
-    "news_pushes_per_company_per_day": 4,
-    "news_pushes_per_company_per_run": 1
+  {
+   "ticker": "TSM",
+   "name": "TSMC",
+   "cik": "0001046179",
+   "news_query": "\"TSMC\" OR \"Taiwan Semiconductor\""
   },
-  "holdings": [
-    {
-      "asset": "silver",
-      "oz": 5,
-      "cost": 225,
-      "ratioAt": 78.51,
-      "date": "2026-11-21",
-      "note": "5 oz bar, tranche 1"
-    }
-  ],
-  "calendar": [
-    {
-      "date": "2026-11-25",
-      "what": "PCE inflation (Oct) + Q3 GDP 2nd estimate, 5:30 a.m. PT"
-    },
-    {
-      "date": "2026-11-26",
-      "what": "Thanksgiving: US markets closed"
-    },
-    {
-      "date": "2026-11-27",
-      "what": "Markets close early (10 a.m. PT)"
-    },
-    {
-      "date": "2026-12-09",
-      "what": "Fed rate decision (11 a.m. PT)"
-    },
-    {
-      "date": "2026-12-30",
-      "what": "Fed minutes"
-    },
-    {
-      "date": "2027-01-01",
-      "what": "HF Sinclair (DINO) CEO/CFO change takes effect"
-    }
-  ],
-  "shortlist": {
-    "TRV": {
-      "tier": "A",
-      "sell": "combined ratio above 95% two quarters in a row with no one-off catastrophe, or P/E above ~16.",
-      "sector": "insurance"
-    },
-    "CBOE": {
-      "tier": "A",
-      "sell": "organic net revenue growth below high single digits two quarters running, or regulators restrict zero-day options.",
-      "sector": "exchanges"
-    },
-    "SSD": {
-      "tier": "A",
-      "sell": "operating margin guidance below 18%, or sales down year over year two quarters while housing starts are flat.",
-      "sector": "housing"
-    },
-    "TMUS": {
-      "tier": "B",
-      "sell": "postpaid account adds turn negative or guidance is cut. Buy only after churn stabilizes and price is back above its 200-day.",
-      "sector": "telecom"
-    },
-    "ADBE": {
-      "tier": "B",
-      "sell": "revenue growth below 8% or ARR guidance cut. Buy only if growth holds 10%+ and the stock rises after earnings.",
-      "sector": "software"
-    },
-    "MATX": {
-      "tier": "watch",
-      "sell": "not a candidate since Nov 24 (below its 200-day average). Back on the list only if the price recovers above the 200-day and China rates hold in the Q4 report (Feb 23).",
-      "sector": "shipping"
-    },
-    "FSS": {
-      "tier": "B",
-      "sector": "municipal equipment",
-      "sell": "Buy only after the Q4 report if orders keep growing, price is above the 200-day and P/E is 25 or less. Sell if orders fall year over year two quarters running or operating margin drops below 15%."
-    },
-    "SEIC": {
-      "tier": "A",
-      "sector": "financial technology / asset servicing",
-      "sell": "Sell if GAAP operating margin falls below 25%, or revenue declines year over year for two quarters, or net sales events turn negative for two quarters."
-    }
+  {
+   "ticker": "PDD",
+   "name": "PDD Holdings",
+   "cik": "0001737806",
+   "news_query": "\"PDD Holdings\""
   },
-  "watch": {
-    "enabled": true,
-    "note": "Market-hours watch: see market_watch.py. Shortlist from the January 2027 Stock Shortlist doc (2026-11-22)."
+  {
+   "ticker": "AEM",
+   "name": "Agnico Eagle",
+   "cik": "0000002809",
+   "news_query": "\"Agnico Eagle\""
   },
-  "snapshot_extra": [
-    "PGR",
-    "TRV",
-    "WRB",
-    "PHM",
-    "NEM",
-    "IWM"
-  ],
-  "pickCaps": {
-    "note": "Approved 2026-11-29: among Tier A/B picks, at most one insurer and one housing-linked name.",
-    "insurance": 1,
-    "housing": 1
+  {
+   "ticker": "DINO",
+   "name": "HF Sinclair",
+   "cik": "0001915657",
+   "news_query": "\"HF Sinclair\""
   },
-  "watch_extra": [
-    "MLI",
-    "VMI",
-    "NEU",
-    "EVR",
-    "GL",
-    "CTSH",
-    "FSLR",
-    "PYPL",
-    "AOS",
-    "FIX",
-    "WTS",
-    "SNA",
-    "BE"
-  ],
-  "watch_extra_note": "Watch only (2026-11-29): Grade A near-misses, PayPal, and AOS/FSS pending deep dives. Price alerts only; not candidates.",
-  "push_policy": {
-    "mode": "urgent",
-    "min_priority": 5,
-    "holdings": [],
-    "note": "Decided 2026-11-30: push only urgent items (priority 5: urgent 8-K items, Fed rate decisions) or items about something held; everything else waits for the Sunday digest. Add tickers to holdings once bought."
+  {
+   "ticker": "PGR",
+   "name": "Progressive",
+   "cik": "0000080661",
+   "news_query": "\"Progressive Corp\" OR \"Progressive insurance\""
   },
-  "shortlist_note": "Updated 2026-11-30 (user decision, second): real money returns to stock picks at 15% of new money (about 5 names, up to 3% each); index funds 75%; physical gold 10% (no metal ETFs). The forward tests stay on paper as the scorecard.",
-  "watch_notes": {
-    "BE": "Added 2026-12-02 (user). Bloom Energy, fuel cells for AI data centers. +~39% Nov 30-Dec 1 on a SpaceX permit filing (4.3 GW for Starbase); no signed deal yet. On the wait list until about Mar 2, 2027; fails Grade A on valuation. AI exposure."
+  {
+   "ticker": "TRV",
+   "name": "Travelers",
+   "cik": "0000086312",
+   "news_query": "\"Travelers Companies\" OR \"Travelers insurance\""
+  },
+  {
+   "ticker": "WRB",
+   "name": "W. R. Berkley",
+   "cik": "0000011544",
+   "news_query": "\"W. R. Berkley\" OR \"WR Berkley\""
+  },
+  {
+   "ticker": "PHM",
+   "name": "PulteGroup",
+   "cik": "0000822416",
+   "news_query": "\"PulteGroup\""
+  },
+  {
+   "ticker": "CBOE",
+   "name": "Cboe Global Markets",
+   "cik": "0001374310",
+   "news_query": "\"Cboe Global Markets\" OR \"Cboe\""
+  },
+  {
+   "ticker": "SSD",
+   "name": "Simpson Manufacturing",
+   "cik": "0000920371",
+   "news_query": "\"Simpson Manufacturing\""
+  },
+  {
+   "ticker": "TMUS",
+   "name": "T-Mobile US",
+   "cik": "0001283699",
+   "news_query": "\"T-Mobile US\" OR \"T-Mobile\""
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe",
+   "cik": "0000796343",
+   "news_query": "\"Adobe Inc\" OR \"Adobe\""
+  },
+  {
+   "ticker": "MATX",
+   "name": "Matson",
+   "cik": "0000003453",
+   "news_query": "\"Matson Inc\" OR \"Matson shipping\""
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "cik": "0001730168",
+   "news_query": "\"Broadcom\""
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials",
+   "cik": "0001801368",
+   "news_query": "\"MP Materials\""
   }
+ ],
+ "topics": [
+  {
+   "key": "METALS",
+   "name": "Gold & silver",
+   "news_query": "\"gold price\" OR \"silver price\" OR \"gold prices\" OR \"silver prices\"",
+   "strict": true
+  }
+ ],
+ "fed_feed": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+ "trusted_sources": [
+  "Reuters",
+  "Associated Press",
+  "AP News",
+  "Bloomberg",
+  "Bloomberg.com",
+  "The Wall Street Journal",
+  "WSJ",
+  "CNBC",
+  "Financial Times",
+  "Barron's",
+  "MarketWatch",
+  "Business Wire",
+  "GlobeNewswire",
+  "PR Newswire",
+  "Kitco",
+  "Kitco NEWS",
+  "Nikkei Asia",
+  "Yahoo Finance",
+  "Investor's Business Daily",
+  "Fortune",
+  "Axios",
+  "The Information"
+ ],
+ "limits": {
+  "news_pushes_per_company_per_day": 4,
+  "news_pushes_per_company_per_run": 1
+ },
+ "holdings": [
+  {
+   "asset": "silver",
+   "oz": 5,
+   "cost": 225,
+   "ratioAt": 78.51,
+   "date": "2026-11-21",
+   "note": "5 oz bar, tranche 1"
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-11-25",
+   "what": "PCE inflation (Oct) + Q3 GDP 2nd estimate, 5:30 a.m. PT"
+  },
+  {
+   "date": "2026-11-26",
+   "what": "Thanksgiving: US markets closed"
+  },
+  {
+   "date": "2026-11-27",
+   "what": "Markets close early (10 a.m. PT)"
+  },
+  {
+   "date": "2026-12-09",
+   "what": "Fed rate decision (11 a.m. PT)"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Fed minutes"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "HF Sinclair (DINO) CEO/CFO change takes effect"
+  }
+ ],
+ "shortlist": {
+  "TRV": {
+   "tier": "A",
+   "sell": "combined ratio above 95% two quarters in a row with no one-off catastrophe, or P/E above ~16.",
+   "sector": "insurance"
+  },
+  "CBOE": {
+   "tier": "A",
+   "sell": "organic net revenue growth below high single digits two quarters running, or regulators restrict zero-day options.",
+   "sector": "exchanges"
+  },
+  "SSD": {
+   "tier": "A",
+   "sell": "operating margin guidance below 18%, or sales down year over year two quarters while housing starts are flat.",
+   "sector": "housing"
+  },
+  "TMUS": {
+   "tier": "B",
+   "sell": "postpaid account adds turn negative or guidance is cut. Buy only after churn stabilizes and price is back above its 200-day.",
+   "sector": "telecom"
+  },
+  "ADBE": {
+   "tier": "B",
+   "sell": "revenue growth below 8% or ARR guidance cut. Buy only if growth holds 10%+ and the stock rises after earnings.",
+   "sector": "software"
+  },
+  "MATX": {
+   "tier": "watch",
+   "sell": "not a candidate since Nov 24 (below its 200-day average). Back on the list only if the price recovers above the 200-day and China rates hold in the Q4 report (Feb 23).",
+   "sector": "shipping"
+  },
+  "FSS": {
+   "tier": "B",
+   "sector": "municipal equipment",
+   "sell": "Buy only after the Q4 report if orders keep growing, price is above the 200-day and P/E is 25 or less. Sell if orders fall year over year two quarters running or operating margin drops below 15%."
+  },
+  "SEIC": {
+   "tier": "A",
+   "sector": "financial technology / asset servicing",
+   "sell": "Sell if GAAP operating margin falls below 25%, or revenue declines year over year for two quarters, or net sales events turn negative for two quarters."
+  },
+  "ROST": {
+   "tier": "B",
+   "sector": "off-price retail",
+   "sell": "Sell if comparable-store sales turn negative two quarters in a row, or operating margin falls below 10%, or P/E (ex one-offs) rises above ~32."
+  },
+  "MLI": {
+   "tier": "B",
+   "sector": "building products (copper pipe, HVAC)",
+   "sell": "Sell if operating margin falls below 15% two quarters running (Q3 2026: 19.9%, down from 25.6%), or sales fall year over year for two quarters with copper flat, or the $1.48B cash pile is spent on a large debt-funded deal."
+  }
+ },
+ "watch": {
+  "enabled": true,
+  "note": "Market-hours watch: see market_watch.py. Shortlist from the January 2027 Stock Shortlist doc (2026-11-22)."
+ },
+ "snapshot_extra": [
+  "PGR",
+  "TRV",
+  "WRB",
+  "PHM",
+  "NEM",
+  "IWM"
+ ],
+ "pickCaps": {
+  "note": "Approved 2026-11-29: among Tier A/B picks, at most one insurer and one housing-linked name.",
+  "insurance": 1,
+  "housing": 1
+ },
+ "watch_extra": [
+  "VMI",
+  "NEU",
+  "EVR",
+  "GL",
+  "CTSH",
+  "FSLR",
+  "PYPL",
+  "AOS",
+  "FIX",
+  "WTS",
+  "SNA",
+  "BE",
+  "NVDA",
+  "STRL",
+  "RGLD",
+  "ROST"
+ ],
+ "watch_extra_note": "Watch only (2026-11-29): Grade A near-misses, PayPal, and AOS/FSS pending deep dives. Price alerts only; not candidates.",
+ "push_policy": {
+  "mode": "urgent",
+  "min_priority": 5,
+  "holdings": [],
+  "note": "Decided 2026-11-30: push only urgent items (priority 5: urgent 8-K items, Fed rate decisions) or items about something held; everything else waits for the Sunday digest. Add tickers to holdings once bought."
+ },
+ "shortlist_note": "Updated 2026-11-30 (user decision, second): real money returns to stock picks at 15% of new money (about 5 names, up to 3% each); index funds 75%; physical gold 10% (no metal ETFs). The forward tests stay on paper as the scorecard.",
+ "watch_notes": {
+  "BE": "Added 2026-12-02 (user). Bloom Energy, fuel cells for AI data centers. +~39% Nov 30-Dec 1 on a SpaceX permit filing (4.3 GW for Starbase); no signed deal yet. On the wait list until about Mar 2, 2027; fails Grade A on valuation. AI exposure.",
+  "MLI": "Promoted to shortlist B on 2026-12-02. Screen P/E 6.9 was a split error (2-for-1 on 2026-06-30); true P/E ~13. Sales +32% Q3 mostly copper prices; net income +6%; margins compressing.",
+  "ROST": "Added shortlist B 2026-12-02. Q3 FY26: sales +12%, comps +8%, FY EPS guide raised to $8.75-8.84 incl ~$0.60 one-off tariff refund. P/E ~25 ex refund.",
+  "NVDA": "2026-12-02: watch only. CEO resigned Nov 12 (conduct), reinstated Nov 22; securities class action; reported SEC probe. Swung -14% and +31.5% in days. Revisit after governance settles; no buy before Feb 2027 earnings.",
+  "STRL": "2026-12-02: watch only. Data-center site work >80% of sales; -22% on Nov 4 on Texas data-center pause fears; CEO sold ~$25M. Too volatile/concentrated for a 3% slot now.",
+  "RGLD": "2026-12-02: watch only. Gold royalty, debt-free, ~83% EBITDA margin. Overlaps the physical-gold bucket, so it would add gold exposure, not diversify.",
+  "CTSH": "2026-12-02: stays watch. GAAP EPS +148% is a one-off (2025 tax charge); adjusted EPS +7%; guidance cut twice; organic growth slowing to ~2%. AI risk to IT services."
+ }
 }
