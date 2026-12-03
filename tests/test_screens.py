@@ -264,9 +264,10 @@ class CompositeV2(unittest.TestCase):
             "EOG": {"roe": 90, "sic": "1311", "inc": "DE"}, "VLO": {"roe": 89, "sic": "2911", "inc": "DE"},
             "FTI": {"roe": 88, "sic": "3533", "inc": "X0"},   # UK plc: excluded
             "PSX": {"roe": 87, "sic": "2911", "inc": "DE"},   # third energy name: capped
-            "SSD": {"roe": 50, "sic": "3490", "inc": "DE"}, "UNK": {"roe": 49, "sic": "3490"},  # unknown inc: excluded
+            "SSD": {"roe": 50, "sic": "3490", "inc": "DE"}, "UNK": {"roe": 49, "sic": "3490"},  # unknown inc and HQ: excluded
+            "BLANK": {"roe": 45, "sic": "7372", "inc": "", "hq": "CA"},  # blank inc, US HQ: kept
             "SEIC": {"roe": 40, "sic": "6211", "inc": "PA"}}
-        self.assertEqual([p["t"] for p in se.pick(spec, rows)], ["EOG", "VLO", "SSD", "SEIC"])
+        self.assertEqual([p["t"] for p in se.pick(spec, rows)], ["EOG", "VLO", "SSD", "BLANK", "SEIC"])
 
     def test_v2_spec(self):
         sp = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "strategies", "strategies.json")))

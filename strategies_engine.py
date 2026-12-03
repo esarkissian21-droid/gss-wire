@@ -62,9 +62,12 @@ def us_incorporated(m):
     """True/False from the SEC 'stateOfIncorporation' code (US states are two-letter postal codes; foreign
     jurisdictions use codes like X0 = United Kingdom, D0 = Bermuda). None when unknown."""
     inc = (m.get("inc") or "").strip().upper()
-    if not inc:
-        return None
-    return inc in US_STATES
+    if inc:
+        return inc in US_STATES
+    # SEC leaves stateOfIncorporation blank for some filers (e.g. Ziff Davis, Teradata): fall back to the
+    # business address, which is right for nearly all of them; a foreign HQ still excludes the company.
+    hq = (m.get("hq") or "").strip().upper()
+    return (hq in US_STATES) if hq else None
 
 
 def ranked(strategy, rows):

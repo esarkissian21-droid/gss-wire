@@ -498,6 +498,7 @@ def run(fetch_sec, fetch_px, today, always=(), sleep=time.sleep, spec=None, ledg
                 m["sic"], m["industry"] = sub.get("sic"), sub.get("sicDescription")
                 m["inc"] = sub.get("stateOfIncorporation") or ""
                 m["incName"] = sub.get("stateOfIncorporationDescription")
+                m["hq"] = ((sub.get("addresses") or {}).get("business") or {}).get("stateOrCountry") or ""
             except Exception:
                 pass
             sleep(0.15)
@@ -512,13 +513,14 @@ def run(fetch_sec, fetch_px, today, always=(), sleep=time.sleep, spec=None, ledg
             order, _ = se.ranked(strat, rows)
             for t in order[:strat["top"] * 6]:
                 m = rows[t]
-                if (m.get("sic") and m.get("inc") is not None) or not m.get("cik"):
+                if (m.get("sic") and m.get("hq") is not None) or not m.get("cik"):
                     continue
                 try:
                     sub = json.loads(fetch_sec(f"https://data.sec.gov/submissions/CIK{int(m['cik']):010d}.json"))
                     m["sic"], m["industry"] = sub.get("sic"), sub.get("sicDescription")
                     m["inc"] = sub.get("stateOfIncorporation") or ""
                     m["incName"] = sub.get("stateOfIncorporationDescription")
+                    m["hq"] = ((sub.get("addresses") or {}).get("business") or {}).get("stateOrCountry") or ""
                 except Exception:
                     pass
                 sleep(0.15)
