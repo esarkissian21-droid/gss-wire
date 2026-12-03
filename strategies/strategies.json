@@ -374,6 +374,90 @@
     26,
     52
    ]
+  },
+  {
+   "id": "composite-v2",
+   "name": "Composite score v2: same six factors, energy capped, US-incorporated only",
+   "description": "Same equation as composite-v1 (six equal-weight factors: ROE, margin, low P/E, low debt, 12-1 momentum, low volatility; US companies with $1B+ revenue and positive earnings; top 20, at most 3 per 2-digit SIC group), plus two fixes found on v1's first day, before any result existed: (1) at most 3 energy companies in total (oil & gas, refining, oilfield equipment, pipelines, gas utilities, petroleum wholesale), because v1 picked 7 across different SIC groups; (2) only companies incorporated in a US state (SEC stateOfIncorporation), because v1 picked TechnipFMC, a UK plc headquartered in Houston, which breaks the no-foreign rule. Frozen 2026-12-02. composite-v1 keeps running unchanged for comparison.",
+   "createdOn": "2026-12-02",
+   "startDate": "2026-12-02",
+   "prefilters": [
+    [
+     "revenue",
+     ">=",
+     1000000000.0
+    ],
+    [
+     "epsTTM",
+     ">",
+     0
+    ],
+    [
+     "us",
+     "==",
+     true
+    ]
+   ],
+   "filters": [
+    [
+     "pe",
+     ">",
+     0
+    ]
+   ],
+   "rank": [
+    [
+     "roe",
+     "desc",
+     1
+    ],
+    [
+     "margin",
+     "desc",
+     1
+    ],
+    [
+     "pe",
+     "asc",
+     1
+    ],
+    [
+     "de",
+     "asc",
+     1
+    ],
+    [
+     "mom12_1",
+     "desc",
+     1
+    ],
+    [
+     "vol1y",
+     "asc",
+     1
+    ]
+   ],
+   "top": 20,
+   "horizonsWeeks": [
+    13,
+    26,
+    52
+   ],
+   "maxPerSector": 3,
+   "preregistered": {
+    "writtenOn": "2026-12-02",
+    "headline": "52-week mean excess return vs SPY, averaged over all weekly cohorts logged in the first 26 weeks (2026-12-02 to 2027-05-30), scored as each cohort reaches 52 weeks (final read about 2028-05).",
+    "worksIf": [
+     "headline excess is above +1.0 percentage point",
+     "headline excess is higher than gradeA-v1 over the same cohorts",
+     "at least 60% of those cohorts beat SPY at 52 weeks"
+    ],
+    "notes": "Weekly cohorts overlap heavily, so they are far from independent; treat a pass as 'worth continuing', not proof. 13- and 26-week scores are check-ins only. Prices are unadjusted closes for picks and SPY alike (dividends ignored on both sides)."
+   },
+   "maxPerBroad": {
+    "energy": 3
+   },
+   "usIncOnly": true
   }
  ],
  "protocol": {

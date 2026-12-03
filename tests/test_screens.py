@@ -255,6 +255,27 @@ class TotalReturnScoring(unittest.TestCase):
         self.assertEqual(out["missing"], 1)
         self.assertEqual(out["basis"], "total return")
 
+class CompositeV2(unittest.TestCase):
+    def test_energy_cap_and_us_incorporation(self):
+        import strategies_engine as se
+        spec = {"prefilters": [], "filters": [], "rank": [["roe", "desc", 1]], "top": 5,
+                "maxPerBroad": {"energy": 2}, "usIncOnly": True}
+        rows = {
+            "EOG": {"roe": 90, "sic": "1311", "inc": "DE"}, "VLO": {"roe": 89, "sic": "2911", "inc": "DE"},
+            "FTI": {"roe": 88, "sic": "3533", "inc": "X0"},   # UK plc: excluded
+            "PSX": {"roe": 87, "sic": "2911", "inc": "DE"},   # third energy name: capped
+            "SSD": {"roe": 50, "sic": "3490", "inc": "DE"}, "UNK": {"roe": 49, "sic": "3490"},  # unknown inc: excluded
+            "SEIC": {"roe": 40, "sic": "6211", "inc": "PA"}}
+        self.assertEqual([p["t"] for p in se.pick(spec, rows)], ["EOG", "VLO", "SSD", "SEIC"])
+
+    def test_v2_spec(self):
+        sp = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "strategies", "strategies.json")))
+        ids = [s["id"] for s in sp["strategies"]]
+        self.assertIn("composite-v1", ids)
+        v2 = next(s for s in sp["strategies"] if s["id"] == "composite-v2")
+        self.assertEqual(v2["maxPerBroad"], {"energy": 3})
+        self.assertTrue(v2["usIncOnly"])
+
 
 if __name__ == "__main__":
     unittest.main()

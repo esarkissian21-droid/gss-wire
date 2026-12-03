@@ -38,6 +38,35 @@ def sector_of(m):
     return sic[:2] if len(sic) >= 2 else None
 
 
+US_STATES = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND "
+                "OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split())
+
+
+def broad_of(m):
+    """Broad sector from the SIC code, for caps that the 2-digit groups miss (added 2026-12-02 for composite-v2).
+    Energy spans several SIC groups: oil & gas extraction (13xx), petroleum refining (29xx), oilfield machinery
+    (3533), pipelines (46xx), natural gas transmission/distribution (4922-4925) and petroleum wholesale (5171-5172)."""
+    try:
+        sic = int(m.get("sic") or 0)
+    except (TypeError, ValueError):
+        return None
+    if not sic:
+        return None
+    if 1300 <= sic <= 1399 or 2900 <= sic <= 2999 or sic == 3533 or 4600 <= sic <= 4699 \
+            or 4922 <= sic <= 4925 or sic in (5171, 5172):
+        return "energy"
+    return None
+
+
+def us_incorporated(m):
+    """True/False from the SEC 'stateOfIncorporation' code (US states are two-letter postal codes; foreign
+    jurisdictions use codes like X0 = United Kingdom, D0 = Bermuda). None when unknown."""
+    inc = (m.get("inc") or "").strip().upper()
+    if not inc:
+        return None
+    return inc in US_STATES
+
+
 def ranked(strategy, rows):
     elig = {t: m for t, m in rows.items() if passes(m, strategy.get("prefilters", [])) and passes(m, strategy.get("filters", []))}
     for k, _, _ in strategy["rank"]:
@@ -56,14 +85,23 @@ def ranked(strategy, rows):
 def pick(strategy, rows):
     order, score = ranked(strategy, rows)
     cap = strategy.get("maxPerSector")
-    chosen, per = [], {}
+    broad_caps = strategy.get("maxPerBroad") or {}
+    us_only = strategy.get("usIncOnly")
+    chosen, per, per_broad = [], {}, {}
     for t in order:
+        if us_only and us_incorporated(rows[t]) is not True:
+            continue  # foreign-incorporated, or incorporation unknown: fail closed
         sec = sector_of(rows[t]) if cap else None
         if cap and sec is not None and per.get(sec, 0) >= cap:
+            continue
+        br = broad_of(rows[t]) if broad_caps else None
+        if br is not None and br in broad_caps and per_broad.get(br, 0) >= broad_caps[br]:
             continue
         chosen.append(t)
         if sec is not None:
             per[sec] = per.get(sec, 0) + 1
+        if br is not None:
+            per_broad[br] = per_broad.get(br, 0) + 1
         if len(chosen) >= strategy["top"]:
             break
     return [{"t": t, "score": round(score[t], 3), "sector": rows[t].get("industry"), **{k: rows[t].get(k) for k, _, _ in strategy["rank"]}} for t in chosen]
