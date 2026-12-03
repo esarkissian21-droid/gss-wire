@@ -247,7 +247,8 @@
     "AOS",
     "FIX",
     "WTS",
-    "SNA"
+    "SNA",
+    "BE"
   ],
   "watch_extra_note": "Watch only (2026-11-29): Grade A near-misses, PayPal, and AOS/FSS pending deep dives. Price alerts only; not candidates.",
   "push_policy": {
@@ -256,5 +257,8 @@
     "holdings": [],
     "note": "Decided 2026-11-30: push only urgent items (priority 5: urgent 8-K items, Fed rate decisions) or items about something held; everything else waits for the Sunday digest. Add tickers to holdings once bought."
   },
-  "shortlist_note": "Updated 2026-11-30 (user decision, second): real money returns to stock picks at 15% of new money (about 5 names, up to 3% each); index funds 75%; physical gold 10% (no metal ETFs). The forward tests stay on paper as the scorecard."
+  "shortlist_note": "Updated 2026-11-30 (user decision, second): real money returns to stock picks at 15% of new money (about 5 names, up to 3% each); index funds 75%; physical gold 10% (no metal ETFs). The forward tests stay on paper as the scorecard.",
+  "watch_notes": {
+    "BE": "Added 2026-12-02 (user). Bloom Energy, fuel cells for AI data centers. +~39% Nov 30-Dec 1 on a SpaceX permit filing (4.3 GW for Starbase); no signed deal yet. On the wait list until about Mar 2, 2027; fails Grade A on valuation. AI exposure."
+  }
 }
