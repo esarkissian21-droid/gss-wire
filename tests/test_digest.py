@@ -122,6 +122,18 @@ class ForwardTests(unittest.TestCase):
         self.assertIn("thin evidence", msg)
         digest.PRED = None
 
+class DigestWaitListRegression(unittest.TestCase):
+    def test_up_week_with_date_keys_does_not_crash(self):
+        """Nov 29 2026 digest crashed: price keys are dates, and fromisoformat() was called on a date."""
+        ws = weeks(3, 0)
+        cfg = json.load(open(os.path.join(os.path.dirname(digest.RULES_PATH), "..", "config.json")))
+        t0 = cfg["companies"][0]["ticker"]
+        p = make_prices(ws, lambda i: [80.0, 79.57, 85.85][i])
+        p[t0] = {w: (100.0 if i < 2 else 120.0) for i, w in enumerate(ws)}  # +20% in the last week
+        msg = digest.build_digest(cfg, p, dt.date(2026, 11, 22), [], [], [])
+        self.assertIn("wait list", msg)
+        self.assertIn(t0, msg)
+
 
 if __name__ == "__main__":
     unittest.main()

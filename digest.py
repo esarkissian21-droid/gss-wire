@@ -312,7 +312,8 @@ def build_digest(cfg, prices, today, ledger, wire_pushed, failed):
             ups = [t for m, t in moves if m >= 0.15]
             downs = [t for m, t in moves if m <= -0.15]
             if ups:  # rule p3 (approved Nov 22 2026): 3-month wait after a 15%+ up week
-                until = (dt.date.fromisoformat(ws[-1]) + dt.timedelta(days=91)).strftime("%b %-d")
+                last = ws[-1] if isinstance(ws[-1], dt.date) else dt.date.fromisoformat(str(ws[-1])[:10])
+                until = (last + dt.timedelta(days=91)).strftime("%b %-d")
                 lines.append(f"15%+ up week, wait list (don't buy until {until}): {', '.join(ups)}")
             if downs:
                 lines.append(f"15%+ down week (review the story, don't auto-buy): {', '.join(downs)}")
