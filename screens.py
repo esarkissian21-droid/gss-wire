@@ -326,6 +326,28 @@ def de_ratio(total_debt, equity):
     return total_debt / equity
 
 
+SPLIT_RATIO = 1.6
+
+
+def split_check(m):
+    """Cross-check price/EPS against market cap/net income (added 2026-12-02 after MLI showed P/E 6.9 when the
+    true figure was ~13: its 2-for-1 split on 2026-06-30 left pre-split quarters in the summed SEC EPS, while
+    Yahoo prices are split-adjusted). If the two disagree by more than SPLIT_RATIO AND Yahoo shows a split in
+    the last ~13 months, the cap-based P/E is used. Without a split, the EPS P/E is kept (share counts are the
+    likelier error) and the row gets a warning to verify."""
+    pe, cap, ni = m.get("pe"), m.get("mktCap"), m.get("netIncome")
+    if not (pe and cap and ni and ni > 0):
+        return
+    pe2 = cap / ni
+    if max(pe, pe2) / min(pe, pe2) <= SPLIT_RATIO:
+        return
+    if m.get("splits"):
+        m["peEps"], m["pe"] = pe, pe2
+        m["peNote"] = f"stock split in the last year: P/E {pe2:.1f} from market cap / net income (EPS-based {pe:.1f} mixed pre- and post-split quarters)"
+    else:
+        m["peNote"] = f"P/E sources disagree (EPS-based {pe:.1f} vs cap/net income {pe2:.1f}): verify before trusting P/E"
+
+
 def warnings(m):
     """Warnings for a human look; they never fail Grade A.
     One-off profit: net income above ONEOFF_K x operating income, or positive net income with zero/negative
@@ -337,6 +359,8 @@ def warnings(m):
     if n is not None and o is not None and n > 0 and (o <= 0 or n > ONEOFF_K * o):
         ratio = "" if o <= 0 else f" ({n / o:.2f}x)"
         w.append(f"one-off profit? net income above operating income{ratio}: check for one-time gains")
+    if m.get("peNote"):
+        w.append(m["peNote"])
     return w
 
 
@@ -376,9 +400,16 @@ def yahoo_daily(sym, fetch):
     """Latest price, 200-day average, 52-week change, and the daily close history {date: close}."""
     now = int(time.time())
     url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?period1={now - 760 * 86400}"
-           f"&period2={now}&interval=1d")
+           f"&period2={now}&interval=1d&events=split")
     j = json.loads(fetch(url))["chart"]["result"][0]
     raw = j["indicators"]["quote"][0]["close"]
+    splits = []
+    for ev in ((j.get("events") or {}).get("splits") or {}).values():
+        try:
+            if ev["date"] >= now - 400 * 86400 and ev["numerator"] and ev["denominator"]:
+                splits.append(round(ev["numerator"] / ev["denominator"], 4))
+        except (KeyError, TypeError):
+            pass
     ts = j.get("timestamp") or []
     hist = {}
     for t, c in zip(ts, raw):
@@ -402,7 +433,7 @@ def yahoo_daily(sym, fetch):
     return {"price": closes[-1], "ma200": st.mean(closes[-200:]), "mom12_1": mom121, "vol1y": vol1y,
             "chg52": 100 * (closes[-1] / closes[-252] - 1) if len(closes) >= 252 else None, "hist": hist,
             "adjHist": adj_hist,
-            "vol3m": vol, "jump5d63": jump}
+            "vol3m": vol, "jump5d63": jump, "splits": splits}
 
 
 def run(fetch_sec, fetch_px, today, always=(), sleep=time.sleep, spec=None, ledger=None):
@@ -473,6 +504,7 @@ def run(fetch_sec, fetch_px, today, always=(), sleep=time.sleep, spec=None, ledg
             m["mktCap"] = p["price"] * m["shares"]
             if m.get("revenue") and m["revenue"] > 0:
                 m["ps"] = m["mktCap"] / m["revenue"]
+        split_check(m)
         m["momentum"] = None if p.get("chg52") is None else (p["price"] > p["ma200"] and p["chg52"] > 0)
     results = {s: [] for s in SCREENS}
     for t, m in rows.items():

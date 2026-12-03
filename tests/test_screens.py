@@ -312,3 +312,24 @@ class OptionSetupTests(unittest.TestCase):
         self.assertEqual(trv["move3m"], 10.0)      # 20% vol x sqrt(1/4)
         self.assertEqual(trv["callPct"], 4.0)      # 0.4 x 10%
         self.assertEqual(trv["contractCost"], 400)  # 4% of $100 x 100 shares
+
+
+class SplitCheck20261202(unittest.TestCase):
+    def test_split_uses_cap_pe(self):
+        m = {"pe": 6.9, "mktCap": 11.8e9, "netIncome": 880e6, "splits": [2.0]}
+        screens.split_check(m)
+        self.assertAlmostEqual(m["pe"], 11.8e9 / 880e6)
+        self.assertEqual(m["peEps"], 6.9)
+        self.assertIn("split", screens.warnings(m)[-1])
+
+    def test_no_split_keeps_eps_pe_and_warns(self):
+        m = {"pe": 15.8, "mktCap": 150e9, "netIncome": 1.7e9, "splits": []}
+        screens.split_check(m)
+        self.assertEqual(m["pe"], 15.8)
+        self.assertIn("verify", m["peNote"])
+
+    def test_small_gap_no_change(self):
+        m = {"pe": 20.0, "mktCap": 21e9, "netIncome": 1e9, "splits": [2.0]}
+        screens.split_check(m)
+        self.assertEqual(m["pe"], 20.0)
+        self.assertNotIn("peNote", m)
