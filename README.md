@@ -33,6 +33,17 @@ them mechanically and appends to `forward/ledger.jsonl`, filling outcomes at 13/
 file or the ledger by hand: git history is the proof that nothing was changed after the fact. To try new rules, add a
 v2 file with its own start week and keep v1 running.
 
+## Claude's memory files and research standards (added Dec 1 2026)
+- `CLAUDE.md`: a short map Claude reads at the start of every session in this repo (where things live, the
+  "never" list, how to work).
+- `.claude/rules/research.md`: the research standards (evidence order, plateau and permutation tests, counting
+  tries). It loads only when Claude touches `research/`, `strategies/` or `forward/`.
+- `.claude/hooks/protect_frozen.py` (registered in `.claude/settings.json`): blocks Claude from editing
+  `forward/rules_frozen.json` or `forward/ledger.jsonl`. It doesn't affect `digest.py` in Actions.
+  Tested in `tests/test_protect_frozen.py`.
+- `research/ratio/permutation.py`: permutation test of the ratio playbook (1,000 shuffled histories per window),
+  results in `research/ratio/permutation_results.json`.
+
 ## Changing the watchlist
 
 Edit `config.json`: add a company with its ticker, name, 10-digit SEC CIK and a news search. A new company's existing filings and headlines are marked as already seen, so adding one doesn't flood your phone.
