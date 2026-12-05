@@ -28,11 +28,11 @@
  },
  "insider_buys": [],
  "lastCounts": {
-  "checked": 1473,
-  "new": 11,
+  "checked": 1471,
+  "new": 3,
   "pushed": 0
  },
- "lastRun": "2026-12-05T04:52:24+00:00",
+ "lastRun": "2026-12-05T05:00:15+00:00",
  "news_count": {},
  "news_count_day": "2026-12-04",
  "quotes": {
@@ -40,7 +40,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 0.36,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 217.81,
    "price": 218.6,
@@ -51,7 +51,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 2.19,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 178.79,
    "price": 182.71,
@@ -62,7 +62,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -7.82,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 344.08,
    "price": 317.18,
@@ -73,7 +73,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 0.41,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 369.73,
    "price": 371.25,
@@ -84,7 +84,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -0.1,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 91.39,
    "price": 91.3,
@@ -95,7 +95,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -0.06,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 116.69,
    "price": 116.62,
@@ -106,7 +106,7 @@
    "asOf": "2026-12-04T21:59+00:00",
    "currency": "USD",
    "dayPct": 1.3,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 3770.8999,
    "price": 3820.1,
@@ -117,7 +117,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 1.19,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 342.82,
    "price": 346.91,
@@ -128,7 +128,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -0.33,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 276.71,
    "price": 275.8,
@@ -139,7 +139,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 2.26,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 199.88,
    "price": 204.4,
@@ -150,7 +150,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -1.02,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 53.77,
    "price": 53.22,
@@ -161,7 +161,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -5.16,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 41.82,
    "price": 39.66,
@@ -172,7 +172,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 3.24,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 110.84,
    "price": 114.43,
@@ -183,7 +183,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -7.81,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 150.57,
    "price": 138.81,
@@ -194,7 +194,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -1.63,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 85.33,
    "price": 83.94,
@@ -205,7 +205,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 0.35,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 228.37,
    "price": 229.16,
@@ -216,7 +216,7 @@
    "asOf": "2026-12-04T21:01+00:00",
    "currency": "USD",
    "dayPct": 0.93,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 126.98,
    "price": 128.16,
@@ -227,7 +227,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -0.86,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 206.81,
    "price": 205.03,
@@ -238,7 +238,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 0.27,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 107.97,
    "price": 108.26,
@@ -249,7 +249,7 @@
    "asOf": "2026-12-04T21:59+00:00",
    "currency": "USD",
    "dayPct": 1.25,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 45.926,
    "price": 46.5,
@@ -260,7 +260,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 0.46,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 41.53,
    "price": 41.72,
@@ -271,7 +271,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -1.5,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 739.18,
    "price": 728.08,
@@ -282,7 +282,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 0.63,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 197.3,
    "price": 198.54,
@@ -293,7 +293,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -0.33,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 168.72,
    "price": 168.17,
@@ -304,7 +304,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 1.38,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 402.18,
    "price": 407.72,
@@ -315,7 +315,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -4.69,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 376.05,
    "price": 358.41,
@@ -326,7 +326,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": -1.36,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 364.87,
    "price": 359.9,
@@ -337,7 +337,7 @@
    "asOf": "2026-12-04T21:00+00:00",
    "currency": "USD",
    "dayPct": 0.34,
-   "fetchedAt": "2026-12-05T04:52+00:00",
+   "fetchedAt": "2026-12-05T05:00+00:00",
    "lastBar": "2026-12-04",
    "prevClose": 76.63,
    "price": 76.89,
@@ -346,12 +346,12 @@
   }
  },
  "quotesMeta": {
-  "at": "2026-12-05T04:52+00:00",
+  "at": "2026-12-05T05:00+00:00",
   "of": 28,
   "ok": 28
  },
  "quotesRatio": {
-  "asOf": "2026-12-05T04:52+00:00",
+  "asOf": "2026-12-05T05:00+00:00",
   "note": "COMEX front-month futures (usually 0-1.5% above spot)",
   "ratio": 82.15
  },
@@ -2068,6 +2068,7 @@
   "news:CBMiSkFVX3lxTE1PSE9sQUduMERYOUdScUQtRjI4cVZSekotbHRNS2taa3lxWV9vZGpOc2ZERWNramQyZVVSbURxLUVKRThpQ09VeTR3": "2026-12-02T13:00:26+00:00",
   "news:CBMiSkFVX3lxTE1yYmFVck9HRnQ2clVRS3ItUUp1RTZxdVBSV2xhNEpCVllxSEVGT2U1THVkV3VmWEp2cFJCZUt0WE5ZMVQtOVQ1SUh3": "2026-12-04T10:30:13+00:00",
   "news:CBMiSkFVX3lxTE5VdFMzZDVvU2J0ZnVXSUFxWEFuYTBUMjQzclY2SURiMDFHQjd2UVdyRmFYSkVLNkphUXU2aHl2M1U3dUNrenY1OVd3": "2026-11-30T05:00:17+00:00",
+  "news:CBMiSkFVX3lxTE5yQUhTYk5lVDF2NzVoWVR4Yk9WSnFkYWIzZEZMOFN2S1VEU2NlN2lGMUFNRC1CWk91QTZzLVk5Vzk4UGhqRTkwd0lR": "2026-12-05T05:00:15+00:00",
   "news:CBMiSkFVX3lxTE9JSUF4T3BHUmV6OTQ2R2JGS2JNTUUxNkltSTZqZmFEWlE0WTRaM1FIYTd3ZUJYU2lybTVsazYwM0FSNWJFVDBiZC1R": "2026-11-23T04:39:43+00:00",
   "news:CBMiSkFVX3lxTE9PcFQwd2s2OG5xeVNTUko0b0QtdnJWcWZOd0ttcjZSYTJnbTJDb21uRU01ejRqOXJnTUYxb29YbXVkS2NuelluMnBR": "2026-12-01T05:00:16+00:00",
   "news:CBMiSkFVX3lxTFBBSm9xMnM5ZWhhYUh1RDVDWVBkRnc3dlN1bzZHMUU4dkh4c2IwelRwRnBKUzcyVjIwMG9ESlVINV83TlB4WUxEZEFR": "2026-12-02T06:00:19+00:00",
@@ -12788,6 +12789,7 @@
   "news:oWW9jQW9ZT2RrV004NW56UjhVRFp3M0FNZEVFMTJLV3puaHZTaXhlenpLM082aWt1dTNpT3dTMjhVWUw2Z3VnUWVqYnpVY1J4UDNVZ0tVcU56YmROVUtCOHdUUm5EbWVOOUNRZzRNX2NHdngyZjRza0lHa3ZLWlE": "2026-11-23T22:00:20+00:00",
   "news:oWXg2YzAzek9WWldLT2IyaExzRGhQV3JVWG1jcllMaUxHZHg4WC1RajF3VS05UmdzYlRRa3g5czQ5bFg2WDN6UEU0a2RTdDZibndkcjFacENULVZjX3JrM05mTW9nb2pyYUFhR05leXhRR0hlMmJpbkpYYXNnSUU": "2026-11-30T17:00:24+00:00",
   "news:oX29uWjhoSVF4M3ZtTDMzQWcwczVPdVMtZkFTaWdwQWdER2wzUTF4OGNSX092XzlrbjdaQzhxanlMVWYxcXJkMFlPS2lVcXJKQU94d3FQRHZtV3ZLMXcxM1AtVU5lN3BvRzZMWG0xejltWFBjaWcxU2xaUFotWnc": "2026-12-04T23:00:15+00:00",
+  "news:oX3BlRS1nYzVtdzEzX3ZVeV9jRUtRdDhUQ2cxZEZVdndvUkp2Q0dPN2ZYbFVGOHI4dUZabUR4RDY3M2dMRUQxaUlhczU4Y0d2ZHdUZUg3c0lPek5NR3kwLTNkY0xHV1Biejlsd3FkM2ZzeTdSRnB1RDVIM3FlZ1E": "2026-12-05T05:00:15+00:00",
   "news:oY3h6WU92Vkh3anFram1NR2p6c3hiUW5jMUhBUEVfZ2JvN0JXbF9hN0tjSmJRVlA3dDUwUC1JXzJsdGVGcjhlRjBUYWdKcTk2OVBWUHFKcGY1YTV5aVVTVGsycThWWEpzcTdmT3V3S2tXLWVacVR2LXVkcHdHU2c": "2026-12-01T07:30:15+00:00",
   "news:oY3lnVVVHckRqLV80UDcyZjRjOU5yUlAzVE5vX2ZSalRQalRzZHk2RUpldzVXNWRjWVI1OGJLd0JnVERVSVg2RjZveVlUUFk0N3VfWlJfZEdpeHpNYmpkOGFrc1NDMFc1cXpNR0VaSGFCYVhmUGdqRDFtd2N6U0o": "2026-11-23T23:30:13+00:00",
   "news:oYUFXN2VxVjluLTQ4X3I3T2Y1UkdSbHM2cnpSX190eW5iSjA1MHRPNXFHVGhwckZwZDljRG9hT3F6THlKeEJ4bHpucnRTazQ2UlA1WGhJei1aYndmZ0dOZmctUDF4c29ldmc5cjdmZ19ORFh6c1EtWS1icWd5Zno": "2026-11-27T11:00:19+00:00",
@@ -13230,6 +13232,7 @@
   "news:sTERUNHVBT01hSlVIWUhLZTBMTXJJMWU1MnJWMFNQZWdOTUNvYnhMdHVnblNhUnI3a2ZuT2JKM21yRGtEalRHVXJQN2tuWnhJVGRoYlNtTWRtclhHVHlwM2g4azhSYmNkQmlmaHowQmlNbzRlT3BOTVFCYy1JMVo": "2026-11-26T15:00:22+00:00",
   "news:sTHhVU0xhZmloOU9TZWFmc05FNDU4bXZwNGhvY2xBb0VVYVdyMzRLZmpfcTNxcWk1V2c3dnNDRmpYWWJLbHRhNmJJcW14dExMaFdjakk3RHgzN1hQaFJJa3ZSZm9mREFQanA3Q2FrSXBiNS1ud3pyNml2ZGd3QXc": "2026-12-04T23:00:15+00:00",
   "news:sUmI0cGZreUZtQzQydkZYamptTGdNVktMQ016LWYxMHpVc0R6aTRCQ2I5dEtSYVVCbGpHU0FhbUxjNVlObmRoQ1pqR1NpYzA4LWtUM083LW9nU05EZ2pBaFVtZkhOcUNhSEhSNWdzUEhkYU1zei1PLUxFak9Fd2c": "2026-11-29T13:00:16+00:00",
+  "news:sUy1fc3FodmtsS1pwZ0k4N0tHTTJBYXBqYkRKcWpHdWJHdmU0N1QxQ3FMMEF3MlVCazhBYmNjQnVNYTRuWmdLcmVCVVFMUTBER295VnhoOEhwN0xjSHVtQW90Rm5ScHZObnBUVy1Calh6cGc2OGwxTGZ4ZDBLVVE": "2026-12-05T05:00:15+00:00",
   "news:sUzFBdU5PY0VsNERsWXZfWFowUVhLUmxoaFhSUFdSRlZfYk11a0dFY2lDMEJBSjhMRFNvOUhjYkh4UTFLSHJneVQxbE93dmlXZ01LSk1jenVHOWZqUFkxY3Eyc0t0c3lQMGdWbEp0dV82c211aTBvbXgwU1ZFbEk": "2026-12-04T17:30:17+00:00",
   "news:sV1ZNVVpXMjBZcm14QzNEZEVSLTZqNTktcXd5WVlQS05Tdmg3YVV3WUM3R1JqdENVampveUlrV05COXZoZXJnN0RoSFZIT0lWRkpBUUdDZzJNQnNUanRsZDNtSllSMkdtM09FNERHRGVCX3RMU0V0S3U2LW80VVE": "2026-12-04T19:00:20+00:00",
   "news:sV2pzUjRacWhBTFJoQ25Rb19IQ2xNMjZFb1FwRlR0RTNiV0FER1NyUHNuc1ZEaXNtSi1KMmVxTnRJUlFkZnVMNVBEZ1RlREJSX0VRSUlmbjBWaFpCd2x1azBnaHh5bExHODdNZ1ZiUExCV0ZGM2Y2S2d1d2xaQXc": "2026-12-03T21:00:20+00:00",
@@ -14987,79 +14990,9 @@
   "sec:9999999995-26-003011": "2026-11-25T07:00:17+00:00"
  },
  "watch": {
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "earnSeen": [],
-  "fired": {
-   "ADBE": {
-    "move": 3
-   },
-   "AEM": {
-    "move": 3
-   },
-   "AMZN": {},
-   "AOS": {},
-   "AVGO": {
-    "move": 6
-   },
-   "BE": {
-    "move": 6
-   },
-   "CBOE": {},
-   "CTSH": {
-    "move": 3
-   },
-   "DINO": {},
-   "EVR": {},
-   "FIX": {
-    "move": 6
-   },
-   "FSLR": {
-    "move": 3
-   },
-   "FSS": {},
-   "G": {
-    "move": 3
-   },
-   "GL": {},
-   "MATX": {
-    "ma": true
-   },
-   "MLI": {},
-   "MP": {
-    "move": 6,
-    "vol": true
-   },
-   "NEU": {},
-   "NUTX": {
-    "move": 3
-   },
-   "NVDA": {
-    "move": 6,
-    "vol": true
-   },
-   "PDD": {},
-   "PGR": {},
-   "PHM": {},
-   "PYPL": {},
-   "RGLD": {
-    "move": 3
-   },
-   "ROST": {},
-   "SEIC": {},
-   "SNA": {},
-   "SSD": {},
-   "STRL": {
-    "move": 9
-   },
-   "TMUS": {},
-   "TRV": {},
-   "TSM": {
-    "move": 3
-   },
-   "VMI": {},
-   "WRB": {},
-   "WTS": {}
-  },
+  "fired": {},
   "gradeSeen": "2026-12-03",
   "lastScan": {
    "alerts": 1,
