@@ -1,8 +1,11 @@
 {
  "episodes": {},
- "lastBig": {},
- "lastNew": 0,
- "lastRun": "2026-11-23T08:54:45+00:00",
+ "lastBig": {
+  "NVDA": "2026-11-27"
+ },
+ "lastNew": 4,
+ "lastRun": "2026-12-07T09:43:01+00:00",
  "lastScored": 0,
+ "lastWeek": "2026-12-04",
  "rulesHash": "7bdaf47024ad68b1"
 }
