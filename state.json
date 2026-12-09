@@ -40,332 +40,332 @@
   }
  ],
  "lastCounts": {
-  "checked": 1472,
-  "new": 25,
-  "pushed": 1
+  "checked": 1380,
+  "new": 17,
+  "pushed": 0
  },
- "lastRun": "2026-12-09T19:00:17+00:00",
+ "lastRun": "2026-12-09T19:30:16+00:00",
  "news_count": {},
  "news_count_day": "2026-12-09",
  "quotes": {
   "ADBE": {
-   "asOf": "2026-12-09T19:00+00:00",
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
-   "dayPct": -4.44,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": -5.5,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
    "prevClose": 220.58,
-   "price": 210.79,
+   "price": 208.44,
    "src": "Yahoo Finance chart API",
-   "weekPct": -5.39
+   "weekPct": -6.45
   },
   "AEM": {
-   "asOf": "2026-12-09T19:00+00:00",
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
-   "dayPct": -0.86,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": -1.27,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
    "prevClose": 179.89,
-   "price": 178.35,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 2.27
-  },
-  "AVGO": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": 0.16,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 312.04,
-   "price": 312.53,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -8.18
-  },
-  "CBOE": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.34,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 388.74,
-   "price": 387.4,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 5.03
-  },
-  "DINO": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.79,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 87.44,
-   "price": 86.75,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -5.04
-  },
-  "FSS": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": 1.64,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 112.41,
-   "price": 114.255,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -1.99
-  },
-  "GC=F": {
-   "asOf": "2026-12-09T18:50+00:00",
-   "currency": "USD",
-   "dayPct": 0.22,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 3797.1001,
-   "price": 3805.4,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 3.42
-  },
-  "GLD": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.02,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 344.61,
-   "price": 344.54,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 2.72
-  },
-  "IWM": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.34,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 270.49,
-   "price": 269.58,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -2.67
-  },
-  "MATX": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.06,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 202.05,
-   "price": 201.92,
+   "price": 177.61,
    "src": "Yahoo Finance chart API",
    "weekPct": 1.85
   },
-  "MLI": {
-   "asOf": "2026-12-09T19:00+00:00",
+  "AVGO": {
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
-   "dayPct": -0.75,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": -0.67,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
-   "prevClose": 52.18,
-   "price": 51.79,
+   "prevClose": 312.04,
+   "price": 309.95,
    "src": "Yahoo Finance chart API",
-   "weekPct": -2.65
+   "weekPct": -8.93
   },
-  "MP": {
-   "asOf": "2026-12-09T19:00+00:00",
+  "CBOE": {
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
-   "dayPct": 1.77,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": -0.41,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
-   "prevClose": 36.45,
-   "price": 37.095,
+   "prevClose": 388.74,
+   "price": 387.145,
    "src": "Yahoo Finance chart API",
-   "weekPct": -8.86
+   "weekPct": 4.96
   },
-  "NEM": {
-   "asOf": "2026-12-09T19:00+00:00",
+  "DINO": {
+   "asOf": "2026-12-09T19:29+00:00",
    "currency": "USD",
-   "dayPct": -0.18,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": -0.99,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
-   "prevClose": 111.36,
-   "price": 111.155,
+   "prevClose": 87.44,
+   "price": 86.57,
    "src": "Yahoo Finance chart API",
-   "weekPct": 2.67
+   "weekPct": -5.23
   },
-  "NVDA": {
-   "asOf": "2026-12-09T19:00+00:00",
+  "FSS": {
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
-   "dayPct": 1.37,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": 1.82,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
-   "prevClose": 129.86,
-   "price": 131.645,
+   "prevClose": 112.41,
+   "price": 114.46,
    "src": "Yahoo Finance chart API",
-   "weekPct": -13.23
+   "weekPct": -1.82
   },
-  "PDD": {
-   "asOf": "2026-12-09T19:00+00:00",
+  "GC=F": {
+   "asOf": "2026-12-09T19:20+00:00",
    "currency": "USD",
-   "dayPct": 0.15,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": -1.15,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
-   "prevClose": 89.15,
-   "price": 89.28,
+   "prevClose": 3797.1001,
+   "price": 3753.6,
    "src": "Yahoo Finance chart API",
-   "weekPct": 2.76
+   "weekPct": 2.01
   },
-  "PGR": {
-   "asOf": "2026-12-09T19:00+00:00",
+  "GLD": {
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
-   "dayPct": -0.4,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": -0.7,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
-   "prevClose": 231.57,
-   "price": 230.64,
+   "prevClose": 344.61,
+   "price": 342.2,
    "src": "Yahoo Finance chart API",
-   "weekPct": 0.55
+   "weekPct": 2.02
   },
-  "PHM": {
-   "asOf": "2026-12-09T19:00+00:00",
+  "IWM": {
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
-   "dayPct": 1.54,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": -0.6,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
-   "prevClose": 123.12,
-   "price": 125.02,
+   "prevClose": 270.49,
+   "price": 268.86,
    "src": "Yahoo Finance chart API",
-   "weekPct": -1.54
+   "weekPct": -2.93
   },
-  "ROST": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.16,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 194.67,
-   "price": 194.35,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -6.39
-  },
-  "SEIC": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.92,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 107.52,
-   "price": 106.53,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 0.23
-  },
-  "SI=F": {
-   "asOf": "2026-12-09T18:50+00:00",
-   "currency": "USD",
-   "dayPct": 2.46,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 44.924,
-   "price": 46.03,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 4.05
-  },
-  "SLV": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": 0.66,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 40.72,
-   "price": 40.99,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 1.84
-  },
-  "SPY": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.45,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 724.36,
-   "price": 721.09,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -2.41
-  },
-  "SSD": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.83,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 194.3,
-   "price": 192.68,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -1.38
-  },
-  "TMUS": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -1.92,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 165.34,
-   "price": 162.165,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -6.6
-  },
-  "TRV": {
-   "asOf": "2026-12-09T19:00+00:00",
-   "currency": "USD",
-   "dayPct": -0.73,
-   "fetchedAt": "2026-12-09T19:00+00:00",
-   "lastBar": "2026-12-09",
-   "prevClose": 408.5,
-   "price": 405.525,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -0.62
-  },
-  "TSM": {
-   "asOf": "2026-12-09T19:00+00:00",
+  "MATX": {
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
    "dayPct": -0.56,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
-   "prevClose": 337.64,
-   "price": 335.75,
+   "prevClose": 202.05,
+   "price": 200.92,
    "src": "Yahoo Finance chart API",
-   "weekPct": -9.41
+   "weekPct": 1.34
   },
-  "VTI": {
-   "asOf": "2026-12-09T19:00+00:00",
+  "MLI": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": -0.96,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 52.18,
+   "price": 51.68,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -2.86
+  },
+  "MP": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": 2.12,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 36.45,
+   "price": 37.221,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -8.55
+  },
+  "NEM": {
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
    "dayPct": -0.45,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 111.36,
+   "price": 110.86,
+   "src": "Yahoo Finance chart API",
+   "weekPct": 2.4
+  },
+  "NVDA": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": 0.45,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 129.86,
+   "price": 130.45,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -14.02
+  },
+  "PDD": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": 0.09,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 89.15,
+   "price": 89.23,
+   "src": "Yahoo Finance chart API",
+   "weekPct": 2.7
+  },
+  "PGR": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": -0.35,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 231.57,
+   "price": 230.76,
+   "src": "Yahoo Finance chart API",
+   "weekPct": 0.61
+  },
+  "PHM": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": 1.04,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 123.12,
+   "price": 124.395,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -2.04
+  },
+  "ROST": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": -0.06,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 194.67,
+   "price": 194.55,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -6.3
+  },
+  "SEIC": {
+   "asOf": "2026-12-09T19:29+00:00",
+   "currency": "USD",
+   "dayPct": -1.61,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 107.52,
+   "price": 105.79,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -0.47
+  },
+  "SI=F": {
+   "asOf": "2026-12-09T19:20+00:00",
+   "currency": "USD",
+   "dayPct": 0.27,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 44.924,
+   "price": 45.045,
+   "src": "Yahoo Finance chart API",
+   "weekPct": 1.83
+  },
+  "SLV": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": -0.31,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 40.72,
+   "price": 40.592,
+   "src": "Yahoo Finance chart API",
+   "weekPct": 0.85
+  },
+  "SPY": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": -0.94,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 724.36,
+   "price": 717.57,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -2.88
+  },
+  "SSD": {
+   "asOf": "2026-12-09T19:23+00:00",
+   "currency": "USD",
+   "dayPct": -1.44,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 194.3,
+   "price": 191.505,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -1.98
+  },
+  "TMUS": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": -2.08,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 165.34,
+   "price": 161.9,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -6.75
+  },
+  "TRV": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": -0.72,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 408.5,
+   "price": 405.575,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -0.6
+  },
+  "TSM": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": -1.21,
+   "fetchedAt": "2026-12-09T19:30+00:00",
+   "lastBar": "2026-12-09",
+   "prevClose": 337.64,
+   "price": 333.55,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -10.0
+  },
+  "VTI": {
+   "asOf": "2026-12-09T19:30+00:00",
+   "currency": "USD",
+   "dayPct": -0.92,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
    "prevClose": 357.76,
-   "price": 356.15,
+   "price": 354.48,
    "src": "Yahoo Finance chart API",
-   "weekPct": -2.29
+   "weekPct": -2.75
   },
   "WRB": {
-   "asOf": "2026-12-09T19:00+00:00",
+   "asOf": "2026-12-09T19:30+00:00",
    "currency": "USD",
-   "dayPct": -0.97,
-   "fetchedAt": "2026-12-09T19:00+00:00",
+   "dayPct": -0.88,
+   "fetchedAt": "2026-12-09T19:30+00:00",
    "lastBar": "2026-12-09",
    "prevClose": 76.86,
-   "price": 76.115,
+   "price": 76.18,
    "src": "Yahoo Finance chart API",
-   "weekPct": -1.58
+   "weekPct": -1.5
   }
  },
  "quotesMeta": {
-  "at": "2026-12-09T19:00+00:00",
+  "at": "2026-12-09T19:30+00:00",
   "of": 28,
   "ok": 28
  },
  "quotesRatio": {
-  "asOf": "2026-12-09T19:00+00:00",
+  "asOf": "2026-12-09T19:30+00:00",
   "note": "COMEX front-month futures (usually 0-1.5% above spot)",
-  "ratio": 82.67
+  "ratio": 83.33
  },
  "recent_titles": [
   {
@@ -515,6 +515,7 @@
   "news:0SWdiUVFiSzBEdHFBZDBVTklGSS1zY2VxT05wdFYybXo5RWJGSWlVRmpTQ1ZFUU9TQllKejF1MVo1b0QtdzkwZnpLVG4xNmV1VUZBbmlDVnRQTzVrUHZmb2dUVmhmV3lTOUxzV2EzWDYtRnR0UlJ5N0VTS0p4WWk": "2026-11-26T03:00:16+00:00",
   "news:0SjFsbFkxR1hRZ1YzNzBmYVM4aUZGQVludEptcDU1dkJOdnNfWFN2dEs0U1F3M19TQUZIQ2pPc290b2NEalpUSkJGUTh6X1QtZHpYMzRnaklKQWhjTkZZNFczbC1NOW9HMVJIZ3JJNl9XYS04NXdZTFBQTzIxLVU": "2026-12-01T18:30:17+00:00",
   "news:0SmhXRWFsR1VFbEtGcmVEbGtkcWxtQUxIU3NGTkh6dzVpVWVsSWVkSUtqWDFMZ0kxYTVpcGF1VmdSdHhzRWxoRndiS29RZ1Ewd2RaRGp4NURIYVNkT2Uxam5vQWVaalRzZ2dDby1yLTFmSk5iclFMbDNMU1NLeFo": "2026-11-26T13:00:16+00:00",
+  "news:0T01jWjFOaHQwVFhxaDdCUndHcEl0MEt4amNtSzU5WWp0NHdOTVFyYW82OUpLM2YwNzZBUEdaVWVab3RJSjItMTBUbkQzQzY3Vk9IdXpoTTF1MUFMTC1jc1BVblM1MG9mbEZuY3FKMjZKVEZ4TkFtWDNOSHQ4Umc": "2026-12-09T19:30:16+00:00",
   "news:0T3RhU2lYYUJRbWo0REhZUTRfdnBuVVoxWkJhdzlwSmhBQWJSSFVkQ201R0FMdkRLTmxUbTROaEU5Slo1WWhiM2ZWWGUyeU8weUI4NGlCNlNRcFNvM1FXdFRPMS1RNzBYZ3g2ZS1jRnNRTVRONVl1MVh2V1BYWXM": "2026-12-03T18:00:20+00:00",
   "news:0THNyeVZFcjBkNW1uUnZJLVAxR2cyN2VEeGt1Q0hTY0tiR0dmbDFRQTUyeU5FY2VjNTFnTmFWMzNTX2lNU0d3TWM5Nm1NNEhKaWFETDA0UUp5VVI3ckdnRTBzbkNtM3pKNVM4S1VwRWdWaHpkaUROdUtvZ00teGc": "2026-12-08T01:44:29+00:00",
   "news:0TVJ3TzhZcHpwUW5ZX2h2bmo3NzRvYk5kMzA3Wm1CdU1CM29Ka1FiQXMyMGVyU1ZUQmxuOGRSTXVSSE5WblVIWER0b0l6dGFGY1o4Wlk2YlM0VU16cHhVNHJDN2xVOWF2LXVSRFlHSllwNmU0bXdPNHNiMy03amc": "2026-12-01T05:00:16+00:00",
@@ -1495,6 +1496,7 @@
   "news:4xd21UbVh2c1MtY3dnNmtiM3M1ZjA3QnR6WF9ZeXlfaDQwcVUwSFZOMENaTDE5MzZERXpaNVpFdm0yVXNTNFhaVlhDZHBzeXVJWjR6YWtLQ0hMaGxZUFFNNDhKTENMRFYyVmNmTWdfOUhJQXpBRVg3TTdaMEhFUQ": "2026-12-04T17:30:17+00:00",
   "news:4yNnRCN19JTFNjMjBkb0Z5bEMxWUZFNTVHSjFGckNjZHVqTUlvWXZmWmotOWRuUlJnZVIxQ0NzdlFFa1dIRW9uOXpVZzhST3lZSG1mOWR2ektEZzBsZG1HSVZybmt3VS1XX3pSeFItOEhxRC1zYnRZdTVwLXkxWQ": "2026-11-26T00:30:20+00:00",
   "news:4yd1N4UHU4alVSaEVSV3ZaaUdxWG9kZnpMaExQTTJUVDl5ajVqWTBMWS1rVEZyQUM4Q1QtQkZDX1M1aEZ1UjRhY01YbDRoQk94X2hfbGdwelZMSDBETWdia2txOHRUUFV3aXBzOHNrYzdqaExpaTRZOGl1dkZKUQ": "2026-12-04T21:00:20+00:00",
+  "news:4zRXFXWWhKMFYtZjJvUlVXRFZTa2ZKUFhSMnpuSXg4Zl9Jb0hPSGNIbEVpSl9kRlloNk00WmJnNEdZNUppYmN6M3Z0SjB0OFhKdHR1elFhdDR0N1A3U0ZxSl9sTXYzdjNHSkE2TUE5WUhHR1h3YkpZZlRRVWRHQg": "2026-12-09T19:30:16+00:00",
   "news:4zVlFtbGRIQmVoVjFiTGJVNHJjaHFQRkpnYXg0NFdIT3F5MGlnV09WTk45QU83cHRULXVzdGdpYUw0NDFfM3JNT2VYVEFZTzFrc0gzbXA1UmxrdTRHby1YX3hHaGRCWm91ZzZUb3dvRmpTZlVreUs5b011WGpKeg": "2026-12-09T07:00:22+00:00",
   "news:4zWldwdFlmNk5YYlpUN1RONE52c2JPejdFYUw2R2x3Y2tQQVhsYS1zeWdqVm1kVFhtR3FibFh3TXVRZG9DdGpBYTdCai15N0JELVZSajkxNUdtaVA2RXRySFFGdEpmSzJieUUtRFdWQzFqeXFKaEhvRGdrN1Fwdw": "2026-12-04T10:30:13+00:00",
   "news:50Nk1rM3RaRWE1djdEVmpPVU5mSDZzM3pHOTFScGZoWlpvMnhHd1RQVmRIamtBWmVXMUpMTU1sdHljekE0WlhzYk82NXJRdzROUlJtVEt6NXRvUWsyTnJyUGJlWER6TTRhX1pSejQ3R1VOSzlvR3FISXNyOHRDVw": "2026-12-01T16:30:14+00:00",
@@ -2478,6 +2480,7 @@
   "news:BjTVNBdExMVDlKTlRsZjkyNVZmVzdLVi1sTUVpTVVJWkdqV0ZSNUx5Q1g0MUc4blp2NlJoOHFZVXpVVXBXTy1LYng1Z3VsQ005bEl2V29rcWplTXVubUlYV3VadWNJTTRYaVg4anpYR3hQNHhVcHZsVWpxMGRsQQ": "2026-12-07T20:00:18+00:00",
   "news:BjcE1aNjBMZkx1bC1hMllUYTV5UWh3WnBiV1JlUElrUWh4Q3ctSFYtbTNSVnNOajkxcEExNjR4V0loUDJTUzkwVVpaZ2hPVW9LVWR1OWFkaUl3ZzBmVUVJdWRnNV9vZUJoTmRpX0NpRXVXdGtJR2otVjVldHRpQQ": "2026-11-30T14:00:20+00:00",
   "news:BkTTY0OFhpT1A3WVNUeE9qWDBha214ZzhxR3hnbG9vZUs2dUx4OWFyZkhIb25YZHF6YmtELVhPRFJMOHBPMjVWOXl2NXVsZ2MtMUozbndCM0o5bXRyaENVSW9BU1Brdk1kbEM4MlZFdW1rRk94T2NmNTNuRWJ2bw": "2026-12-08T20:30:16+00:00",
+  "news:BkdDNoRHh4bG90NFZiOFNfcmNjME80T09vR3lhaWJ4a25QcnFEaFctYmxEWWZ5YzFva3A0TWhia3hYNFJkWnh3aDlwNUFkQTVKNUJFNlFrbTVVSWZvejFUUFBraG8xY3NySWpGeDVtTGVpbDBQNFhqanhURzB4QQ": "2026-12-09T19:30:16+00:00",
   "news:BlNHVJaUFBd1NwQWNkQ1BnT0tmNF9wdUEtdVg0OHA2QzVKVDhPYUxlOEJIWl9NQ2NobkNSVnhycWQzcFdsa3hLa282R2F1b1ZjY3RyTmRRb1ZBOUxwM1A3Z3Z3SlBoVnJzT1lhczNIQmhhckZZeVNvQ2pBbWlidw": "2026-11-27T11:30:12+00:00",
   "news:BlTEtiV1UwRUtPRlVKMWR0aVVGWXU1MmJNNEJqNDVGMDlQeWVVNzRJOUhleHVZVGRGT1dUeGRsMkxXbWVWVER5QjF3UTM3ejJoaUV3akNZYkxHMHdhaE1MbWhIY0g1UUFIUGJCTXZqUmI4UkY3NG5nM19FZTg1Zw": "2026-12-01T19:00:18+00:00",
   "news:BlUGNMZUVFaG13VmVWdmpsbTVucUhERmRXZkk0MGQ2RFAwdVBjT0dpSE5lUWVGUGZoRS04RFRYTzU5ZEw4MnJRUFZ2NVhwMWVVb1l3UnVNcFBaY21abll1MHVxcXEzV2FfRnlSeVZkZWhkRFdoa054b0hEM0w5OA": "2026-11-26T17:00:16+00:00",
@@ -3130,6 +3133,7 @@
   "news:CBMiW0FVX3lxTE55NS10ZXowQ0RuRnM4aEVWRXdPWjlCaXQ1c3hESFNmd3FBejRrZGtfczF1U0RpMVJmRVhpZ3oxY0F2aXg1U0NvTUgxWkRYRUEzYzdPSFNLN3lkMmM": "2026-11-27T02:00:15+00:00",
   "news:CBMiW0FVX3lxTE5BRVR1LTlQejFyOEd6SUNzVDF6c21qTzdEZ0RvSUhUZ2VJeEdjbHVQbXEwRWVPdE9LQjAwV3pOcVVYY21mcTh6a1Q3N2QxV09EcEdXRzBSbW5Pazg": "2026-12-09T02:00:16+00:00",
   "news:CBMiW0FVX3lxTE5BRjN4aVQ2aG5lWDZsNE9HTEtrV1p6b2lyQ0xMdFZUQ2tCTVpGLUl2SlJia2U3UnlfYmxGUDU3QkJqWDVmdzN6LUpqU3RoWWZoQWhEZEo2bGhLUTA": "2026-12-02T16:00:19+00:00",
+  "news:CBMiW0FVX3lxTE5JMl9la1lJMFYycVdQSGg0TmVqRXJoNURaTjIzdHE3MWxmUzh1enJZUFN3ZlpRd1g0dzB0NUVsdnZjN2M0WTNJWFpYY0toS0pGSEI0bW9aOGpWY3M": "2026-12-09T19:30:16+00:00",
   "news:CBMiW0FVX3lxTE5NT2pvVU1iSXU3d1RRQlAwaTU2b0hkQVR0WDVPNzVyMUlTZmdvZmViNWV2WDFVQk1nYzhCQm5WclpYRUNjOGtkS2NxYzQ3VXY4X3VxYkdVNVNTRFU": "2026-11-29T11:00:16+00:00",
   "news:CBMiW0FVX3lxTE5PUWtRYWsxTUp0VEJsemFDS1liUTFUd0o2ZG9ZN1IyZG9KMExZUnBySmFTbnFxZGRPdlVKSzdVNGl2d205a085TlpSUXZjY0NSclV2VmVrZEtaRUk": "2026-11-27T07:30:13+00:00",
   "news:CBMiW0FVX3lxTE5SQzJlSnJVb0diTWdQbnpGZ3MxOFlrU2VmNjlTWEs1aFlQcDBNd1VQYjBUS2NiU2ZUU2hUSzVCOWZDcmhrT0FUNXVXbndoTFZaQ0M0aFZzbHRBRE0": "2026-12-02T17:00:20+00:00",
@@ -3498,6 +3502,7 @@
   "news:CBMiYEFVX3lxTE0xeHh1TkF0WUhkaDRBYlI0YllFRHBvcWZKQmVSYms3U2M3NFFGSTFkRzllTTJFZmlkVlNfZmt6SzAzTU9UR0hHbndCOWNKck5uNXBYVWgxa3Y5U21Xb09RZA": "2026-11-26T07:00:14+00:00",
   "news:CBMiYEFVX3lxTE0yUHpVWGRQZGx1Z29vX3FxNDhCSmlxU2ZTcWJsWEpWYkRYNTlwMnhvLWpibVh3NW45WHNmVndBLUpTZGZFaEl6QjZ0RzhFTXA0MmJrdHE2cFpxLVhoOFJLeg": "2026-11-29T20:00:13+00:00",
   "news:CBMiYEFVX3lxTE10M2NDLTBqeEhPZ3lwU3p6cXBWTmhLNzlDU0NueDh4aHQzbG55aGZxb1dLR2J0a2VhZW5LYjJNdjItVXl3dnVCYUYwdWNGanE1dmJnSENCdzdZQl81VV9CQg": "2026-11-24T17:30:19+00:00",
+  "news:CBMiYEFVX3lxTE14ZHpUU1h3U20zZm9EdXZ6dTY4dE9zVUFzbmRRWGpjanhFLXlNU3ZXejlidVFMNHdYSDNDdE1venV0aG1QNDBiUFIxT3ktMWlWZmlJbFZPX0IxY3hpbkQ1bw": "2026-12-09T19:30:16+00:00",
   "news:CBMiYEFVX3lxTE1CUS1hNVBBRExJTkdyN1NHR1NzdzlJempqYzNqdjJMMkl4cVpWWVcyMmpaZGJwb0VHcHQzbmJGYnB1Z1BlZ2tLby1TUDRrWGlVOHFYRWFtMmN6eWc1R3k0Yg": "2026-11-30T14:00:20+00:00",
   "news:CBMiYEFVX3lxTE1CaGhoT1R3YXZ0VDk0M29QY3FZNk9JemhySUtucjlyeTNrSVp0SWdJOFBiZHYzOWxiN0RsXzJGRU9iVXpyeVJvclFjU3JPb2ZndTNGLXRqTTBqZjJ1eWN5LQ": "2026-12-09T13:30:14+00:00",
   "news:CBMiYEFVX3lxTE1IU21LaGQ3eXN5WDdtVC00S2V4clY1ZF9iREZJRDkwLU9VV3BpazU0MFVzenp0dXU4cVpTZWQzcEkzY0VkNzZLWE1yV0xPX2oyaVhwVWdyN21UelRHTmJsOQ": "2026-12-05T14:30:14+00:00",
@@ -3790,6 +3795,7 @@
   "news:CBMiZEFVX3lxTE9Fb2JXRC10blExMU1vcUlkM1dreUxjT0tmT2ptbWx6R1RwOVh1Wk9MMU9ZNWlPbWc0WktQSUZ4VjlQTG5XMHYwZ2JvWVpXdmNhZUtrTWZRMWprV2pHRnRaZFI2M3k": "2026-11-30T11:00:17+00:00",
   "news:CBMiZEFVX3lxTE9IWmNpcTRlWmIxelVFR09Kbzk4VTZoUUp0LTlRMmJHbmJTVExXT2lfTWZaWGtsTTB6VjJZOTVHNVhyU1ZGT1JiTmJ0ZjQxeUEwRXFyeTRNNmtFUUFBdDlMdlVkdm4": "2026-11-29T18:00:15+00:00",
   "news:CBMiZEFVX3lxTE9QTjhfN2wzVWFUbzVBbUtVT2x4UWJ3Ym11ZWctM3d5a2pTUnpqNndYNTRSdEtUZGY1VWpwU2RUM1R5ZENFSmJrVEdySWpsM3pnLW9LZjVuc0hNTUJoWWhRdjRHeEI": "2026-12-02T08:00:19+00:00",
+  "news:CBMiZEFVX3lxTE9QYWN1R3VsTi1OVWZSem1BTUc3clZuZndSV1hsNkx3UW9VUWdfeDdGZVB6WnJPV1JRc01FV2NuYUZFSDI5cVp3c0h5VU91MW1paENOcE9ULTlTaTZTbEljNXFfUEg": "2026-12-09T19:30:16+00:00",
   "news:CBMiZEFVX3lxTE9SMzFfY2t2bDhFTXN1X3VXRHJNdFZqWW5JRmxtUkE5T2NiZ2M3RHBrNjVWdFp4cTNpamlsMjR4SDZ1aHpiWnBYRG5uN0Jib2VVdlFhcGMxOWE2YjUtUk9nS0pBQ2s": "2026-12-06T07:00:16+00:00",
   "news:CBMiZEFVX3lxTE9SaXhGQW9jdHRTVHNxYVRPUGtKT2dxYmU0RUlKbFBqdTFXcGZXdkZtRDFuRlVnMmpKYVJZWWZudEQtV1QtSjAzNVdseUFEbWMtSHdmT2tVam5UUHZWNDRxeHkxakc": "2026-11-24T02:30:14+00:00",
   "news:CBMiZEFVX3lxTE9UR0dPSk5HRElwcXZva2lLUW14SGtvZ3NCM0JMV3FuVkc4NGpESHFvZDA4X1NVSVlTeF9KSmlyb00xVFI5WlRwZENXQWh6bGFVR2RGb3NwOFh5TTJvNXRmZWZxOEE": "2026-12-01T11:30:13+00:00",
@@ -4386,6 +4392,7 @@
   "news:CBMic0FVX3lxTE11b3NkS3E3U3hLd0hKZnpvcS05SExjQ2lVMDJ3M0hYeVh3SzNXb0tnS1BOY1R6RTNUdzNQWVBGN3dqTE9SS21VcnZYblFWY3c1azB6cUxZNmNNTV83dlV3M05UbGI4YlVWQmZ4b3U5aGNxd0U": "2026-11-24T02:00:17+00:00",
   "news:CBMic0FVX3lxTE12c0QzbTg3SVA1Yl90b2N1VzdsNFQtRVhJWnhtU0xfVDRPSWJqVDJFM005eG41WTR2SDdLQTVkWDNmVzlKbVduVG42MzdNYjhMaUlac3IwaVBIbXBwYmVYR3FXUVFWN211NDl5cVRxODI4M2s": "2026-11-29T04:30:14+00:00",
   "news:CBMic0FVX3lxTE15WVVvb2liZHpCWTY1TDkwOURrU043dzNzbG95N0I4RVkzZHNEUVFRVUItczJ2bFc3eXhwaTktRm51VzVkWkh4Y3pZS25kdm9JOEdWTnZaaHdIYmFHR1dXSVRPRV9wWFJHZGptQW01WWszd3M": "2026-11-29T11:30:14+00:00",
+  "news:CBMic0FVX3lxTE16TVhtaENLQ2lrVWwwMGhCejB6SUtvdTR2RHpfa0xyd1lCQUlLYVFKbUFHal9tX3JKekRlQUdydklrVTl2RU53azh2S3ZmTF9yS3pITHBEQWtRa0hCcUoyU2dBaGJBY1BxRmJvUFVkS3FMaHc": "2026-12-09T19:30:16+00:00",
   "news:CBMic0FVX3lxTE1EVmNCM1RIc2h1WnQweV9pZGgwbW80ZW5QMjNvZDA4VVgwLWl3Q0w1MnVCa3d1LTlXTVpYaGVOU1c5WExFNTJCc0dmaXVzMDhwWlpPZ0E3Wm5sTHV3TGlfM2RITDB3TGladVRjT0xiRFQ1dGM": "2026-11-23T18:03:30+00:00",
   "news:CBMic0FVX3lxTE1FVzhKbVlEeDhRa3BXWDhsLUJvOEE1ZElvVkZweHZpM0V3OXh4VjBoTXpXQWtOUzd3eDQyYnJFcFg1Q2NWdnJUV3l5SS1hVkxZUHRkb2hKR2lJY2VJeFc1Wmk4V01RT0FMSjEtVjN5RFVhLTQ": "2026-11-30T18:00:26+00:00",
   "news:CBMic0FVX3lxTE1LWENobnJKNDhOZUZNbmlZSmFzS2tmZXlPc2FJRzViWDhtRGlJQ3R5eUFqNHpGaU1RY0tZZmVmVDZjSV94dnJ0TVpybGF4aUEzSGMxc0xtWGhVXzFSMFRIbEpIWmNuUGdZUHo2dmk1NnQ3ODA": "2026-11-26T13:30:13+00:00",
@@ -4511,6 +4518,7 @@
   "news:CBMicEFVX3lxTE91QUR2aU1QVU92cW0xV2RWS1ZPT21qZkZSTjlFYVZRU2h1cGJCUVhTOTJqRGoyVm5NRnlwRDRhc254ZTBkTHNXOUxsTHgxVk1EUHRfSmRnNzd0eXpMTU5lVTNaRmFUX255TzhqNVp4a0g": "2026-12-08T07:30:14+00:00",
   "news:CBMicEFVX3lxTE96VE9GNW4xRW54TmxybHRELWJBTzhPZkRER0lraTJYQlRZS3ROOUJrWDF6a1JsYjhVVkJjZG9jeEFKMDIyeUFpelFjbHpSZHptcHg1c016bDRZUGRlNUdjTVB6S1kxbFh1RWdEcGJFYk8": "2026-11-23T18:03:30+00:00",
   "news:CBMicEFVX3lxTE96bTVKYTVWNHJBYnIwU21JYXdtYm5jQ1FINHY1Sl9mSlpvTlQtc3VnR3JMWkg0UVZZMWl0aGlMcEpFWHF1ZURnaUtwQnNSQTFiMldZcFN0N0I2YkxRZE1KbE0xV3N2cWZPX0t4MWl2dHA": "2026-12-06T01:30:14+00:00",
+  "news:CBMicEFVX3lxTFA2TjFxTDMyZmRVQnB3OEh0QmhyVE5rTmk5a2xSVTFqLXZwVnZTT3hsV09RT1V0cEpKdWtQQ0FlM1VHWFBHd1VJY3RVS3ZtZnpaM2tWa3MwZnRfT1NBMEV2cW1RdU0xWmNMTXFHelVIeEQ": "2026-12-09T19:30:16+00:00",
   "news:CBMicEFVX3lxTFAzY1JSRHdzLVo3dUMtVmo4S2ozVXdndUpDbU03YTM0enJhbkpHZlJGN0lDbl9JWHotc3ljbHVGYkpsQU1hb1I2d29PTGljLVRPTWg3enl3NG1KckcyQ0dnMkw1bC02ZDliU0pITW5GMU4": "2026-11-24T19:00:23+00:00",
   "news:CBMicEFVX3lxTFB3UVJNak9zOGhoOTEwcWhMei1QVkJNTlVJWERRN3hzaWV0SGRJd2s5enFXMU8xQVNoNkstYkU3ZGEtSU5tbzNYTG9INmMzazAtNEdCSjRKd214WEF0d21jTm93RmhvOTVFTHRrakJRenk": "2026-12-04T01:57:00+00:00",
   "news:CBMicEFVX3lxTFB5R3d3d0hKQndjLUc3bGl3Tkk4dkZJN0wyUVR6Y05Da0RXR0Q5YUlwLXp0dm1PdVFkOXg0ZmdNTG1EZ085ZURsX3BfeGV2N2pGRUZjT1Y0QjhfRzlsbENnMHdGYm1DVTROeDc2cnBJSlU": "2026-11-26T21:30:17+00:00",
@@ -8096,6 +8104,7 @@
   "news:QeUEtMkFLeUxnZDBDOGppUFN6OVd5T2pNdFIyVDI2UVlDTzhrRFVfMEhqVll0Y3BYaTB5RjJaQnhWVFEtUkQ2aEtXTDRwSzNsQk9GSGdFLTIwSVhQNEM4TmE2NmI1c0NHdEJqcEVZWGd2WThLQnV6eVNEQk5MNmc": "2026-12-09T14:00:19+00:00",
   "news:QeUZGTWh2M1BPMHRWbTV2WlHSAWNBVV95cUxQY2ZNR1ZRVTltajdpR0tISDV2MWZieVVaTDBNN2dyMEM1VU9rTkVqajUtSE9tZk5EU3JyclhqQTZjUkplVm51SUxoR0VxOUVCWG41ejZndERmUFJiaTgzMm9WOXM": "2026-12-03T14:00:21+00:00",
   "news:QeXZnb21HV016QnQxaVkzRWQtUzhySW5ZTnd4OTlmeUZpQUIzWWpCME5kQzd6ejRQYUpBSWExTlZtdVZjMER3UHlROG14OHhYNFR1SzFXZXNZVjJnOWd5Z1FfWFd0WFJHaHo3dS1rbnFfY1BGOGxobVpURFJJQWo": "2026-12-04T13:30:17+00:00",
+  "news:Qi0zZVhRWENWLVZJS2c5aWpCdHZsTFpxZE1yLWhGTFdoTE9kQ29PQlY1eXFuV3pKcWRlLUFMVDkzb2NtVm9teWdvUlpCU2N2UXNYekhnQWtPRG5tMkEzSkdwWGVNSUtLcFZTX1IwWGZEclo4LVFkckF3TU8xTzRn": "2026-12-09T19:30:16+00:00",
   "news:Qi1xLXh3cWRrMkZxUGFQbS01WGhzUkNlRFFHa0ZGNFlxUmhzRmRIdGN2Z1pBU01OMWppbjNLbkFJenFrLVNkaXpmU1ZvczNnZFhOOU5tQWJ0cWN6dnRPMDdNXzRzQlBLYlpoc0NOYi15NWpneEhHRWZsYk9ZaWl1": "2026-12-05T04:00:14+00:00",
   "news:QjBiOHgzdmphRUc3N2JySjFEamZWWUMtNnZWazBLN0h3ODdWUThtUXZ2UTltOXRkT1pQZS1VMngzQVl3bmNuTjFvdFQtaW52b3kwNkJBc3NTMjhjVmFhcmFYamlDbVE0V185VEdnUVVmZUVZTy1rTnlUc2JPTjZR": "2026-11-25T10:30:15+00:00",
   "news:QjJxbW01cWtwTEx0SWJVd3laY3pQaFFsWGFhVzM0VUkxUGpqbWRueDAyX1pDZmZPanpvbDl5M3ZFWVVzWHpqS1d0R2pMYWw3SU8zN2prNnNqQkt4X25saXBsdXo4aXJEa013LU9RSDk5aWlFbFI5bW1JMElqOE93": "2026-12-06T23:00:18+00:00",
@@ -8265,6 +8274,7 @@
   "news:R25YZGZrX3dmOTFjOVZETWtZWWxGVW52VFROc0hWSnZQSThOX2k5VVdEcW9QU01kUFN6MHBhSUkxQ01xcUZuSVF6bUNYRmNKc1lpNW1LS1ZWSmtMVEhFcERzenhkVWllUk5VMllPMjQxd3gxSXB0bGVGRnRheDdn": "2026-12-09T12:00:21+00:00",
   "news:R29YQzN0a2VrNWJKY1pVbHN1MG5tUXl1b1ZwTVRJRWU0WW1YeENCSEVKWTRGbjNtNnJJT0I0cWVQQlJCNUV4ZGxJck5FM01JMFpoVlktWnEwdEU4MGtCUzQ2b2x0czZ4SmNERnBpUkFkdHpDXzJtZDZ5MlUyc0lV": "2026-11-30T09:46:02+00:00",
   "news:R29tNXFVQ0hHa2x6U1BuY295UjdpZmlhY2s1cmxhQ3A5czBROTlmNGRvMjNKaUJPajNEV24ydFdDNUlibGR3alVDeG9WOWxvQ2NDbGFINy12SS1sNnVDN05zZkxZMDNBNFEyUGlFVFNhOTFUdTFqMTdmaC02VFdB": "2026-11-24T07:00:16+00:00",
+  "news:R2FkanNDaGNMajM2M0tlU1AzblhDNEQwbW02RDJCcEZRcmgzNklHVUFGalNrWExKTWVVZmJhN2E3d0VXVC1mdlRUanZuOFl1NVJ2WS1hVTJTdkxzVGNaLVNKUjc2c0tQVTZkMUo3UU1rOHR2dzdvMlJnUk43UkZn": "2026-12-09T19:30:16+00:00",
   "news:R2MTFwVDRJYmtmdE5vdzFjRTBkcXhfTGMwQVF1YURfNlVvODlMSmo2Umx2M21WOWtmUkUxc2JqZ2ZKYjA2N0xrR0dVbVFjYXRoMDNTU2FLakhsa3JXclVWdE9HdWo3SThMcnY4SVpHZ3ViQmZGTFR2aERJdlp2aw": "2026-12-04T19:00:20+00:00",
   "news:R2MUVXRFVSdVhLOEYxOWVEYWpzd0NaNk5KUUdBZnNycHFTMGJqRHNGczR1bEw3UDVRQ0ZhNl9Fd05NdjF3Qmg2ME90a2p0a3NJclhuNnhWSTFGYWFHdTJDSTZrZEtXS280T2JzUHduNHJ6dzN2ZGN5c1JrMFlhSQ": "2026-11-24T16:00:18+00:00",
   "news:R2N4ZGlRS1I2aV8xSzdxbHJmNl9adzJGZHpzXzBHTVI5bjR4OHE5T0M5SmYwSW9WTnN2ZnFYamhtR2Y1eDRNY25wbkE4dFRfWHRIZlZ4YXlna3dmaV9hTFB2M3JTaG9iZ0ZhbVN6dVhTeU1EYnY2c3h5dW55d3FB": "2026-12-04T12:00:20+00:00",
@@ -12413,6 +12423,7 @@
   "news:ZmMXFmS1NDaDJhZUNvaW90cnRVTlFFdkNvTG5vYjRId3pSUkwtaUkwWjVjRkRFMThhTGhTeTBUTkUwdXA2MzV2WF9udWl5Y0tkQ1JmblE0bWdMRzBnUDFKRi0xeHp6bk5jVzlYRkZLckZWYnRYaXJuYjdNQlN4RQ": "2026-11-30T00:30:13+00:00",
   "news:ZmN2V2ZBYjJBdWR6eGdwTll1blV1NE9mNHZyVUUwNW42TkktQ1NsdkJxVHJLQmY1NzZzbGtfM3lVNzg3NTlXVlpjb2FYdWduZ2h6QkhxTXh0TG80aktzOHNHMDNmTnVsVFVRVjRYU2dnRzBIejQ2dExxQmVnemp1": "2026-11-24T14:00:20+00:00",
   "news:ZmR3NVE1bUVwNG1GZGJPWjluaTZTX1p3NW16WDYtRnF0dDk5NlZmSTZTa05nX0VSd0lUdVhTaFk3ZXI4SWpHZldHNkVfbkY4SGlQd1U0VUtRTklBNzVicU9YZUlIeHZBUkNKbXhqLWZnZUVIWElNZTNHQm9Bbk5N": "2026-11-23T18:03:30+00:00",
+  "news:ZmRXk0cW9lV0FybVM3SEV5dGo3NVJtOWE2amNwcENNalNEOTZZSXFURW1waVVaSHkwdkhXcGJxck5GTDVWM3JMYndzTVN1Z2p6SEk3V1U4Rm5KaGdEd2RDY01zT2tJc3dNMi1ZcUlPRV9yb01JM3Zxa0VERnIybw": "2026-12-09T19:30:16+00:00",
   "news:ZmRnBZZlpJUUZoWmFtVnhYeGpULXVaLWg3ZXNqbWZIdUc3UUtpZUpBY0lXMTd3ZkdOajhRYU9ib3RBbFBPVWtoYnR4UURRQUMxSWdNWHVtWmE4T2VBZWFUYVhLN1R3ZU9DanVOMWxsV0prazRIUXFOSDFwNDJBVQ": "2026-11-27T15:30:15+00:00",
   "news:ZmRqZHZjRzVzeXdjdFB4RVhId1p1X19EZ01zRW0tSmdTODVGM0R2R3BMelpSQ3N1UEpFSlNPdmJVMFZJS3oyQ3hwOGF2UDQ3U1pIcUZRS2kyZi03YlptME5BUnZ4MDZwT1NOcVFyVmtjVTdOYVdscGF0clIySVhn": "2026-11-29T16:55:11+00:00",
   "news:ZmRuMXF5dXJXQXJfRWM4YndpT085ZTFRZjIzMVZLanh5aEJMVUJGRHJCeU85WjlZRFk1TlRIX1psNGpzYVZSQlB0MDMtX29NU2h3cngxdDBUXy1JRlpHNEFfNC1Kdy16TUJ4UDl3M0dOdEZueFEtVXdzeXJJNjBN": "2026-11-23T04:39:43+00:00",
@@ -12874,6 +12885,7 @@
   "news:alotZWF2R2hWMFhOeGEzeV9uY1dlRTNEaHZ6bFZOSFQyOEY5ZTlqZzlLUUxQd2l4QkZsNGZYOU9EbXhIZVpOc20xcFh1bUQ4SWhyNUNkc2RCV1ZfQjVRcG1UWWV1UXQ1N1JtMExMbkx3TlV4US1FN0lMUUhNaHdv": "2026-11-23T18:03:30+00:00",
   "news:am1KRXg5akpHZDgyUDVRYWo0ak56REVNUnEzQmE3Um81Z2hCV1RyRWRjaU5KWFpOWFNNWVhoMzFHVDFYeXZPRE55NzNObGFNd1p4VzVpU2lfU0laNUdaTlZpZzJIbkdpMDVmLUpVcWlBelpUUHZjanJmVkNEN3RB": "2026-11-27T00:30:13+00:00",
   "news:am5QUUMwWlN0TXUzRnFXS2VaM3prYkpFaHVTU3Z6LV9xekxyb2puSXFiek1yUWZoUWpxRjNCWlR2dU0tbl9Oa2N6Sm9Yd0V0M2Vscld5b3UtQjZUSFJVcUxpZVBhQWVoMFkzcGFBNl84VHQwSkl3eVpUdl9RQ1RJ": "2026-12-04T21:00:20+00:00",
+  "news:am5TYS1GbWNLRktLNTlrOXgwX254aVh0cTdKVFFUVTVyTUdqaXZDYVFPOEdnQ3pyUTZaWW5HWm1xb2VSM19jemdXbUJyeDhtSTRIalktMGV4YktKRk9xcFZfbVJ3bGhjeG0zUDFaazRNMHBmc1MtaWNmbVR0MWR3": "2026-12-09T19:30:16+00:00",
   "news:am9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw": "2026-12-02T00:30:20+00:00",
   "news:am9GUUNENmJSamZhNnN3R09reFlrSUpTRzB4RWVNZTJfUk5KZmEwLU40ZzV5c21ob3lrWHh4dVRvRVk0dVRtc1BCVExYSkJpSzh3aDFhaTVCU1M1anYzOWk3c0hDdjZ0ZldqVS10LTBGOUZlcXFnYnVwVDVDLVh3": "2026-12-08T06:00:17+00:00",
   "news:am9MLWxNczdUMUFORlJoMkcwVElfTFVybWsxYThNZ2ZCT05NQnFNYkRZSFFqNTFjMTg3VmNuYjVURHAwaFRsUXFzOTM4WEpsd3VjcG5WcjhHcmdJR3ZJaHdKbmxfTUU1OWRLOVlscHZEVktIRzVvamJqZWtFUzBB": "2026-11-23T20:00:15+00:00",
@@ -15136,6 +15148,7 @@
   "news:hzazdXaWs4NjlUaTc3RHVQT3JBN0tjdS1vRTBncUJaZU8wdEhhUjl4cjVCN3NodVg2a2VaSkwyTFVWSkt1S3lWaVNLck1INW83VFRVbWxzeUZfVHNNWmwxdklBUTdNXzRTeXBIWXFjazVyWWtMY2hQV0dCYkR2WQ": "2026-12-09T06:00:19+00:00",
   "news:hzeWpER1F5ekplQnNURnA2Vy1heG5tZnl5WS1RUmFiVnZwOGlBU3ZmQ1I0b2lKZ1NQYTNXZFd3UUZPanIzZzBfU3NOX2dKNV9WUVQ4aDlVemFrLWxkcHhfMnJVbjBydFdyN1lFbWZPcGZDY0tzalFRVEk3dkZGZw": "2026-12-06T23:00:18+00:00",
   "news:iLWVTZTVzWWdYT0VWNExIbGxlTTh0djhGem56WEtnejJjd3RIQkE1V2FrRE92YWxMMW9GM0FmQjdwX0lxZlQycEZUbTIxa2lRX3pMa3lwN2o2TUFzOV9SZEx3am1hWHdfb2NqbEpBUGgtdmVfRVVxOFpsdkRON1I": "2026-12-07T06:30:15+00:00",
+  "news:iM1VKdTM2LURrNVBzR0laNzhlOXN2Y0EzSzFiR3hoMTlTTVZlc3NZUFc5bi1ma0JXbnZRZVEtZndNMHhaQktlWlprZDNpSWdfaXF1c05PRDdyMVM0QVJ6RGpoT2lUeExwbmItOGxhdEtZZHlGMnpLaE5SWU93YTA": "2026-12-09T19:30:16+00:00",
   "news:iMFpNbFhQamRpNDhZaEJOQkxaQnlJdzFmZkJkb1A4eEZjLVc1Ry1LYjRWMFFkSXlfSHZXUVdMV3hxWmpuSjY3ZnJxSXZDdWwybFZFRk9sTmVVd2FOanNTZVhwLVRrY0dvd2lhc2lPeFhHV2VWbEJKNjJkSEI4b3c": "2026-11-30T15:00:22+00:00",
   "news:iMVdMRjdmekNCVEQwOEJDSHZ2M1E4VTh5UkJaQkhybklnNUV2b3ZObEttRldsNVJhMV83SjU0bVFzWVVwNnBXNGZRZHAwMTBiWDhSaHhibFlrZ18teE84ZjJhYTJrdmwtVTg4Mk96NHJCVTk0M2hZNXdySi0zNWc": "2026-11-30T02:00:17+00:00",
   "news:iMlhaTF9fNVFjWml5blFMTnVOdmVSWjloWGFCbXFMTGVMNHFBZlpqRE82Sm01aGJMcWNhNTI5Z0QycmRYSVVlNjVlcWNkdXNIczRSRGJIc0c3djBTVkdPV3ZvRzJiRElTcXRhSTNsMU5FczRCeVlyc1JsdlRxc1E": "2026-11-28T13:30:12+00:00",
@@ -16839,6 +16852,7 @@
   "news:pqaEJfUHhuRTYyaW5CNThmV1J4Q1V5RTZXc0xpR3J4aHREZEFLel81YXRMQjhGbll2QjNfcHI1YldCWXFTZ282TE00cVVySXN0WTU5LW9PcC1NMzJWRFZackVTNC1WcUJMVE5kbjg1cHZvVGVTdHRfMGtWNk5BZw": "2026-11-30T19:00:24+00:00",
   "news:pqc2JlN0FBcFplaGZmQk1IQ09hTXMtdmpCS0lwQmYzcFRtQmk4U2pfNEVLX2dDSW91R1E0NklyRlVkUDdNVk0zeWYwaWtmZURsX2hPOWRTSkgzeHd4MU9GSGYwNVZidXZoVXFPWHdNMjFkRE1rZGFacFlfZjFHWA": "2026-11-25T09:00:15+00:00",
   "news:pqcl9vNFBDY0taS0U4dlpuS0g0ZG11eEpQT0RPSUxsMVFfMXhfRllnbC1VMUJ0TEV4V1Q1V3Q1eFlxclNteGZ3Q3BkY3F2eXQ4c2FfdXBORHZWS29SM0kxVEJBNi1tTlF5VzFXT2FLWUdkY3dTYXoySi1uLW9JUQ": "2026-12-01T11:30:13+00:00",
+  "news:prNGdaTlo4eURrWUFmX0gzV2lHRi15WUtzNW1pYUI4aDkzd1pBelJ3SlYxZElfTE1Hc3RGRkxyTmtwYXNuOUg0MmdIX1JXTmx5MzNYb2RmalBmMkN1MjU2ZlB5bGVHeXJ6eFh3YmYwNExMT0J2enE2R1p6OUpLVQ": "2026-12-09T19:30:16+00:00",
   "news:prQ0g2WnZFMTM3QVZpeVpSRlJUbnhYd0Z2OVpJOExkOFV6R0w5eGNfSm1LaWY4bXFIS2RiRkJ5SFFzWEwxUUcxanFuUDh6aDJqQlhkaVdUR3JvVDVqY0t0TzVveUhvV3ZjVXBGVUR0SmR2V1Y5ZVVSODdQcFIxbw": "2026-12-08T16:30:15+00:00",
   "news:pra2pLcERnSmstOUJ0S1VRbUdLaVNFenhDQU1JWkNYWkMzN1NNcG8xV0tiX3ptQVJNNGUyOGNkdndpeVR1TjBFYmRMVjlTeUdmZDJKTDBMWklLVkVyVG1JUU9vVDFFTEpobEFHb2dSY00yc2txc3Utd0E5V0dGMA": "2026-11-23T22:30:14+00:00",
   "news:prb19vXzl2U3VzbzlmUFJOaDBCTnREUEpZZWxWbzdWaTV5YkpaM0I1em9CT25WWXAwcXpyZExab3Y4R25tMVR2YjdhODFVNXA2ZXRxRFItbENMR0lqVkx5cmZFcW1iUVFaRXV3aWh4WVJoUWRWc3Q0bmZEVWp5QQ": "2026-11-23T04:39:43+00:00",
@@ -17311,6 +17325,7 @@
   "news:tWZTF1VVEwY3FNMXB6WVFOMFctSG9rWTFZaGl3M1B6aWRIZDdTVEZ3djEyaVlkejQ1bG1PVmlhU0NpbGViWkpqM1JRVG5HQ1ZFaXgzVDVsZkl1ZWdpNVljdEM0UnBtMlprd2ZnbkVCMlFKS1BrY29CODBkU2FvUQ": "2026-11-29T15:30:13+00:00",
   "news:tWa0xhRnBTOTJ6c1NVLWhpME8zdUx6SWd1Q1FSZUhsR3FhMDN0YjRuaE1RTUhPanRNUVd0RGthQ2EwUEVyUmh4TW5CLVhMUnEtWXhsT2hyZVdfejBkMkJiNEFMZlhQTm5vZ0lEekRBc05tTHNnVUZLbkVHN2phdw": "2026-12-01T21:00:17+00:00",
   "news:tWk1VckFhN3NtbEpMbUdFck9wTFlZdzhpZzgwdWxmcVNXRXNzNGFrQ2NOWl8ydkJfMjdBZVhObTcwSmZPb05NVkIxdWIwNFlyaWFpN0RtOWFVbHRYTGQ4TGdUQ0F6UVBzVEVWdG9LQUNuWGN3ZnFpalFrdTEwWTI": "2026-12-07T05:00:16+00:00",
+  "news:tWnhsWVN1RzUzQjhvOFJRNFZfNjBYdVBBY1NIS0tYSXVUQTJKLU1UMWhueEhQYlhBNE9iMXZGMXFreG9uV0pKNFlCUG1zaXZJLVgzUk5vV3RDWUVRbC1QWThtUl9lOGNJTnlsS2ZGVlNWSk9BZWE2U2RsM2VqcDc": "2026-12-09T19:30:16+00:00",
   "news:tX181alFlUzNUNjZMeHczdHlFeHdURnFUMV9CSWlGT21ySC1fNkRKSXRnbGZGTG9rS0M3SDR1dldkYjhzeVpoVGJVeWIwYVFPVGp4dElISnpaNExCZnVZeXVOdEVqNDNZMTB3TTdhUHA5QmFOX1VlcHI1WUlWV28": "2026-12-08T18:30:17+00:00",
   "news:tX1RiR2NhT3MwcDVvMXlFRGFRaFZRaEFTLWNUNmVPVUxXTlVYTFV0QTVOdWp2aWlCOFVUWVJ2Q1NNeW1tNHpkVUhXTE04bV82RUZvZVpNSWhsN2dFWjExWWEwUERaaGg5bm11M3dkdHZWNXFWRXNxOEZQd3FaVlE": "2026-12-05T12:30:19+00:00",
   "news:tXTmlpVU51dTA3MXZTSEJsMExBNk5BSHowU2hBMDk0RW5xcFZPN2wyRm9Xdk5pNjk4WU96LVpYeHZGZ2YyWXZwWElDQmZmVWxoX0JDTVNZREhSRk1WQTFpMzFBQzBud2Y5RWtvNzNRenRQemtWQTVLOVhGUVpzbw": "2026-11-23T04:39:43+00:00",
@@ -19186,7 +19201,9 @@
    "CBOE": {},
    "CTSH": {},
    "DINO": {},
-   "EVR": {},
+   "EVR": {
+    "move": 3
+   },
    "FIX": {},
    "FSLR": {},
    "FSS": {},
@@ -19197,7 +19214,9 @@
     "move": 6,
     "vol": true
    },
-   "NEM": {},
+   "NEM": {
+    "ma": true
+   },
    "NEU": {},
    "NUTX": {},
    "NVDA": {},
@@ -19224,8 +19243,8 @@
   },
   "gradeSeen": "2026-12-07",
   "lastScan": {
-   "alerts": 0,
-   "at": "2026-12-09T19:00:17+00:00",
+   "alerts": 2,
+   "at": "2026-12-09T19:30:16+00:00",
    "quotes": 37,
    "tickers": 37
   },
@@ -20673,6 +20692,18 @@
     "reliable": true,
     "spy": 724.39,
     "t": "STRL"
+   },
+   {
+    "base": 0.527,
+    "bucket": "drop3",
+    "d": "2026-12-09",
+    "due": "2027-03-11",
+    "id": "EVR-2026-12-09-drop3",
+    "p": 0.538,
+    "px": 284.56,
+    "reliable": true,
+    "spy": 717.57,
+    "t": "EVR"
    }
   ]
  }
