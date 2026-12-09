@@ -99,7 +99,7 @@ def build_pre():
         pre["companies"][t] = {
             "name": m.get("name"), "sic": sic, "sector": sector_of(sic), "close": round(c[PRE_DATE], 4),
             **{k: m.get(k) for k in ("pe", "pb", "ps", "roe", "margin", "de", "mktCap", "gradeA", "momentum",
-                                     "oneOff", "salesQ", "epsQ", "chg52")},
+                                     "oneOff", "salesQ", "epsQ", "chg52", "warnings")},
         }
         if i % 100 == 0:
             print("pre", i, len(rows), flush=True)
@@ -119,6 +119,10 @@ def pct(a, b):
 
 
 def build_report(pre):
+    # Dec 9 fix: the one-off rule must also read the screen's warning text (pre.json from Dec 9 lacks it).
+    L = json.load(open(os.path.join(HERE, "..", "history", "screens", "latest.json")))["rows"]
+    for t, c in pre["companies"].items():
+        c.setdefault("warnings", (L.get(t) or {}).get("warnings") or [])
     after = {}
     for t in list(pre["companies"]) + list(pre["bench"]):
         try:
@@ -162,7 +166,8 @@ def build_report(pre):
     p = pre["companies"]
     on_sale = [r for r in rows if last in r.get("vsSpy", {}) and r["vsSpy"][last] <= -3
                and p[r["t"]].get("pe") and 0 < p[r["t"]]["pe"] <= 25 and (p[r["t"]].get("roe") or 0) >= 15
-               and (p[r["t"]].get("de") is None or p[r["t"]]["de"] <= 0.5) and not p[r["t"]].get("oneOff")]
+               and (p[r["t"]].get("de") is None or p[r["t"]]["de"] <= 0.5) and not p[r["t"]].get("oneOff")
+               and not any("one-off" in w for w in (p[r["t"]].get("warnings") or []))]
     on_sale.sort(key=lambda r: r["vsSpy"][last])
     ranked = sorted([r for r in rows if last in r["moves"]], key=lambda r: r["moves"][last])
     rep = {"asOf": dt.date.today().isoformat(), "preDate": PRE_DATE, "postDates": dates, "companies": len(rows),
