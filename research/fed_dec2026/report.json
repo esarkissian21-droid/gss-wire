@@ -1,221 +1,281 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-11",
  "preDate": "2026-12-08",
  "postDates": [
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
  ],
- "companies": 1210,
+ "companies": 1212,
  "bench": {
   "SPY": {
-   "2026-12-09": 0.05
+   "2026-12-09": 0.05,
+   "2026-12-10": -2.88,
+   "2026-12-11": -2.63
   },
   "QQQ": {
-   "2026-12-09": 0.61
+   "2026-12-09": 0.61,
+   "2026-12-10": -2.64,
+   "2026-12-11": -1.41
   },
   "IWM": {
-   "2026-12-09": 0.72
+   "2026-12-09": 0.72,
+   "2026-12-10": -2.35,
+   "2026-12-11": -2.68
   },
   "TLT": {
-   "2026-12-09": 0.86
+   "2026-12-09": 0.86,
+   "2026-12-10": 1.46,
+   "2026-12-11": 1.74
   },
   "GLD": {
-   "2026-12-09": 2.35
+   "2026-12-09": 2.35,
+   "2026-12-10": -1.88,
+   "2026-12-11": -1.11
   },
   "SLV": {
-   "2026-12-09": 4.4
+   "2026-12-09": 4.4,
+   "2026-12-10": -3.56,
+   "2026-12-11": -3.44
   },
   "XLF": {
-   "2026-12-09": -0.3
+   "2026-12-09": -0.3,
+   "2026-12-10": -3.02,
+   "2026-12-11": -3.65
   },
   "KRE": {
-   "2026-12-09": -0.73
+   "2026-12-09": -0.73,
+   "2026-12-10": -2.86,
+   "2026-12-11": -4.71
   },
   "XLRE": {
-   "2026-12-09": 0.29
+   "2026-12-09": 0.29,
+   "2026-12-10": -1.59,
+   "2026-12-11": -1.13
   },
   "XLU": {
-   "2026-12-09": 0.0
+   "2026-12-09": 0.0,
+   "2026-12-10": -1.92,
+   "2026-12-11": -4.37
   },
   "XLK": {
-   "2026-12-09": 0.83
+   "2026-12-09": 0.83,
+   "2026-12-10": -3.35,
+   "2026-12-11": -2.18
   },
   "XLE": {
-   "2026-12-09": 0.26
+   "2026-12-09": 0.26,
+   "2026-12-10": -1.39,
+   "2026-12-11": -6.13
   },
   "XHB": {
-   "2026-12-09": 2.64
+   "2026-12-09": 2.64,
+   "2026-12-10": -1.24,
+   "2026-12-11": -0.37
   },
   "XLV": {
-   "2026-12-09": -0.7
+   "2026-12-09": -0.7,
+   "2026-12-10": -2.95,
+   "2026-12-11": -3.05
   },
   "XLP": {
-   "2026-12-09": -0.64
+   "2026-12-09": -0.64,
+   "2026-12-10": -2.25,
+   "2026-12-11": -2.94
   },
   "XLY": {
-   "2026-12-09": -0.41
+   "2026-12-09": -0.41,
+   "2026-12-10": -2.41,
+   "2026-12-11": -1.64
   },
   "XLI": {
-   "2026-12-09": 1.09
+   "2026-12-09": 1.09,
+   "2026-12-10": -2.58,
+   "2026-12-11": -1.94
   },
   "XLB": {
-   "2026-12-09": 1.27
+   "2026-12-09": 1.27,
+   "2026-12-10": -2.7,
+   "2026-12-11": -2.48
   },
   "XLC": {
-   "2026-12-09": -0.38
+   "2026-12-09": -0.38,
+   "2026-12-10": -2.0,
+   "2026-12-11": -0.71
   }
  },
  "bySector": {
   "Agriculture": {
    "n": 3,
    "medianDay1": -0.0,
-   "medianLatest": -0.0
+   "medianLatest": -0.82
   },
   "Autos & aerospace": {
    "n": 36,
    "medianDay1": 0.94,
-   "medianLatest": 0.94
+   "medianLatest": -0.61
   },
   "Banks & lenders": {
    "n": 51,
    "medianDay1": -0.55,
-   "medianLatest": -0.55
+   "medianLatest": -4.19
   },
   "Brokers & exchanges": {
    "n": 44,
    "medianDay1": -0.01,
-   "medianLatest": -0.01
+   "medianLatest": -4.14
   },
   "Chemicals & pharma": {
-   "n": 82,
-   "medianDay1": 0.49,
-   "medianLatest": 0.49
+   "n": 81,
+   "medianDay1": 0.5,
+   "medianLatest": -1.68
   },
   "Construction & homebuilders": {
    "n": 28,
    "medianDay1": 3.11,
-   "medianLatest": 3.11
+   "medianLatest": -1.23
   },
   "Consumer goods & paper": {
    "n": 33,
    "medianDay1": 0.83,
-   "medianLatest": 0.83
+   "medianLatest": -1.42
   },
   "Food & tobacco": {
    "n": 21,
    "medianDay1": -0.6,
-   "medianLatest": -0.6
+   "medianLatest": -3.04
   },
   "Health services": {
    "n": 31,
    "medianDay1": -0.56,
-   "medianLatest": -0.56
+   "medianLatest": -1.74
   },
   "Instruments & medical devices": {
    "n": 65,
    "medianDay1": -0.12,
-   "medianLatest": -0.12
+   "medianLatest": -2.37
   },
   "Insurance": {
    "n": 77,
    "medianDay1": -0.44,
-   "medianLatest": -0.44
+   "medianLatest": -4.66
   },
   "Machinery & electronics/chips": {
    "n": 120,
    "medianDay1": 1.81,
-   "medianLatest": 1.81
+   "medianLatest": -2.0
   },
   "Materials & metals": {
    "n": 53,
    "medianDay1": 1.44,
-   "medianLatest": 1.44
+   "medianLatest": -1.79
   },
   "Mining & energy producers": {
    "n": 57,
    "medianDay1": 1.24,
-   "medianLatest": 1.24
+   "medianLatest": -6.1
   },
   "Oil refining": {
    "n": 12,
    "medianDay1": 0.29,
-   "medianLatest": 0.29
+   "medianLatest": -4.15
   },
   "Other services": {
    "n": 22,
    "medianDay1": 0.09,
-   "medianLatest": 0.09
+   "medianLatest": -3.29
   },
   "Real estate & REITs": {
-   "n": 64,
-   "medianDay1": 0.62,
-   "medianLatest": 0.62
+   "n": 63,
+   "medianDay1": 0.63,
+   "medianLatest": -1.1
   },
   "Retail & restaurants": {
    "n": 91,
    "medianDay1": 0.62,
-   "medianLatest": 0.62
+   "medianLatest": -1.09
   },
   "Services & leisure": {
    "n": 30,
    "medianDay1": 0.02,
-   "medianLatest": 0.02
+   "medianLatest": -0.33
   },
   "Software & internet": {
    "n": 155,
-   "medianDay1": -0.88,
-   "medianLatest": -0.88
+   "medianDay1": -0.85,
+   "medianLatest": -4.89
   },
   "Telecom & media": {
    "n": 17,
    "medianDay1": 0.5,
-   "medianLatest": 0.5
+   "medianLatest": -1.44
   },
   "Transport": {
    "n": 46,
    "medianDay1": 0.52,
-   "medianLatest": 0.52
+   "medianLatest": -2.56
   },
   "Utilities": {
    "n": 43,
-   "medianDay1": -0.15,
-   "medianLatest": -0.15
+   "medianDay1": -0.17,
+   "medianLatest": -4.02
   },
   "Wholesale": {
    "n": 29,
    "medianDay1": 1.0,
-   "medianLatest": 1.0
+   "medianLatest": -1.93
   }
  },
  "byDebt": {
   "high debt (D/E >= 1)": {
-   "n": 240,
-   "medianDay1": 0.18,
-   "medianLatest": 0.18
+   "n": 239,
+   "medianDay1": 0.17,
+   "medianLatest": -2.15
   },
   "low debt (D/E < 0.3)": {
    "n": 255,
    "medianDay1": 0.57,
-   "medianLatest": 0.57
+   "medianLatest": -2.81
   },
   "medium (0.3-1)": {
    "n": 368,
    "medianDay1": 0.43,
-   "medianLatest": 0.43
+   "medianLatest": -2.78
   }
  },
  "gradeA": {
   "Grade A": {
    "n": 6,
    "medianDay1": 1.68,
-   "medianLatest": 1.68
+   "medianLatest": -2.41
   },
   "not Grade A": {
-   "n": 1204,
+   "n": 1202,
    "medianDay1": 0.38,
-   "medianLatest": 0.38
+   "medianLatest": -2.61
   }
  },
  "worst25": [
+  {
+   "t": "JOUT",
+   "name": "JOHNSON OUTDOORS INC",
+   "sector": "Instruments & medical devices",
+   "pe": null,
+   "roe": -1.81,
+   "de": 0.0,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 1.14,
+    "2026-12-10": -4.15,
+    "2026-12-11": -30.79
+   },
+   "vsSpy": {
+    "2026-12-09": 1.09,
+    "2026-12-10": -1.27,
+    "2026-12-11": -28.16
+   }
+  },
   {
    "t": "WOOF",
    "name": "Petco Health & Wellness Company, Inc.",
@@ -226,10 +286,74 @@
    "mktCap": null,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -24.26
+    "2026-12-09": -24.26,
+    "2026-12-10": -26.58,
+    "2026-12-11": -30.38
    },
    "vsSpy": {
-    "2026-12-09": -24.31
+    "2026-12-09": -24.31,
+    "2026-12-10": -23.7,
+    "2026-12-11": -27.75
+   }
+  },
+  {
+   "t": "RH",
+   "name": "RH",
+   "sector": "Retail & restaurants",
+   "pe": 17.41,
+   "roe": 92.67,
+   "de": 19.69,
+   "mktCap": 1849837887.94,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 0.72,
+    "2026-12-10": -6.68,
+    "2026-12-11": -27.78
+   },
+   "vsSpy": {
+    "2026-12-09": 0.67,
+    "2026-12-10": -3.8,
+    "2026-12-11": -25.15
+   }
+  },
+  {
+   "t": "BHF",
+   "name": "Brighthouse Financial, Inc.",
+   "sector": "Insurance",
+   "pe": 4.49,
+   "roe": 10.16,
+   "de": 0.63,
+   "mktCap": 2517886409.91,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -2.45,
+    "2026-12-10": -14.01,
+    "2026-12-11": -27.69
+   },
+   "vsSpy": {
+    "2026-12-09": -2.5,
+    "2026-12-10": -11.13,
+    "2026-12-11": -25.06
+   }
+  },
+  {
+   "t": "DLTH",
+   "name": "DULUTH HOLDINGS INC.",
+   "sector": "Retail & restaurants",
+   "pe": 27.67,
+   "roe": 3.39,
+   "de": 0.01,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 1.55,
+    "2026-12-10": -22.35,
+    "2026-12-11": -22.74
+   },
+   "vsSpy": {
+    "2026-12-09": 1.5,
+    "2026-12-10": -19.47,
+    "2026-12-11": -20.11
    }
   },
   {
@@ -242,186 +366,54 @@
    "mktCap": 44691286.06,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -17.89
+    "2026-12-09": -18.01,
+    "2026-12-10": -21.33,
+    "2026-12-11": -21.44
    },
    "vsSpy": {
-    "2026-12-09": -17.94
+    "2026-12-09": -18.06,
+    "2026-12-10": -18.45,
+    "2026-12-11": -18.81
    }
   },
   {
-   "t": "VATE",
-   "name": "INNOVATE Corp.",
-   "sector": "Materials & metals",
-   "pe": null,
-   "roe": null,
-   "de": null,
-   "mktCap": 54033167.52,
+   "t": "TTI",
+   "name": "TETRA TECHNOLOGIES INC",
+   "sector": "Mining & energy producers",
+   "pe": 105.33,
+   "roe": 2.5,
+   "de": 0.46,
+   "mktCap": 938077486.44,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -12.65
+    "2026-12-09": -5.15,
+    "2026-12-10": -10.31,
+    "2026-12-11": -18.84
    },
    "vsSpy": {
-    "2026-12-09": -12.7
+    "2026-12-09": -5.2,
+    "2026-12-10": -7.43,
+    "2026-12-11": -16.21
    }
   },
   {
-   "t": "ULH",
-   "name": "UNIVERSAL LOGISTICS HOLDINGS, INC.",
-   "sector": "Transport",
-   "pe": 16.8,
-   "roe": 8.03,
-   "de": 1.18,
-   "mktCap": 748498983.89,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -10.75
-   },
-   "vsSpy": {
-    "2026-12-09": -10.8
-   }
-  },
-  {
-   "t": "DBI",
-   "name": "Designer Brands Inc.",
+   "t": "GME",
+   "name": "GameStop Corp.",
    "sector": "Retail & restaurants",
-   "pe": 13.12,
-   "roe": 6.1,
-   "de": 1.38,
-   "mktCap": null,
+   "pe": 16.36,
+   "roe": 15.78,
+   "de": 0.68,
+   "mktCap": 11307020018.72,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -9.82
+    "2026-12-09": -0.31,
+    "2026-12-10": -0.71,
+    "2026-12-11": -18.14
    },
    "vsSpy": {
-    "2026-12-09": -9.87
-   }
-  },
-  {
-   "t": "ORA",
-   "name": "ORMAT TECHNOLOGIES, INC.",
-   "sector": "Utilities",
-   "pe": 42.74,
-   "roe": 5.35,
-   "de": 0.04,
-   "mktCap": 5677956110.35,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -9.67
-   },
-   "vsSpy": {
-    "2026-12-09": -9.72
-   }
-  },
-  {
-   "t": "RILY",
-   "name": "BRC Group Holdings, Inc.",
-   "sector": "Brokers & exchanges",
-   "pe": 0.77,
-   "roe": null,
-   "de": null,
-   "mktCap": 116579293.33,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -9.61
-   },
-   "vsSpy": {
-    "2026-12-09": -9.66
-   }
-  },
-  {
-   "t": "FROG",
-   "name": "JFrog Ltd",
-   "sector": "Software & internet",
-   "pe": null,
-   "roe": -2.26,
-   "de": null,
-   "mktCap": 14967163861.34,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -9.17
-   },
-   "vsSpy": {
-    "2026-12-09": -9.22
-   }
-  },
-  {
-   "t": "RBRK",
-   "name": "Rubrik, Inc.",
-   "sector": "Software & internet",
-   "pe": null,
-   "roe": null,
-   "de": null,
-   "mktCap": null,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -8.53
-   },
-   "vsSpy": {
-    "2026-12-09": -8.58
-   }
-  },
-  {
-   "t": "ANDG",
-   "name": "Andersen Group Inc.",
-   "sector": "Software & internet",
-   "pe": null,
-   "roe": null,
-   "de": null,
-   "mktCap": null,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -8.33
-   },
-   "vsSpy": {
-    "2026-12-09": -8.38
-   }
-  },
-  {
-   "t": "GTLB",
-   "name": "Gitlab Inc.",
-   "sector": "Software & internet",
-   "pe": null,
-   "roe": -7.51,
-   "de": null,
-   "mktCap": null,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -7.84
-   },
-   "vsSpy": {
-    "2026-12-09": -7.89
-   }
-  },
-  {
-   "t": "NTSK",
-   "name": "Netskope Inc",
-   "sector": "Software & internet",
-   "pe": null,
-   "roe": -378.47,
-   "de": null,
-   "mktCap": null,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -7.74
-   },
-   "vsSpy": {
-    "2026-12-09": -7.79
-   }
-  },
-  {
-   "t": "IEP",
-   "name": "ICAHN ENTERPRISES L.P.",
-   "sector": "Oil refining",
-   "pe": null,
-   "roe": null,
-   "de": null,
-   "mktCap": 1763719715.33,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -7.25
-   },
-   "vsSpy": {
-    "2026-12-09": -7.3
+    "2026-12-09": -0.36,
+    "2026-12-10": 2.17,
+    "2026-12-11": -15.51
    }
   },
   {
@@ -434,122 +426,154 @@
    "mktCap": null,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -7.02
+    "2026-12-09": -7.02,
+    "2026-12-10": -12.0,
+    "2026-12-11": -17.7
    },
    "vsSpy": {
-    "2026-12-09": -7.07
+    "2026-12-09": -7.07,
+    "2026-12-10": -9.12,
+    "2026-12-11": -15.07
    }
   },
   {
-   "t": "LAZ",
-   "name": "Lazard, Inc.",
-   "sector": "Brokers & exchanges",
-   "pe": 23.46,
-   "roe": 20.66,
-   "de": 1.78,
-   "mktCap": 4224450867.19,
+   "t": "PFG",
+   "name": "PRINCIPAL FINANCIAL GROUP INC",
+   "sector": "Insurance",
+   "pe": 12.22,
+   "roe": 17.44,
+   "de": 0.38,
+   "mktCap": 23304070436.84,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -6.7
+    "2026-12-09": -0.87,
+    "2026-12-10": -9.5,
+    "2026-12-11": -17.31
    },
    "vsSpy": {
-    "2026-12-09": -6.75
+    "2026-12-09": -0.92,
+    "2026-12-10": -6.62,
+    "2026-12-11": -14.68
    }
   },
   {
-   "t": "OKTA",
-   "name": "Okta, Inc.",
-   "sector": "Software & internet",
-   "pe": 109.29,
-   "roe": 5.36,
-   "de": null,
-   "mktCap": null,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -6.67
-   },
-   "vsSpy": {
-    "2026-12-09": -6.72
-   }
-  },
-  {
-   "t": "NTRS",
-   "name": "NORTHERN TRUST CORP",
-   "sector": "Banks & lenders",
-   "pe": null,
-   "roe": 18.44,
-   "de": null,
-   "mktCap": 30500237424.94,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": -6.49
-   },
-   "vsSpy": {
-    "2026-12-09": -6.54
-   }
-  },
-  {
-   "t": "MMLP",
-   "name": "MARTIN MIDSTREAM PARTNERS L.P.",
-   "sector": "Wholesale",
+   "t": "VATE",
+   "name": "INNOVATE Corp.",
+   "sector": "Materials & metals",
    "pe": null,
    "roe": null,
    "de": null,
-   "mktCap": 74728148.95,
+   "mktCap": 54033167.52,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -6.12
+    "2026-12-09": -12.65,
+    "2026-12-10": -7.83,
+    "2026-12-11": -16.57
    },
    "vsSpy": {
-    "2026-12-09": -6.17
+    "2026-12-09": -12.7,
+    "2026-12-10": -4.95,
+    "2026-12-11": -13.94
    }
   },
   {
-   "t": "ZM",
-   "name": "Zoom Communications, Inc.",
+   "t": "KVYO",
+   "name": "Klaviyo, Inc.",
    "sector": "Software & internet",
-   "pe": 9.18,
-   "roe": 28.65,
+   "pe": 790.67,
+   "roe": 0.79,
    "de": null,
    "mktCap": null,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -6.11
+    "2026-12-09": -1.97,
+    "2026-12-10": -11.34,
+    "2026-12-11": -16.51
    },
    "vsSpy": {
-    "2026-12-09": -6.16
+    "2026-12-09": -2.02,
+    "2026-12-10": -8.46,
+    "2026-12-11": -13.88
    }
   },
   {
-   "t": "AZTA",
-   "name": "Azenta, Inc.",
+   "t": "CAPL",
+   "name": "CrossAmerica Partners LP",
+   "sector": "Wholesale",
+   "pe": 16.3,
+   "roe": null,
+   "de": null,
+   "mktCap": 765373733.63,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.15,
+    "2026-12-10": -16.54,
+    "2026-12-11": -16.34
+   },
+   "vsSpy": {
+    "2026-12-09": -0.2,
+    "2026-12-10": -13.66,
+    "2026-12-11": -13.71
+   }
+  },
+  {
+   "t": "BLLN",
+   "name": "BillionToOne, Inc.",
+   "sector": "Health services",
+   "pe": 82.95,
+   "roe": 8.72,
+   "de": 0.16,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -3.99,
+    "2026-12-10": -13.32,
+    "2026-12-11": -15.74
+   },
+   "vsSpy": {
+    "2026-12-09": -4.04,
+    "2026-12-10": -10.44,
+    "2026-12-11": -13.11
+   }
+  },
+  {
+   "t": "OIS",
+   "name": "OIL STATES INTERNATIONAL, INC",
    "sector": "Machinery & electronics/chips",
    "pe": null,
-   "roe": -7.72,
-   "de": null,
-   "mktCap": 2167639265.59,
+   "roe": -16.83,
+   "de": 0.03,
+   "mktCap": 466503659.41,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -6.08
+    "2026-12-09": 2.47,
+    "2026-12-10": -6.75,
+    "2026-12-11": -15.71
    },
    "vsSpy": {
-    "2026-12-09": -6.13
+    "2026-12-09": 2.42,
+    "2026-12-10": -3.87,
+    "2026-12-11": -13.08
    }
   },
   {
-   "t": "ADBE",
-   "name": "ADOBE INC.",
+   "t": "GTLB",
+   "name": "Gitlab Inc.",
    "sector": "Software & internet",
-   "pe": 12.21,
-   "roe": 61.9,
-   "de": 0.41,
-   "mktCap": 85079122375.49,
+   "pe": null,
+   "roe": -7.51,
+   "de": null,
+   "mktCap": null,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -5.66
+    "2026-12-09": -7.84,
+    "2026-12-10": -12.7,
+    "2026-12-11": -15.65
    },
    "vsSpy": {
-    "2026-12-09": -5.71
+    "2026-12-09": -7.89,
+    "2026-12-10": -9.82,
+    "2026-12-11": -13.02
    }
   },
   {
@@ -562,62 +586,198 @@
    "mktCap": 3199820061.49,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -5.56
+    "2026-12-09": -5.56,
+    "2026-12-10": -12.68,
+    "2026-12-11": -15.09
    },
    "vsSpy": {
-    "2026-12-09": -5.61
+    "2026-12-09": -5.61,
+    "2026-12-10": -9.8,
+    "2026-12-11": -12.46
    }
   },
   {
-   "t": "GKOS",
-   "name": "GLAUKOS Corp",
-   "sector": "Instruments & medical devices",
-   "pe": null,
-   "roe": -22.84,
-   "de": null,
-   "mktCap": 15768269972.85,
+   "t": "ULH",
+   "name": "UNIVERSAL LOGISTICS HOLDINGS, INC.",
+   "sector": "Transport",
+   "pe": 16.8,
+   "roe": 8.03,
+   "de": 1.18,
+   "mktCap": 748498983.89,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -5.42
+    "2026-12-09": -10.75,
+    "2026-12-10": -13.28,
+    "2026-12-11": -15.08
    },
    "vsSpy": {
-    "2026-12-09": -5.47
+    "2026-12-09": -10.8,
+    "2026-12-10": -10.4,
+    "2026-12-11": -12.45
    }
   },
   {
-   "t": "PATH",
-   "name": "UiPath, Inc.",
+   "t": "DBI",
+   "name": "Designer Brands Inc.",
+   "sector": "Retail & restaurants",
+   "pe": 13.12,
+   "roe": 6.1,
+   "de": 1.38,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -9.82,
+    "2026-12-10": -14.84,
+    "2026-12-11": -15.07
+   },
+   "vsSpy": {
+    "2026-12-09": -9.87,
+    "2026-12-10": -11.96,
+    "2026-12-11": -12.44
+   }
+  },
+  {
+   "t": "MMLP",
+   "name": "MARTIN MIDSTREAM PARTNERS L.P.",
+   "sector": "Wholesale",
+   "pe": null,
+   "roe": null,
+   "de": null,
+   "mktCap": 74728148.95,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -6.12,
+    "2026-12-10": -7.14,
+    "2026-12-11": -14.8
+   },
+   "vsSpy": {
+    "2026-12-09": -6.17,
+    "2026-12-10": -4.26,
+    "2026-12-11": -12.17
+   }
+  },
+  {
+   "t": "ANDG",
+   "name": "Andersen Group Inc.",
    "sector": "Software & internet",
-   "pe": 15.58,
-   "roe": 20.03,
+   "pe": null,
+   "roe": null,
    "de": null,
    "mktCap": null,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -5.41
+    "2026-12-09": -8.33,
+    "2026-12-10": -10.31,
+    "2026-12-11": -14.36
    },
    "vsSpy": {
-    "2026-12-09": -5.46
+    "2026-12-09": -8.38,
+    "2026-12-10": -7.43,
+    "2026-12-11": -11.73
    }
   },
   {
-   "t": "HUBS",
-   "name": "HUBSPOT INC",
-   "sector": "Software & internet",
-   "pe": 45.6,
-   "roe": 12.25,
-   "de": null,
-   "mktCap": 9307740923.15,
+   "t": "SM",
+   "name": "SM Energy Co",
+   "sector": "Mining & energy producers",
+   "pe": 7.2,
+   "roe": 15.02,
+   "de": 0.85,
+   "mktCap": 6956571488.05,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -5.3
+    "2026-12-09": -3.93,
+    "2026-12-10": -5.8,
+    "2026-12-11": -14.2
    },
    "vsSpy": {
-    "2026-12-09": -5.35
+    "2026-12-09": -3.98,
+    "2026-12-10": -2.92,
+    "2026-12-11": -11.57
+   }
+  },
+  {
+   "t": "WTI",
+   "name": "W&T OFFSHORE INC",
+   "sector": "Mining & energy producers",
+   "pe": null,
+   "roe": null,
+   "de": null,
+   "mktCap": 449196396.37,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 0.68,
+    "2026-12-10": 0.34,
+    "2026-12-11": -13.65
+   },
+   "vsSpy": {
+    "2026-12-09": 0.63,
+    "2026-12-10": 3.22,
+    "2026-12-11": -11.02
+   }
+  },
+  {
+   "t": "MUR",
+   "name": "MURPHY OIL CORP",
+   "sector": "Mining & energy producers",
+   "pe": 9.85,
+   "roe": 8.91,
+   "de": 0.29,
+   "mktCap": 4533711292.83,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -1.79,
+    "2026-12-10": -4.53,
+    "2026-12-11": -13.63
+   },
+   "vsSpy": {
+    "2026-12-09": -1.84,
+    "2026-12-10": -1.65,
+    "2026-12-11": -11.0
+   }
+  },
+  {
+   "t": "FROG",
+   "name": "JFrog Ltd",
+   "sector": "Software & internet",
+   "pe": null,
+   "roe": -2.26,
+   "de": null,
+   "mktCap": 14967163861.34,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -9.17,
+    "2026-12-10": -10.89,
+    "2026-12-11": -13.45
+   },
+   "vsSpy": {
+    "2026-12-09": -9.22,
+    "2026-12-10": -8.01,
+    "2026-12-11": -10.82
    }
   }
  ],
  "best25": [
+  {
+   "t": "GETYQ",
+   "name": "Getty Images Holdings, Inc.",
+   "sector": "Software & internet",
+   "pe": null,
+   "roe": null,
+   "de": null,
+   "mktCap": 843289.69,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 50.0,
+    "2026-12-10": 0.0,
+    "2026-12-11": 50.0
+   },
+   "vsSpy": {
+    "2026-12-09": 49.95,
+    "2026-12-10": 2.88,
+    "2026-12-11": 52.63
+   }
+  },
   {
    "t": "NUS",
    "name": "NU SKIN ENTERPRISES, INC.",
@@ -628,10 +788,14 @@
    "mktCap": 186436954.6,
    "gradeA": false,
    "moves": {
-    "2026-12-09": 42.94
+    "2026-12-09": 42.94,
+    "2026-12-10": 44.6,
+    "2026-12-11": 46.26
    },
    "vsSpy": {
-    "2026-12-09": 42.89
+    "2026-12-09": 42.89,
+    "2026-12-10": 47.48,
+    "2026-12-11": 48.89
    }
   },
   {
@@ -644,298 +808,34 @@
    "mktCap": null,
    "gradeA": false,
    "moves": {
-    "2026-12-09": 28.25
+    "2026-12-09": 28.25,
+    "2026-12-10": 25.33,
+    "2026-12-11": 29.9
    },
    "vsSpy": {
-    "2026-12-09": 28.2
+    "2026-12-09": 28.2,
+    "2026-12-10": 28.21,
+    "2026-12-11": 32.53
    }
   },
   {
-   "t": "NAVN",
-   "name": "Navan, Inc.",
-   "sector": "Software & internet",
-   "pe": null,
-   "roe": -26.43,
-   "de": 0.1,
-   "mktCap": null,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 17.7
-   },
-   "vsSpy": {
-    "2026-12-09": 17.65
-   }
-  },
-  {
-   "t": "VREOF",
-   "name": "Vireo Growth Inc.",
-   "sector": "Chemicals & pharma",
-   "pe": 4.98,
-   "roe": -17.49,
-   "de": null,
-   "mktCap": null,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 14.84
-   },
-   "vsSpy": {
-    "2026-12-09": 14.79
-   }
-  },
-  {
-   "t": "NRIX",
-   "name": "Nurix Therapeutics, Inc.",
-   "sector": "Chemicals & pharma",
-   "pe": 6.63,
-   "roe": 43.99,
-   "de": null,
-   "mktCap": 1666059663.5,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 14.03
-   },
-   "vsSpy": {
-    "2026-12-09": 13.98
-   }
-  },
-  {
-   "t": "RIOT",
-   "name": "Riot Platforms, Inc.",
-   "sector": "Banks & lenders",
-   "pe": null,
-   "roe": -50.52,
-   "de": 0.31,
-   "mktCap": 6989676953.08,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 10.09
-   },
-   "vsSpy": {
-    "2026-12-09": 10.04
-   }
-  },
-  {
-   "t": "BOOM",
-   "name": "DMC Global Inc.",
-   "sector": "Materials & metals",
-   "pe": null,
-   "roe": -2.79,
-   "de": 0.21,
-   "mktCap": 158165303.38,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 10.03
-   },
-   "vsSpy": {
-    "2026-12-09": 9.98
-   }
-  },
-  {
-   "t": "CNR",
-   "name": "Core Natural Resources, Inc.",
-   "sector": "Mining & energy producers",
-   "pe": 46.75,
-   "roe": 2.09,
-   "de": 0.11,
-   "mktCap": 3620086852.37,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 10.01
-   },
-   "vsSpy": {
-    "2026-12-09": 9.96
-   }
-  },
-  {
-   "t": "FMC",
-   "name": "FMC CORP",
-   "sector": "Chemicals & pharma",
+   "t": "IEP",
+   "name": "ICAHN ENTERPRISES L.P.",
+   "sector": "Oil refining",
    "pe": null,
    "roe": null,
    "de": null,
-   "mktCap": 637789421.06,
+   "mktCap": 1763719715.33,
    "gradeA": false,
    "moves": {
-    "2026-12-09": 9.54
+    "2026-12-09": -7.25,
+    "2026-12-10": 5.34,
+    "2026-12-11": 22.9
    },
    "vsSpy": {
-    "2026-12-09": 9.49
-   }
-  },
-  {
-   "t": "OPEN",
-   "name": "Opendoor Technologies Inc.",
-   "sector": "Real estate & REITs",
-   "pe": null,
-   "roe": -235.07,
-   "de": null,
-   "mktCap": 1032565213.4,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 9.35
-   },
-   "vsSpy": {
-    "2026-12-09": 9.3
-   }
-  },
-  {
-   "t": "COIN",
-   "name": "Coinbase Global, Inc.",
-   "sector": "Banks & lenders",
-   "pe": null,
-   "roe": -4.42,
-   "de": 0.48,
-   "mktCap": 24177517839.2,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 8.84
-   },
-   "vsSpy": {
-    "2026-12-09": 8.79
-   }
-  },
-  {
-   "t": "AMC",
-   "name": "AMC ENTERTAINMENT HOLDINGS, INC.",
-   "sector": "Services & leisure",
-   "pe": null,
-   "roe": null,
-   "de": null,
-   "mktCap": 2936669224.97,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 8.51
-   },
-   "vsSpy": {
-    "2026-12-09": 8.46
-   }
-  },
-  {
-   "t": "LE",
-   "name": "LANDS' END, INC.",
-   "sector": "Retail & restaurants",
-   "pe": 0.63,
-   "roe": 92.72,
-   "de": 0.0,
-   "mktCap": 189378022.63,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 8.07
-   },
-   "vsSpy": {
-    "2026-12-09": 8.02
-   }
-  },
-  {
-   "t": "FTAI",
-   "name": "FTAI Aviation Ltd.",
-   "sector": "Software & internet",
-   "pe": 36.48,
-   "roe": null,
-   "de": 7.97,
-   "mktCap": 18319140453.62,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 8.06
-   },
-   "vsSpy": {
-    "2026-12-09": 8.01
-   }
-  },
-  {
-   "t": "ADTN",
-   "name": "ADTRAN Holdings, Inc.",
-   "sector": "Machinery & electronics/chips",
-   "pe": null,
-   "roe": -19.18,
-   "de": null,
-   "mktCap": 432742826.09,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 7.99
-   },
-   "vsSpy": {
-    "2026-12-09": 7.94
-   }
-  },
-  {
-   "t": "KTOS",
-   "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
-   "sector": "Autos & aerospace",
-   "pe": 257.42,
-   "roe": 0.81,
-   "de": null,
-   "mktCap": 5815768547.21,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 7.52
-   },
-   "vsSpy": {
-    "2026-12-09": 7.47
-   }
-  },
-  {
-   "t": "MXL",
-   "name": "MAXLINEAR, INC",
-   "sector": "Machinery & electronics/chips",
-   "pe": null,
-   "roe": -5.89,
-   "de": 0.31,
-   "mktCap": 4222400510.05,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 7.49
-   },
-   "vsSpy": {
-    "2026-12-09": 7.44
-   }
-  },
-  {
-   "t": "KODK",
-   "name": "EASTMAN KODAK CO",
-   "sector": "Instruments & medical devices",
-   "pe": null,
-   "roe": -12.15,
-   "de": 0.17,
-   "mktCap": 788095018.67,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 7.47
-   },
-   "vsSpy": {
-    "2026-12-09": 7.42
-   }
-  },
-  {
-   "t": "FIP",
-   "name": "FTAI Infrastructure Inc.",
-   "sector": "Transport",
-   "pe": null,
-   "roe": null,
-   "de": null,
-   "mktCap": 419545160.71,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 7.42
-   },
-   "vsSpy": {
-    "2026-12-09": 7.37
-   }
-  },
-  {
-   "t": "ALGT",
-   "name": "Allegiant Travel CO",
-   "sector": "Transport",
-   "pe": 27.64,
-   "roe": 3.91,
-   "de": 1.66,
-   "mktCap": 2528124233.9,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 7.38
-   },
-   "vsSpy": {
-    "2026-12-09": 7.33
+    "2026-12-09": -7.3,
+    "2026-12-10": 8.22,
+    "2026-12-11": 25.53
    }
   },
   {
@@ -948,140 +848,576 @@
    "mktCap": 442943468.24,
    "gradeA": false,
    "moves": {
-    "2026-12-09": 7.31
+    "2026-12-09": 7.31,
+    "2026-12-10": 8.27,
+    "2026-12-11": 17.37
    },
    "vsSpy": {
-    "2026-12-09": 7.26
+    "2026-12-09": 7.26,
+    "2026-12-10": 11.15,
+    "2026-12-11": 20.0
    }
   },
   {
-   "t": "HOOD",
-   "name": "Robinhood Markets, Inc.",
-   "sector": "Brokers & exchanges",
-   "pe": 31.97,
-   "roe": 21.28,
-   "de": 0.26,
-   "mktCap": null,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 7.16
-   },
-   "vsSpy": {
-    "2026-12-09": 7.11
-   }
-  },
-  {
-   "t": "DFH",
-   "name": "Dream Finders Homes, Inc.",
-   "sector": "Construction & homebuilders",
-   "pe": 10.66,
-   "roe": 7.6,
-   "de": 1.39,
-   "mktCap": null,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 6.98
-   },
-   "vsSpy": {
-    "2026-12-09": 6.93
-   }
-  },
-  {
-   "t": "CRS",
-   "name": "CARPENTER TECHNOLOGY CORP",
-   "sector": "Materials & metals",
-   "pe": 26.93,
-   "roe": 27.84,
-   "de": 0.32,
-   "mktCap": 15128749285.44,
-   "gradeA": false,
-   "moves": {
-    "2026-12-09": 6.98
-   },
-   "vsSpy": {
-    "2026-12-09": 6.93
-   }
-  },
-  {
-   "t": "CMG",
-   "name": "CHIPOTLE MEXICAN GRILL INC",
-   "sector": "Retail & restaurants",
-   "pe": 36.12,
-   "roe": 48.53,
+   "t": "CYH",
+   "name": "COMMUNITY HEALTH SYSTEMS INC",
+   "sector": "Health services",
+   "pe": 5.33,
+   "roe": null,
    "de": null,
-   "mktCap": 48891285680.2,
+   "mktCap": 203078392.71,
    "gradeA": false,
    "moves": {
-    "2026-12-09": 6.95
+    "2026-12-09": 0.92,
+    "2026-12-10": 18.35,
+    "2026-12-11": 15.6
    },
    "vsSpy": {
-    "2026-12-09": 6.9
+    "2026-12-09": 0.87,
+    "2026-12-10": 21.23,
+    "2026-12-11": 18.23
+   }
+  },
+  {
+   "t": "ALGT",
+   "name": "Allegiant Travel CO",
+   "sector": "Transport",
+   "pe": 27.64,
+   "roe": 3.91,
+   "de": 1.66,
+   "mktCap": 2528124233.9,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 7.38,
+    "2026-12-10": 3.59,
+    "2026-12-11": 14.55
+   },
+   "vsSpy": {
+    "2026-12-09": 7.33,
+    "2026-12-10": 6.47,
+    "2026-12-11": 17.18
+   }
+  },
+  {
+   "t": "AVGO",
+   "name": null,
+   "sector": "Machinery & electronics/chips",
+   "pe": null,
+   "roe": null,
+   "de": null,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 1.39,
+    "2026-12-10": 3.4,
+    "2026-12-11": 12.42
+   },
+   "vsSpy": {
+    "2026-12-09": 1.34,
+    "2026-12-10": 6.28,
+    "2026-12-11": 15.05
+   }
+  },
+  {
+   "t": "NAVN",
+   "name": "Navan, Inc.",
+   "sector": "Software & internet",
+   "pe": null,
+   "roe": -26.43,
+   "de": 0.1,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 17.7,
+    "2026-12-10": 9.53,
+    "2026-12-11": 12.03
+   },
+   "vsSpy": {
+    "2026-12-09": 17.65,
+    "2026-12-10": 12.41,
+    "2026-12-11": 14.66
+   }
+  },
+  {
+   "t": "UAL",
+   "name": "United Airlines Holdings, Inc.",
+   "sector": "Transport",
+   "pe": 9.8,
+   "roe": 22.31,
+   "de": 1.38,
+   "mktCap": 34750702052.55,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 5.2,
+    "2026-12-10": 1.08,
+    "2026-12-11": 12.0
+   },
+   "vsSpy": {
+    "2026-12-09": 5.15,
+    "2026-12-10": 3.96,
+    "2026-12-11": 14.63
+   }
+  },
+  {
+   "t": "AMC",
+   "name": "AMC ENTERTAINMENT HOLDINGS, INC.",
+   "sector": "Services & leisure",
+   "pe": null,
+   "roe": null,
+   "de": null,
+   "mktCap": 2936669224.97,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 8.51,
+    "2026-12-10": 14.89,
+    "2026-12-11": 11.85
+   },
+   "vsSpy": {
+    "2026-12-09": 8.46,
+    "2026-12-10": 17.77,
+    "2026-12-11": 14.48
+   }
+  },
+  {
+   "t": "GRND",
+   "name": "Grindr Inc.",
+   "sector": "Software & internet",
+   "pe": 50.93,
+   "roe": null,
+   "de": null,
+   "mktCap": 2700427293.45,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 3.59,
+    "2026-12-10": 6.13,
+    "2026-12-11": 11.74
+   },
+   "vsSpy": {
+    "2026-12-09": 3.54,
+    "2026-12-10": 9.01,
+    "2026-12-11": 14.37
+   }
+  },
+  {
+   "t": "SITM",
+   "name": "SITIME Corp",
+   "sector": "Machinery & electronics/chips",
+   "pe": null,
+   "roe": 1.15,
+   "de": null,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 6.02,
+    "2026-12-10": 1.7,
+    "2026-12-11": 10.53
+   },
+   "vsSpy": {
+    "2026-12-09": 5.97,
+    "2026-12-10": 4.58,
+    "2026-12-11": 13.16
+   }
+  },
+  {
+   "t": "GPI",
+   "name": "GROUP 1 AUTOMOTIVE INC",
+   "sector": "Retail & restaurants",
+   "pe": 7.72,
+   "roe": 12.42,
+   "de": 1.27,
+   "mktCap": 2935692536.34,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 1.78,
+    "2026-12-10": 7.01,
+    "2026-12-11": 9.95
+   },
+   "vsSpy": {
+    "2026-12-09": 1.73,
+    "2026-12-10": 9.89,
+    "2026-12-11": 12.58
+   }
+  },
+  {
+   "t": "NRIX",
+   "name": "Nurix Therapeutics, Inc.",
+   "sector": "Chemicals & pharma",
+   "pe": 6.63,
+   "roe": 43.99,
+   "de": null,
+   "mktCap": 1666059663.5,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 14.03,
+    "2026-12-10": 10.8,
+    "2026-12-11": 9.68
+   },
+   "vsSpy": {
+    "2026-12-09": 13.98,
+    "2026-12-10": 13.68,
+    "2026-12-11": 12.31
+   }
+  },
+  {
+   "t": "PRSU",
+   "name": "Pursuit Attractions & Hospitality, Inc.",
+   "sector": "Services & leisure",
+   "pe": 29.48,
+   "roe": 7.68,
+   "de": 0.14,
+   "mktCap": 1366695637.15,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 5.93,
+    "2026-12-10": 7.43,
+    "2026-12-11": 9.58
+   },
+   "vsSpy": {
+    "2026-12-09": 5.88,
+    "2026-12-10": 10.31,
+    "2026-12-11": 12.21
+   }
+  },
+  {
+   "t": "EYE",
+   "name": "National Vision Holdings, Inc.",
+   "sector": "Instruments & medical devices",
+   "pe": 23.1,
+   "roe": 7.51,
+   "de": 0.25,
+   "mktCap": 1460635725.02,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 6.13,
+    "2026-12-10": 6.98,
+    "2026-12-11": 9.43
+   },
+   "vsSpy": {
+    "2026-12-09": 6.08,
+    "2026-12-10": 9.86,
+    "2026-12-11": 12.06
+   }
+  },
+  {
+   "t": "ATRO",
+   "name": "ASTRONICS CORP",
+   "sector": "Autos & aerospace",
+   "pe": 19.61,
+   "roe": 78.17,
+   "de": 1.11,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 2.73,
+    "2026-12-10": 3.9,
+    "2026-12-11": 9.22
+   },
+   "vsSpy": {
+    "2026-12-09": 2.68,
+    "2026-12-10": 6.78,
+    "2026-12-11": 11.85
+   }
+  },
+  {
+   "t": "ABG",
+   "name": "ASBURY AUTOMOTIVE GROUP INC",
+   "sector": "Retail & restaurants",
+   "pe": 7.78,
+   "roe": 11.82,
+   "de": 0.73,
+   "mktCap": 3504373621.82,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 5.3,
+    "2026-12-10": 7.06,
+    "2026-12-11": 8.89
+   },
+   "vsSpy": {
+    "2026-12-09": 5.25,
+    "2026-12-10": 9.94,
+    "2026-12-11": 11.52
+   }
+  },
+  {
+   "t": "UPBD",
+   "name": "UPBOUND GROUP, INC.",
+   "sector": "Software & internet",
+   "pe": 15.87,
+   "roe": 15.46,
+   "de": null,
+   "mktCap": 1767145106.66,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 4.32,
+    "2026-12-10": 4.19,
+    "2026-12-11": 8.13
+   },
+   "vsSpy": {
+    "2026-12-09": 4.27,
+    "2026-12-10": 7.07,
+    "2026-12-11": 10.76
+   }
+  },
+  {
+   "t": "KODK",
+   "name": "EASTMAN KODAK CO",
+   "sector": "Instruments & medical devices",
+   "pe": null,
+   "roe": -12.15,
+   "de": 0.17,
+   "mktCap": 788095018.67,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 7.47,
+    "2026-12-10": 6.03,
+    "2026-12-11": 7.86
+   },
+   "vsSpy": {
+    "2026-12-09": 7.42,
+    "2026-12-10": 8.91,
+    "2026-12-11": 10.49
+   }
+  },
+  {
+   "t": "DAL",
+   "name": "DELTA AIR LINES, INC.",
+   "sector": "Transport",
+   "pe": 16.68,
+   "roe": 15.91,
+   "de": 0.54,
+   "mktCap": 54856732437.39,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 3.4,
+    "2026-12-10": 0.91,
+    "2026-12-11": 7.73
+   },
+   "vsSpy": {
+    "2026-12-09": 3.35,
+    "2026-12-10": 3.79,
+    "2026-12-11": 10.36
+   }
+  },
+  {
+   "t": "CAL",
+   "name": "CALERES INC",
+   "sector": "Materials & metals",
+   "pe": 6.05,
+   "roe": 7.68,
+   "de": null,
+   "mktCap": 306674366.56,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 1.72,
+    "2026-12-10": -2.97,
+    "2026-12-11": 7.55
+   },
+   "vsSpy": {
+    "2026-12-09": 1.67,
+    "2026-12-10": -0.09,
+    "2026-12-11": 10.18
+   }
+  },
+  {
+   "t": "IPGP",
+   "name": "IPG PHOTONICS CORP",
+   "sector": "Machinery & electronics/chips",
+   "pe": 72.95,
+   "roe": 1.9,
+   "de": null,
+   "mktCap": 2883752061.93,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 6.21,
+    "2026-12-10": 4.1,
+    "2026-12-11": 7.24
+   },
+   "vsSpy": {
+    "2026-12-09": 6.16,
+    "2026-12-10": 6.98,
+    "2026-12-11": 9.87
+   }
+  },
+  {
+   "t": "IRTC",
+   "name": "iRhythm Holdings, Inc.",
+   "sector": "Instruments & medical devices",
+   "pe": null,
+   "roe": -26.11,
+   "de": null,
+   "mktCap": 3395432746.0,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 1.86,
+    "2026-12-10": 3.02,
+    "2026-12-11": 7.13
+   },
+   "vsSpy": {
+    "2026-12-09": 1.81,
+    "2026-12-10": 5.9,
+    "2026-12-11": 9.76
    }
   }
  ],
  "qualityOnSale": [
   {
-   "t": "ZM",
-   "name": "Zoom Communications, Inc.",
-   "sector": "Software & internet",
-   "pe": 9.18,
-   "roe": 28.65,
+   "t": "PFG",
+   "name": "PRINCIPAL FINANCIAL GROUP INC",
+   "sector": "Insurance",
+   "pe": 12.22,
+   "roe": 17.44,
+   "de": 0.38,
+   "mktCap": 23304070436.84,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.87,
+    "2026-12-10": -9.5,
+    "2026-12-11": -17.31
+   },
+   "vsSpy": {
+    "2026-12-09": -0.92,
+    "2026-12-10": -6.62,
+    "2026-12-11": -14.68
+   }
+  },
+  {
+   "t": "PTRN",
+   "name": "Pattern Group Inc.",
+   "sector": "Retail & restaurants",
+   "pe": 23.43,
+   "roe": 19.55,
    "de": null,
    "mktCap": null,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -6.11
+    "2026-12-09": -2.5,
+    "2026-12-10": -6.97,
+    "2026-12-11": -11.36
    },
    "vsSpy": {
-    "2026-12-09": -6.16
+    "2026-12-09": -2.55,
+    "2026-12-10": -4.09,
+    "2026-12-11": -8.73
    }
   },
   {
-   "t": "ADBE",
-   "name": "ADOBE INC.",
-   "sector": "Software & internet",
-   "pe": 12.21,
-   "roe": 61.9,
-   "de": 0.41,
-   "mktCap": 85079122375.49,
+   "t": "MET",
+   "name": "METLIFE INC",
+   "sector": "Insurance",
+   "pe": 12.96,
+   "roe": 19.23,
+   "de": 0.01,
+   "mktCap": 62548845725.65,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -5.66
+    "2026-12-09": -0.51,
+    "2026-12-10": -8.04,
+    "2026-12-11": -10.89
    },
    "vsSpy": {
-    "2026-12-09": -5.71
+    "2026-12-09": -0.56,
+    "2026-12-10": -5.16,
+    "2026-12-11": -8.26
    }
   },
   {
-   "t": "FRSH",
-   "name": "Freshworks Inc.",
-   "sector": "Software & internet",
-   "pe": 17.69,
-   "roe": 23.57,
-   "de": null,
-   "mktCap": null,
+   "t": "PSIX",
+   "name": "POWER SOLUTIONS INTERNATIONAL, INC.",
+   "sector": "Machinery & electronics/chips",
+   "pe": 12.1,
+   "roe": 35.48,
+   "de": 0.17,
+   "mktCap": 848577926.62,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -4.38
+    "2026-12-09": -0.85,
+    "2026-12-10": -12.52,
+    "2026-12-11": -10.59
    },
    "vsSpy": {
-    "2026-12-09": -4.43
+    "2026-12-09": -0.9,
+    "2026-12-10": -9.64,
+    "2026-12-11": -7.96
    }
   },
   {
-   "t": "TDC",
-   "name": "TERADATA CORP /DE/",
-   "sector": "Software & internet",
-   "pe": 7.6,
-   "roe": 109.62,
+   "t": "REPX",
+   "name": "Riley Exploration Permian, Inc.",
+   "sector": "Mining & energy producers",
+   "pe": 8.48,
+   "roe": 16.76,
+   "de": 0.38,
+   "mktCap": 870259577.34,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 0.99,
+    "2026-12-10": -1.66,
+    "2026-12-11": -8.51
+   },
+   "vsSpy": {
+    "2026-12-09": 0.94,
+    "2026-12-10": 1.22,
+    "2026-12-11": -5.88
+   }
+  },
+  {
+   "t": "PANL",
+   "name": "Pangaea Logistics Solutions Ltd.",
+   "sector": "Transport",
+   "pe": 7.97,
+   "roe": 16.34,
+   "de": 0.48,
+   "mktCap": 595156597.47,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 0.43,
+    "2026-12-10": -2.24,
+    "2026-12-11": -7.69
+   },
+   "vsSpy": {
+    "2026-12-09": 0.38,
+    "2026-12-10": 0.64,
+    "2026-12-11": -5.06
+   }
+  },
+  {
+   "t": "PBYI",
+   "name": "PUMA BIOTECHNOLOGY, INC.",
+   "sector": "Chemicals & pharma",
+   "pe": 17.28,
+   "roe": 18.2,
    "de": 0.0,
-   "mktCap": 3293141888.43,
+   "mktCap": 411001920.34,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -4.19
+    "2026-12-09": 3.65,
+    "2026-12-10": -3.65,
+    "2026-12-11": -7.55
    },
    "vsSpy": {
-    "2026-12-09": -4.24
+    "2026-12-09": 3.6,
+    "2026-12-10": -0.77,
+    "2026-12-11": -4.92
+   }
+  },
+  {
+   "t": "APAM",
+   "name": "Artisan Partners Asset Management Inc.",
+   "sector": "Brokers & exchanges",
+   "pe": 8.52,
+   "roe": 73.06,
+   "de": 0.43,
+   "mktCap": 2948651909.94,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 1.33,
+    "2026-12-10": -4.51,
+    "2026-12-11": -7.22
+   },
+   "vsSpy": {
+    "2026-12-09": 1.28,
+    "2026-12-10": -1.63,
+    "2026-12-11": -4.59
    }
   },
   {
@@ -1094,10 +1430,454 @@
    "mktCap": null,
    "gradeA": false,
    "moves": {
-    "2026-12-09": -3.62
+    "2026-12-09": -3.62,
+    "2026-12-10": -7.59,
+    "2026-12-11": -7.12
    },
    "vsSpy": {
-    "2026-12-09": -3.67
+    "2026-12-09": -3.67,
+    "2026-12-10": -4.71,
+    "2026-12-11": -4.49
+   }
+  },
+  {
+   "t": "TRV",
+   "name": "TRAVELERS COMPANIES, INC.",
+   "sector": "Insurance",
+   "pe": 10.72,
+   "roe": 27.5,
+   "de": 0.34,
+   "mktCap": 83560724849.02,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.88,
+    "2026-12-10": -4.33,
+    "2026-12-11": -7.06
+   },
+   "vsSpy": {
+    "2026-12-09": -0.93,
+    "2026-12-10": -1.45,
+    "2026-12-11": -4.43
+   }
+  },
+  {
+   "t": "THG",
+   "name": "HANOVER INSURANCE GROUP, INC.",
+   "sector": "Insurance",
+   "pe": 11.6,
+   "roe": 21.83,
+   "de": 0.25,
+   "mktCap": 8333484028.2,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -1.01,
+    "2026-12-10": -2.66,
+    "2026-12-11": -7.02
+   },
+   "vsSpy": {
+    "2026-12-09": -1.06,
+    "2026-12-10": 0.22,
+    "2026-12-11": -4.39
+   }
+  },
+  {
+   "t": "DDS",
+   "name": "DILLARD'S, INC.",
+   "sector": "Retail & restaurants",
+   "pe": 13.18,
+   "roe": 31.82,
+   "de": 0.06,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 5.19,
+    "2026-12-10": 1.1,
+    "2026-12-11": -6.92
+   },
+   "vsSpy": {
+    "2026-12-09": 5.14,
+    "2026-12-10": 3.98,
+    "2026-12-11": -4.29
+   }
+  },
+  {
+   "t": "FTI",
+   "name": "TechnipFMC plc",
+   "sector": "Machinery & electronics/chips",
+   "pe": 19.69,
+   "roe": 38.57,
+   "de": 0.12,
+   "mktCap": 24267089064.53,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 1.45,
+    "2026-12-10": -2.71,
+    "2026-12-11": -6.54
+   },
+   "vsSpy": {
+    "2026-12-09": 1.4,
+    "2026-12-10": 0.17,
+    "2026-12-11": -3.91
+   }
+  },
+  {
+   "t": "EOG",
+   "name": "EOG RESOURCES INC",
+   "sector": "Mining & energy producers",
+   "pe": 9.68,
+   "roe": 25.83,
+   "de": 0.24,
+   "mktCap": 77725971918.59,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 0.26,
+    "2026-12-10": -1.2,
+    "2026-12-11": -6.49
+   },
+   "vsSpy": {
+    "2026-12-09": 0.21,
+    "2026-12-10": 1.68,
+    "2026-12-11": -3.86
+   }
+  },
+  {
+   "t": "PIPR",
+   "name": "PIPER SANDLER COMPANIES",
+   "sector": "Brokers & exchanges",
+   "pe": 14.39,
+   "roe": 22.7,
+   "de": 0.01,
+   "mktCap": 4351985027.47,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -1.43,
+    "2026-12-10": -5.41,
+    "2026-12-11": -6.49
+   },
+   "vsSpy": {
+    "2026-12-09": -1.48,
+    "2026-12-10": -2.53,
+    "2026-12-11": -3.86
+   }
+  },
+  {
+   "t": "HIG",
+   "name": "HARTFORD INSURANCE GROUP, INC.",
+   "sector": "Insurance",
+   "pe": 8.15,
+   "roe": 24.69,
+   "de": 0.23,
+   "mktCap": 35959079821.02,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.96,
+    "2026-12-10": -3.33,
+    "2026-12-11": -6.42
+   },
+   "vsSpy": {
+    "2026-12-09": -1.01,
+    "2026-12-10": -0.45,
+    "2026-12-11": -3.79
+   }
+  },
+  {
+   "t": "UVE",
+   "name": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+   "sector": "Insurance",
+   "pe": 5.89,
+   "roe": 40.76,
+   "de": 0.15,
+   "mktCap": 1304096838.33,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -1.85,
+    "2026-12-10": -5.63,
+    "2026-12-11": -6.41
+   },
+   "vsSpy": {
+    "2026-12-09": -1.9,
+    "2026-12-10": -2.75,
+    "2026-12-11": -3.78
+   }
+  },
+  {
+   "t": "YETI",
+   "name": "YETI Holdings, Inc.",
+   "sector": "Instruments & medical devices",
+   "pe": 15.36,
+   "roe": 27.3,
+   "de": 0.11,
+   "mktCap": 2692513055.45,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 0.38,
+    "2026-12-10": -5.33,
+    "2026-12-11": -6.31
+   },
+   "vsSpy": {
+    "2026-12-09": 0.33,
+    "2026-12-10": -2.45,
+    "2026-12-11": -3.68
+   }
+  },
+  {
+   "t": "HNGE",
+   "name": "Hinge Health, Inc.",
+   "sector": "Software & internet",
+   "pe": 21.09,
+   "roe": 66.34,
+   "de": null,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -1.88,
+    "2026-12-10": -3.37,
+    "2026-12-11": -6.19
+   },
+   "vsSpy": {
+    "2026-12-09": -1.93,
+    "2026-12-10": -0.49,
+    "2026-12-11": -3.56
+   }
+  },
+  {
+   "t": "COP",
+   "name": "CONOCOPHILLIPS",
+   "sector": "Oil refining",
+   "pe": 14.41,
+   "roe": 17.66,
+   "de": 0.34,
+   "mktCap": 162370075542.73,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.46,
+    "2026-12-10": -1.13,
+    "2026-12-11": -6.13
+   },
+   "vsSpy": {
+    "2026-12-09": -0.51,
+    "2026-12-10": 1.75,
+    "2026-12-11": -3.5
+   }
+  },
+  {
+   "t": "STLD",
+   "name": "STEEL DYNAMICS INC",
+   "sector": "Materials & metals",
+   "pe": 17.21,
+   "roe": 20.8,
+   "de": 0.43,
+   "mktCap": 33123875417.99,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 1.32,
+    "2026-12-10": -4.18,
+    "2026-12-11": -6.01
+   },
+   "vsSpy": {
+    "2026-12-09": 1.27,
+    "2026-12-10": -1.3,
+    "2026-12-11": -3.38
+   }
+  },
+  {
+   "t": "CFR",
+   "name": "CULLEN/FROST BANKERS, INC.",
+   "sector": "Banks & lenders",
+   "pe": 12.98,
+   "roe": 16.35,
+   "de": null,
+   "mktCap": 8673561773.82,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -2.52,
+    "2026-12-10": -5.06,
+    "2026-12-11": -5.96
+   },
+   "vsSpy": {
+    "2026-12-09": -2.57,
+    "2026-12-10": -2.18,
+    "2026-12-11": -3.33
+   }
+  },
+  {
+   "t": "SF",
+   "name": "STIFEL FINANCIAL CORP",
+   "sector": "Brokers & exchanges",
+   "pe": 8.71,
+   "roe": 15.91,
+   "de": 0.1,
+   "mktCap": null,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.62,
+    "2026-12-10": -5.34,
+    "2026-12-11": -5.92
+   },
+   "vsSpy": {
+    "2026-12-09": -0.67,
+    "2026-12-10": -2.46,
+    "2026-12-11": -3.29
+   }
+  },
+  {
+   "t": "ALL",
+   "name": "ALLSTATE CORP",
+   "sector": "Insurance",
+   "pe": 6.06,
+   "roe": 38.52,
+   "de": 0.23,
+   "mktCap": 66165524360.19,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.6,
+    "2026-12-10": -2.32,
+    "2026-12-11": -5.88
+   },
+   "vsSpy": {
+    "2026-12-09": -0.65,
+    "2026-12-10": 0.56,
+    "2026-12-11": -3.25
+   }
+  },
+  {
+   "t": "HRTG",
+   "name": "Heritage Insurance Holdings, Inc.",
+   "sector": "Insurance",
+   "pe": 4.37,
+   "roe": 41.68,
+   "de": 0.12,
+   "mktCap": 920679156.08,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.63,
+    "2026-12-10": -4.66,
+    "2026-12-11": -5.88
+   },
+   "vsSpy": {
+    "2026-12-09": -0.68,
+    "2026-12-10": -1.78,
+    "2026-12-11": -3.25
+   }
+  },
+  {
+   "t": "KINS",
+   "name": "KINGSTONE COMPANIES, INC.",
+   "sector": "Insurance",
+   "pe": 7.34,
+   "roe": 34.38,
+   "de": 0.03,
+   "mktCap": 311355410.5,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 0.19,
+    "2026-12-10": -3.0,
+    "2026-12-11": -5.86
+   },
+   "vsSpy": {
+    "2026-12-09": 0.14,
+    "2026-12-10": -0.12,
+    "2026-12-11": -3.23
+   }
+  },
+  {
+   "t": "KFRC",
+   "name": "KFORCE INC",
+   "sector": "Software & internet",
+   "pe": 23.37,
+   "roe": 30.46,
+   "de": null,
+   "mktCap": 996222059.13,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": 0.0,
+    "2026-12-10": -3.38,
+    "2026-12-11": -5.82
+   },
+   "vsSpy": {
+    "2026-12-09": -0.05,
+    "2026-12-10": -0.5,
+    "2026-12-11": -3.19
+   }
+  },
+  {
+   "t": "AII",
+   "name": "American Integrity Insurance Group, Inc.",
+   "sector": "Insurance",
+   "pe": 5.65,
+   "roe": 29.21,
+   "de": 0.0,
+   "mktCap": 583544086.71,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -1.05,
+    "2026-12-10": -4.91,
+    "2026-12-11": -5.79
+   },
+   "vsSpy": {
+    "2026-12-09": -1.1,
+    "2026-12-10": -2.03,
+    "2026-12-11": -3.16
+   }
+  },
+  {
+   "t": "CINF",
+   "name": "CINCINNATI FINANCIAL CORP",
+   "sector": "Insurance",
+   "pe": 11.06,
+   "roe": 16.87,
+   "de": 0.05,
+   "mktCap": 28952048043.35,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.92,
+    "2026-12-10": -3.52,
+    "2026-12-11": -5.77
+   },
+   "vsSpy": {
+    "2026-12-09": -0.97,
+    "2026-12-10": -0.64,
+    "2026-12-11": -3.14
+   }
+  },
+  {
+   "t": "ADBE",
+   "name": "ADOBE INC.",
+   "sector": "Software & internet",
+   "pe": 12.21,
+   "roe": 61.9,
+   "de": 0.41,
+   "mktCap": 85079122375.49,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -5.66,
+    "2026-12-10": -7.51,
+    "2026-12-11": -5.75
+   },
+   "vsSpy": {
+    "2026-12-09": -5.71,
+    "2026-12-10": -4.63,
+    "2026-12-11": -3.12
+   }
+  },
+  {
+   "t": "AMP",
+   "name": "AMERIPRISE FINANCIAL INC",
+   "sector": "Brokers & exchanges",
+   "pe": 11.21,
+   "roe": 71.98,
+   "de": null,
+   "mktCap": 43191807595.6,
+   "gradeA": false,
+   "moves": {
+    "2026-12-09": -0.95,
+    "2026-12-10": -4.0,
+    "2026-12-11": -5.65
+   },
+   "vsSpy": {
+    "2026-12-09": -1.0,
+    "2026-12-10": -1.12,
+    "2026-12-11": -3.02
    }
   }
  ],
