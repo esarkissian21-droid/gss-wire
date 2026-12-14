@@ -1,21 +1,7 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-14",
  "source": "Bigdata.com corporate calendar (Quartr data, https://bigdata.com); ADBE cross-checked with Alpha Vantage EARNINGS_CALENDAR. Refreshed weekly by the Sunday run. Dates more than ~4 weeks out are often the company's expected date, not yet announced.",
  "list": [
-  {
-   "t": "ADBE",
-   "date": "2026-12-09",
-   "timeUTC": "22:00",
-   "period": "Q4 2026",
-   "confirmed": true
-  },
-  {
-   "t": "AVGO",
-   "date": "2026-12-09",
-   "timeUTC": "22:00",
-   "period": "Q4 FY2026",
-   "confirmed": true
-  },
   {
    "t": "TRV",
    "date": "2027-01-20",
