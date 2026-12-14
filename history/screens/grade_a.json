@@ -1,21 +1,21 @@
 {
 "added": [
-"NEM"
+"META"
 ],
-"asOf": "2026-12-07",
+"asOf": "2026-12-14",
 "list": {
 "AMZN": {
-"chg52": 11.09,
+"chg52": 12.79,
 "cik": 1018724,
 "de": 0.3,
 "loc": "US-WA",
-"ma200": 247.47,
+"ma200": 248.86,
 "margin": 16.9,
-"mktCap": 2752160007841.83,
+"mktCap": 2758539719843.48,
 "name": "AMAZON COM INC",
-"pe": 20.58,
+"pe": 20.62,
 "period": "CY2026Q3",
-"price": 254.52,
+"price": 255.11,
 "roe": 27.42,
 "us": true,
 "warnings": [
@@ -23,91 +23,77 @@
 ]
 },
 "FSS": {
-"chg52": 5.13,
+"chg52": 6.82,
 "cik": 277509,
 "de": 0.27,
 "loc": "US-IL",
-"ma200": 115.84,
+"ma200": 115.79,
 "margin": 11.65,
-"mktCap": 7115739616.17,
+"mktCap": 7223738543.77,
 "name": "FEDERAL SIGNAL CORP /DE/",
-"pe": 24.2,
+"pe": 24.56,
 "period": "CY2026Q3",
-"price": 116.62,
+"price": 118.39,
 "roe": 20.47,
 "us": true,
 "warnings": []
 },
-"NEM": {
-"chg52": 26.14,
-"cik": 1164727,
-"de": 0.14,
-"loc": "US-CO",
-"ma200": 111.19,
-"margin": 34.73,
-"mktCap": 118914876476.69,
-"name": "NEWMONT Corp /DE/",
-"pe": 13.31,
+"META": {
+"chg52": 5.88,
+"cik": 1326801,
+"de": 0.31,
+"loc": "US-CA",
+"ma200": 627.6,
+"margin": 31.15,
+"mktCap": null,
+"name": "Meta Platforms, Inc.",
+"pe": 23.26,
 "period": "CY2026Q3",
-"price": 114.43,
-"roe": 26.82,
-"us": true,
-"warnings": []
-},
-"NUTX": {
-"chg52": 10.66,
-"cik": 1479681,
-"de": 0.1,
-"loc": "US-TX",
-"ma200": 155.73,
-"margin": 20.68,
-"mktCap": 1190347759.0,
-"name": "Nutex Health Inc.",
-"pe": 7.24,
-"period": "CY2026Q3",
-"price": 173.5,
-"roe": 43.76,
+"price": 682.11,
+"roe": 32.26,
 "us": true,
 "warnings": []
 },
 "SEIC": {
-"chg52": 33.24,
+"chg52": 20.64,
 "cik": 350894,
 "de": 0.01,
 "loc": "US-PA",
-"ma200": 95.57,
+"ma200": 96.26,
 "margin": 28.06,
-"mktCap": 12838322085.19,
+"mktCap": 11874795714.57,
 "name": "SEI INVESTMENTS CO",
-"pe": 18.83,
+"pe": 17.41,
 "period": "CY2026Q3",
-"price": 108.26,
+"price": 100.14,
 "roe": 28.94,
 "us": true,
 "warnings": []
 },
 "SSD": {
-"chg52": 17.45,
+"chg52": 11.78,
 "cik": 920371,
 "de": 0.13,
 "loc": "US-CA",
-"ma200": 186.31,
+"ma200": 186.21,
 "margin": 15.62,
-"mktCap": 8049101394.75,
+"mktCap": 7680174470.82,
 "name": "Simpson Manufacturing Co., Inc.",
-"pe": 21.49,
+"pe": 20.5,
 "period": "CY2026Q3",
-"price": 198.54,
+"price": 189.44,
 "roe": 18.33,
 "us": true,
 "warnings": []
 }
 },
-"previousAsOf": "2026-12-03",
+"previousAsOf": "2026-12-07",
 "removed": {
-"G": [
-"price trend not up",
-"industry unknown"
+"NEM": [
+"price trend not up"
+],
+"NUTX": [
+"price trend not up"
 ]
 },
 "rules": [
