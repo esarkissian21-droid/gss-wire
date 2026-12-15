@@ -188,9 +188,10 @@
    "sector": "exchanges"
   },
   "SSD": {
-   "tier": "A",
+   "tier": "B",
    "sell": "operating margin guidance below 18%, or sales down year over year two quarters while housing starts are flat.",
-   "sector": "housing"
+   "sector": "housing",
+   "note": "2026-12-15: moved A->B. Closed $181.95, below its 200-day average ($186.21); fails the trend rule. Back to A on a close above the 200-day with no sell rule hit."
   },
   "TMUS": {
    "tier": "B",
