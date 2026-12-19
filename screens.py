@@ -132,6 +132,16 @@ def grade_a(m):
     return not why, why
 
 
+def peg(m):
+    """Lynch P/E-to-growth, information only (added 2026-12-19 from social Input 35).
+    Uses 5-year EPS growth, never one year, because one big year is not a growth rate.
+    None when P/E or 5-year growth is missing or not positive. Does not gate any list."""
+    pe, g = m.get("pe"), m.get("eps5y")
+    if not isinstance(pe, (int, float)) or not isinstance(g, (int, float)) or pe <= 0 or g <= 0:
+        return None
+    return round(pe / g, 2)
+
+
 def pick_cap_violations(shortlist, caps):
     """Sector caps for Tier A/B picks (config pickCaps). Returns a list of plain-English problems."""
     count = {}
@@ -536,6 +546,7 @@ def run(fetch_sec, fetch_px, today, always=(), sleep=time.sleep, spec=None, ledg
             sleep(0.15)
     for m in rows.values():
         m["gradeA"] = grade_a(m)[0]
+        m["peg"] = peg(m)
     strat_out, new_entries, scored = {}, [], 0
     if spec:
         # industry codes for the top of each capped strategy's ranking (SEC submissions JSON, one call each)

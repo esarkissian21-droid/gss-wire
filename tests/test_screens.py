@@ -333,3 +333,18 @@ class SplitCheck20261202(unittest.TestCase):
         screens.split_check(m)
         self.assertEqual(m["pe"], 20.0)
         self.assertNotIn("peNote", m)
+
+
+class Peg20261219(unittest.TestCase):
+    def test_uses_five_year_growth(self):
+        self.assertEqual(screens.peg({"pe": 20.0, "eps5y": 25.0}), 0.8)
+
+    def test_missing_or_negative(self):
+        self.assertIsNone(screens.peg({"pe": 20.0, "eps5y": None}))
+        self.assertIsNone(screens.peg({"pe": 20.0, "eps5y": -5.0}))
+        self.assertIsNone(screens.peg({"pe": None, "eps5y": 10.0}))
+
+    def test_not_in_grade_a(self):
+        m = {"screens": {"Quality": "pass"}, "pe": 20, "de": 0.1, "momentum": True, "chg52": 10,
+             "flags": [], "oneOff": False, "revenue": 1e10, "sic": "3420", "eps5y": 2.0}
+        self.assertTrue(screens.grade_a(m)[0])
