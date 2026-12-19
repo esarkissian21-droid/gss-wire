@@ -1,67 +1,49 @@
 {
-"asOf": "2026-12-14",
+"asOf": "2026-12-19",
 "list": [
 {
 "t": "TRV",
 "name": "TRAVELERS COMPANIES, INC.",
-"price": 376.29,
+"price": 380.27,
 "move3m": 10.5,
 "callPct": 4.2,
-"contractCost": 1580,
+"contractCost": 1597,
 "note": "Tier A. Check the earnings date first; one contract is 100 shares."
 },
 {
 "t": "CBOE",
 "name": "Cboe Global Markets, Inc.",
-"price": 368.55,
+"price": 370.69,
 "move3m": 18.0,
 "callPct": 7.2,
-"contractCost": 2654,
-"note": "Tier A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "SSD",
-"name": "Simpson Manufacturing Co., Inc.",
-"price": 189.44,
-"move3m": 14.5,
-"callPct": 5.8,
-"contractCost": 1099,
+"contractCost": 2669,
 "note": "Tier A. Check the earnings date first; one contract is 100 shares."
 },
 {
 "t": "AMZN",
 "name": "AMAZON COM INC",
-"price": 255.11,
+"price": 264.38,
 "move3m": 17.5,
 "callPct": 7.0,
-"contractCost": 1786,
+"contractCost": 1851,
 "note": "Grade A. Check the earnings date first; one contract is 100 shares."
 },
 {
 "t": "SEIC",
 "name": "SEI INVESTMENTS CO",
-"price": 100.14,
-"move3m": 12.0,
-"callPct": 4.8,
-"contractCost": 481,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "FSS",
-"name": "FEDERAL SIGNAL CORP /DE/",
-"price": 118.39,
-"move3m": 16.5,
-"callPct": 6.6,
-"contractCost": 781,
+"price": 102.0,
+"move3m": 12.5,
+"callPct": 5.0,
+"contractCost": 510,
 "note": "Grade A. Check the earnings date first; one contract is 100 shares."
 },
 {
 "t": "META",
 "name": "Meta Platforms, Inc.",
-"price": 682.11,
-"move3m": 24.0,
-"callPct": 9.6,
-"contractCost": 6548,
+"price": 712.46,
+"move3m": 22.0,
+"callPct": 8.8,
+"contractCost": 6270,
 "note": "Grade A. Check the earnings date first; one contract is 100 shares."
 }
 ]

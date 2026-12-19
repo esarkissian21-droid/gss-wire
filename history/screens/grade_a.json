@@ -1,98 +1,83 @@
 {
 "added": [
-"META"
+"IPAR"
 ],
-"asOf": "2026-12-14",
+"asOf": "2026-12-19",
 "list": {
 "AMZN": {
-"chg52": 12.79,
+"chg52": 16.59,
 "cik": 1018724,
 "de": 0.3,
 "loc": "US-WA",
-"ma200": 248.86,
+"ma200": 249.71,
 "margin": 16.9,
-"mktCap": 2758539719843.48,
+"mktCap": 2858777558138.81,
 "name": "AMAZON COM INC",
-"pe": 20.62,
+"pe": 21.37,
 "period": "CY2026Q3",
-"price": 255.11,
+"price": 264.38,
 "roe": 27.42,
 "us": true,
 "warnings": [
 "one-off profit? net income above operating income (1.29x): check for one-time gains"
 ]
 },
-"FSS": {
-"chg52": 6.82,
-"cik": 277509,
-"de": 0.27,
-"loc": "US-IL",
-"ma200": 115.79,
-"margin": 11.65,
-"mktCap": 7223738543.77,
-"name": "FEDERAL SIGNAL CORP /DE/",
-"pe": 24.56,
+"IPAR": {
+"chg52": 56.36,
+"cik": 822663,
+"de": 0.22,
+"loc": "US-NY",
+"ma200": 110.71,
+"margin": 13.97,
+"mktCap": 4194011634.21,
+"name": "INTERPARFUMS INC",
+"pe": 24.66,
 "period": "CY2026Q3",
-"price": 118.39,
-"roe": 20.47,
+"price": 130.95,
+"roe": 23.98,
 "us": true,
 "warnings": []
 },
 "META": {
-"chg52": 5.88,
+"chg52": 7.23,
 "cik": 1326801,
 "de": 0.31,
 "loc": "US-CA",
-"ma200": 627.6,
+"ma200": 628.06,
 "margin": 31.15,
 "mktCap": null,
 "name": "Meta Platforms, Inc.",
-"pe": 23.26,
+"pe": 24.3,
 "period": "CY2026Q3",
-"price": 682.11,
+"price": 712.46,
 "roe": 32.26,
 "us": true,
 "warnings": []
 },
 "SEIC": {
-"chg52": 20.64,
+"chg52": 22.16,
 "cik": 350894,
 "de": 0.01,
 "loc": "US-PA",
-"ma200": 96.26,
+"ma200": 96.59,
 "margin": 28.06,
-"mktCap": 11874795714.57,
+"mktCap": 12095961822.0,
 "name": "SEI INVESTMENTS CO",
-"pe": 17.41,
+"pe": 17.74,
 "period": "CY2026Q3",
-"price": 100.14,
+"price": 102.0,
 "roe": 28.94,
-"us": true,
-"warnings": []
-},
-"SSD": {
-"chg52": 11.78,
-"cik": 920371,
-"de": 0.13,
-"loc": "US-CA",
-"ma200": 186.21,
-"margin": 15.62,
-"mktCap": 7680174470.82,
-"name": "Simpson Manufacturing Co., Inc.",
-"pe": 20.5,
-"period": "CY2026Q3",
-"price": 189.44,
-"roe": 18.33,
 "us": true,
 "warnings": []
 }
 },
-"previousAsOf": "2026-12-07",
+"previousAsOf": "2026-12-14",
 "removed": {
-"NEM": [
-"price trend not up"
+"FSS": [
+"P/E 25.4",
+"industry unknown"
 ],
-"NUTX": [
+"SSD": [
 "price trend not up"
 ]
 },
