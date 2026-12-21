@@ -1,10 +1,10 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-20",
  "source": "Bigdata.com corporate calendar (Quartr data, https://bigdata.com); ADBE cross-checked with Alpha Vantage EARNINGS_CALENDAR. Refreshed weekly by the Sunday run. Dates more than ~4 weeks out are often the company's expected date, not yet announced.",
  "list": [
   {
    "t": "TRV",
-   "date": "2027-01-20",
+   "date": "2027-01-21",
    "timeUTC": "14:00",
    "period": "Q4 2026",
    "confirmed": false
@@ -31,6 +31,13 @@
    "confirmed": false
   },
   {
+   "t": "META",
+   "date": "2027-01-27",
+   "timeUTC": "21:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
    "t": "PHM",
    "date": "2027-01-28",
    "timeUTC": "13:30",
@@ -40,7 +47,7 @@
   {
    "t": "TMUS",
    "date": "2027-01-28",
-   "timeUTC": "11:30",
+   "timeUTC": "21:30",
    "period": "Q4 2026",
    "confirmed": false
   },
@@ -48,6 +55,20 @@
    "t": "MLI",
    "date": "2027-02-02",
    "timeUTC": "14:30",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "EVR",
+   "date": "2027-02-03",
+   "timeUTC": "11:45",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "AMZN",
+   "date": "2027-02-04",
+   "timeUTC": "21:00",
    "period": "Q4 2026",
    "confirmed": false
   },
@@ -80,6 +101,13 @@
    "confirmed": false
   },
   {
+   "t": "IPAR",
+   "date": "2027-02-23",
+   "timeUTC": "21:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
    "t": "MATX",
    "date": "2027-02-23",
    "timeUTC": "21:30",
@@ -94,16 +122,16 @@
    "confirmed": false
   },
   {
-   "t": "MP",
+   "t": "FSS",
    "date": "2027-02-25",
-   "timeUTC": "22:00",
+   "timeUTC": "17:30",
    "period": "Q4 2026",
    "confirmed": false
   },
   {
-   "t": "FSS",
+   "t": "MP",
    "date": "2027-02-25",
-   "timeUTC": "17:30",
+   "timeUTC": "22:00",
    "period": "Q4 2026",
    "confirmed": false
   },
