@@ -1,8 +1,6 @@
 {
-"added": [
-"IPAR"
-],
-"asOf": "2026-12-19",
+"added": [],
+"asOf": "2026-12-21",
 "list": {
 "AMZN": {
 "chg52": 16.59,
@@ -71,16 +69,8 @@
 "warnings": []
 }
 },
-"previousAsOf": "2026-12-14",
-"removed": {
-"FSS": [
-"P/E 25.4",
-"industry unknown"
-],
-"SSD": [
-"price trend not up"
-]
-},
+"previousAsOf": "2026-12-19",
+"removed": {},
 "rules": [
 "passes the Quality screen",
 "P/E above 0 and at most 25",
