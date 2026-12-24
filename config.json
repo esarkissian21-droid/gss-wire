@@ -284,8 +284,9 @@
     "RGLD": "2026-12-02: watch only. Gold royalty, debt-free, ~83% EBITDA margin. Overlaps the physical-gold bucket, so it would add gold exposure, not diversify.",
     "CTSH": "2026-12-02: stays watch. GAAP EPS +148% is a one-off (2025 tax charge); adjusted EPS +7%; guidance cut twice; organic growth slowing to ~2%. AI risk to IT services.",
     "EVR": "2026-12-11: watch. Fed before/after study: quality on sale both runs (ROE 41%, P/E ~16, D/E 0.28, sales +13%) but below its 200-day average (~$309; ~$275 on Dec 11). Trigger: back above the 200-day. Would crowd financials (SEIC, CBOE, TRV).",
-    "META": "2026-12-19: Grade A on the Dec 19 screen (P/E 24.3 GAAP incl. a ~$9.9B Q3 legal charge, ROE 32%, D/E 0.31, above 200-day). Not shortlisted: free cash flow turned negative in Q3 (capex $34.9B; 2026 capex guide $135-145B), already ~a top-5 VTI holding, AI-linked like NVDA/AVGO. Review after the Q4 report: need positive free cash flow guidance. Unrelated to the Input 36 baby claim.",
+    "META": "2026-12-19: Grade A on the Dec 19 screen (P/E 24.3 GAAP incl. a ~$9.9B Q3 legal charge, ROE 32%, D/E 0.31, above 200-day). Not shortlisted: free cash flow turned negative in Q3 (capex $34.9B; 2026 capex guide $135-145B), already ~a top-5 VTI holding, AI-linked like NVDA/AVGO. Review after the Q4 report: need positive free cash flow guidance. Unrelated to the Input 36 baby claim. Dec 24: dropped out of Grade A (P/E 25.1). Reports Jan 27; watch the 2027 capex plan.",
     "IPAR": "2026-12-19: new Grade A (P/E 24.7, ROE 24%, D/E 0.22). Not shortlisted: trailing EPS includes a $0.35 tariff refund (ex-refund P/E ~26.6, over 25), sales flat in Q3, up 56% in a year (near the 60% chase limit). 2027 guide: sales +6%, EPS $5.00. Recheck after the Q4 report.",
-    "AMZN": "2026-12-19: Grade A on paper but net income is 1.29x operating income (earlier Anthropic investment gains); ex-gain P/E ~27.6 fails the 25 cap. Free cash flow -$42.4B TTM on AI capex."
+    "AMZN": "2026-12-19: Grade A on paper but net income is 1.29x operating income (earlier Anthropic investment gains); ex-gain P/E ~27.6 fails the 25 cap. Free cash flow -$42.4B TTM on AI capex.",
+    "SSD_note": "Dec 24: Q4 2026 includes ~$11M land-sale gain (one-off): strip it from P/E after the Feb 8 report."
   }
 }
