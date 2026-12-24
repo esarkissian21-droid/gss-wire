@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20",
+ "asOf": "2026-12-24",
  "source": "Bigdata.com corporate calendar (Quartr data, https://bigdata.com); ADBE cross-checked with Alpha Vantage EARNINGS_CALENDAR. Refreshed weekly by the Sunday run. Dates more than ~4 weeks out are often the company's expected date, not yet announced.",
  "list": [
   {
@@ -24,14 +24,14 @@
    "confirmed": false
   },
   {
-   "t": "SEIC",
+   "t": "META",
    "date": "2027-01-27",
    "timeUTC": "21:00",
    "period": "Q4 2026",
    "confirmed": false
   },
   {
-   "t": "META",
+   "t": "SEIC",
    "date": "2027-01-27",
    "timeUTC": "21:00",
    "period": "Q4 2026",
@@ -52,8 +52,36 @@
    "confirmed": false
   },
   {
+   "t": "AOS",
+   "date": "2027-01-29",
+   "timeUTC": "17:30",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
    "t": "MLI",
    "date": "2027-02-02",
+   "timeUTC": "14:30",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "PYPL",
+   "date": "2027-02-02",
+   "timeUTC": "13:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "SPCX",
+   "date": "2027-02-02",
+   "timeUTC": "20:30",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "CTSH",
+   "date": "2027-02-03",
    "timeUTC": "14:30",
    "period": "Q4 2026",
    "confirmed": false
@@ -66,7 +94,28 @@
    "confirmed": false
   },
   {
+   "t": "GL",
+   "date": "2027-02-03",
+   "timeUTC": "21:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
    "t": "AMZN",
+   "date": "2027-02-04",
+   "timeUTC": "21:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "BE",
+   "date": "2027-02-04",
+   "timeUTC": "21:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "SNA",
    "date": "2027-02-04",
    "timeUTC": "21:00",
    "period": "Q4 2026",
@@ -87,6 +136,27 @@
    "confirmed": false
   },
   {
+   "t": "NEU",
+   "date": "2027-02-10",
+   "timeUTC": "21:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "RGLD",
+   "date": "2027-02-10",
+   "timeUTC": "21:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "WTS",
+   "date": "2027-02-10",
+   "timeUTC": "21:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
    "t": "DINO",
    "date": "2027-02-17",
    "timeUTC": "13:30",
@@ -94,9 +164,37 @@
    "confirmed": false
   },
   {
+   "t": "VMI",
+   "date": "2027-02-17",
+   "timeUTC": "17:30",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
    "t": "NEM",
    "date": "2027-02-18",
    "timeUTC": "22:30",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "FIX",
+   "date": "2027-02-19",
+   "timeUTC": "16:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "STRL",
+   "date": "2027-02-22",
+   "timeUTC": "21:00",
+   "period": "Q4 2026",
+   "confirmed": false
+  },
+  {
+   "t": "FSLR",
+   "date": "2027-02-23",
+   "timeUTC": "21:00",
    "period": "Q4 2026",
    "confirmed": false
   },
@@ -136,10 +234,24 @@
    "confirmed": false
   },
   {
+   "t": "AVGO",
+   "date": "2027-03-03",
+   "timeUTC": "22:00",
+   "period": "Q1 FY2027",
+   "confirmed": false
+  },
+  {
    "t": "ROST",
    "date": "2027-03-04",
    "timeUTC": "21:00",
    "period": "Q4 FY2026 (Jan 2027)",
+   "confirmed": false
+  },
+  {
+   "t": "ADBE",
+   "date": "2027-03-11",
+   "timeUTC": "21:00",
+   "period": "Q1 FY2027",
    "confirmed": false
   }
  ]
