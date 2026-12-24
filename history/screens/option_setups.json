@@ -1,49 +1,40 @@
 {
-"asOf": "2026-12-21",
+"asOf": "2026-12-24",
 "list": [
 {
 "t": "TRV",
 "name": "TRAVELERS COMPANIES, INC.",
-"price": 380.27,
+"price": 385.98,
 "move3m": 10.5,
 "callPct": 4.2,
-"contractCost": 1597,
+"contractCost": 1621,
 "note": "Tier A. Check the earnings date first; one contract is 100 shares."
 },
 {
 "t": "CBOE",
 "name": "Cboe Global Markets, Inc.",
-"price": 370.69,
-"move3m": 18.0,
-"callPct": 7.2,
-"contractCost": 2669,
+"price": 373.37,
+"move3m": 17.5,
+"callPct": 7.0,
+"contractCost": 2614,
 "note": "Tier A. Check the earnings date first; one contract is 100 shares."
 },
 {
 "t": "AMZN",
 "name": "AMAZON COM INC",
-"price": 264.38,
+"price": 274.21,
 "move3m": 17.5,
 "callPct": 7.0,
-"contractCost": 1851,
+"contractCost": 1919,
 "note": "Grade A. Check the earnings date first; one contract is 100 shares."
 },
 {
 "t": "SEIC",
 "name": "SEI INVESTMENTS CO",
-"price": 102.0,
-"move3m": 12.5,
-"callPct": 5.0,
-"contractCost": 510,
-"note": "Grade A. Check the earnings date first; one contract is 100 shares."
-},
-{
-"t": "META",
-"name": "Meta Platforms, Inc.",
-"price": 712.46,
-"move3m": 22.0,
-"callPct": 8.8,
-"contractCost": 6270,
+"price": 100.71,
+"move3m": 13.0,
+"callPct": 5.2,
+"contractCost": 524,
 "note": "Grade A. Check the earnings date first; one contract is 100 shares."
 }
 ]
