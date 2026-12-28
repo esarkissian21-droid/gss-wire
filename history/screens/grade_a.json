@@ -1,6 +1,6 @@
 {
 "added": [],
-"asOf": "2026-12-24",
+"asOf": "2026-12-28",
 "list": {
 "AMZN": {
 "chg52": 18.0,
@@ -53,13 +53,8 @@
 "warnings": []
 }
 },
-"previousAsOf": "2026-12-21",
-"removed": {
-"META": [
-"P/E 25.1",
-"industry unknown"
-]
-},
+"previousAsOf": "2026-12-24",
+"removed": {},
 "rules": [
 "passes the Quality screen",
 "P/E above 0 and at most 25",

@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-24",
+"asOf": "2026-12-28",
 "companiesWithData": 4243,
 "considered": 1251,
 "fundamentalsThrough": "CY2026Q3",
@@ -5288,7 +5288,7 @@
 "ATLC": {
 "beta": 1.23,
 "cash": 600502000.0,
-"chg52": 6.36,
+"chg52": 6.37,
 "cik": 1464343,
 "cr": null,
 "de": null,
@@ -5306,7 +5306,7 @@
 "loc": "US-GA",
 "ma200": 85.08,
 "margin": 7.57,
-"mktCap": 1137653673.62,
+"mktCap": 1137730370.34,
 "mom12_1": 0.13,
 "momentum": false,
 "name": "Atlanticus Holdings Corp",
@@ -5318,7 +5318,7 @@
 "pe": 6.53,
 "peg": 0.76,
 "period": "CY2026Q3",
-"price": 74.12,
+"price": 74.13,
 "ps": 0.39,
 "revenue": 2944178000.0,
 "roe": 31.8,
@@ -10860,7 +10860,7 @@
 "CIRC": {
 "beta": 0.78,
 "cash": 20464755.0,
-"chg52": -81.95,
+"chg52": -81.94,
 "cik": 1605888,
 "cr": 0.33,
 "de": null,
@@ -10876,7 +10876,7 @@
 "loc": "US-NJ",
 "ma200": 1.05,
 "margin": -23.93,
-"mktCap": 27379294.29,
+"mktCap": 27402814.67,
 "mom12_1": -0.88,
 "momentum": false,
 "name": "CIRCLE8 GROUP INC",
@@ -11580,7 +11580,7 @@
 "CNDT": {
 "beta": 1.16,
 "cash": 292000000.0,
-"chg52": -60.94,
+"chg52": -60.96,
 "cik": 1677703,
 "cr": 1.41,
 "de": 0.41,
@@ -11598,7 +11598,7 @@
 "loc": "US-NJ",
 "ma200": 1.45,
 "margin": null,
-"mktCap": 120388674.39,
+"mktCap": 120341971.4,
 "mom12_1": -0.53,
 "momentum": false,
 "name": "CONDUENT Inc",
@@ -14631,7 +14631,7 @@
 "DBRHP": {
 "beta": 0.58,
 "cash": 508221000.0,
-"chg52": -45.8,
+"chg52": -46.0,
 "cik": 1679688,
 "cr": null,
 "de": 0.12,
@@ -14647,9 +14647,9 @@
 "gradeA": false,
 "jump5d63": 0.61,
 "loc": "US-FL",
-"ma200": 14.78,
+"ma200": 14.76,
 "margin": 27.65,
-"mktCap": 2235693690.59,
+"mktCap": 2221819151.37,
 "mom12_1": -0.42,
 "momentum": false,
 "name": "DigitalBridge Group, Inc.",
@@ -14658,12 +14658,12 @@
 "oneOff": true,
 "opIncome": null,
 "pb": 0.95,
-"pe": 7.69,
-"peNote": "P/E sources disagree (EPS-based 7.7 vs cap/net income 12.8): verify before trusting P/E",
+"pe": 7.65,
+"peNote": "P/E sources disagree (EPS-based 7.6 vs cap/net income 12.7): verify before trusting P/E",
 "peg": null,
 "period": "CY2026Q2",
-"price": 11.92,
-"ps": 3.53,
+"price": 11.85,
+"ps": 3.51,
 "revenue": 632634000.0,
 "roe": 8.02,
 "salesQ": null,
@@ -14678,7 +14678,7 @@
 "vol1y": 0.79,
 "vol3m": 1.51,
 "warnings": [
-"P/E sources disagree (EPS-based 7.7 vs cap/net income 12.8): verify before trusting P/E"
+"P/E sources disagree (EPS-based 7.6 vs cap/net income 12.7): verify before trusting P/E"
 ]
 },
 "DBX": {
@@ -18350,7 +18350,7 @@
 "ESBA": {
 "beta": 0.65,
 "cash": 85257000.0,
-"chg52": -18.83,
+"chg52": -18.77,
 "cik": 1553079,
 "cr": null,
 "de": null,
@@ -19548,7 +19548,7 @@
 "FCCN": {
 "beta": 0.44,
 "cash": 4721000.0,
-"chg52": -70.0,
+"chg52": -68.23,
 "cik": 1131903,
 "cr": 0.89,
 "de": null,
@@ -19565,7 +19565,7 @@
 "ma200": 3.13,
 "margin": 4.02,
 "mktCap": 121327183.24,
-"mom12_1": -0.55,
+"mom12_1": -0.45,
 "momentum": false,
 "name": "SPECTRAL CAPITAL Corp",
 "netCash": null,
@@ -20756,7 +20756,7 @@
 "FNMA": {
 "beta": 1.27,
 "cash": 36343000000.0,
-"chg52": -66.85,
+"chg52": -66.94,
 "cik": 310522,
 "cr": null,
 "de": 34.59,
@@ -20774,7 +20774,7 @@
 "loc": "US-DC",
 "ma200": 5.72,
 "margin": 51.65,
-"mktCap": 4145953401.5,
+"mktCap": 4134372536.88,
 "mom12_1": -0.61,
 "momentum": false,
 "name": "FEDERAL NATIONAL MORTGAGE ASSOCIATION FANNIE MAE",
@@ -20783,11 +20783,11 @@
 "oneOff": true,
 "opIncome": null,
 "pb": 0.03,
-"pe": 16.27,
-"peNote": "P/E sources disagree (EPS-based 16.3 vs cap/net income 0.3): verify before trusting P/E",
+"pe": 16.23,
+"peNote": "P/E sources disagree (EPS-based 16.2 vs cap/net income 0.3): verify before trusting P/E",
 "peg": null,
 "period": "CY2026Q3",
-"price": 3.58,
+"price": 3.57,
 "ps": 0.14,
 "revenue": 29827000000.0,
 "roe": 13.69,
@@ -20803,7 +20803,7 @@
 "vol1y": 0.87,
 "vol3m": 1.0,
 "warnings": [
-"P/E sources disagree (EPS-based 16.3 vs cap/net income 0.3): verify before trusting P/E"
+"P/E sources disagree (EPS-based 16.2 vs cap/net income 0.3): verify before trusting P/E"
 ]
 },
 "FORM": {
@@ -22207,9 +22207,9 @@
 "warnings": []
 },
 "GETYQ": {
-"beta": 1.08,
+"beta": 1.04,
 "cash": 66175000.0,
-"chg52": -99.84,
+"chg52": -99.92,
 "cik": 1898496,
 "cr": 0.15,
 "de": null,
@@ -22225,8 +22225,8 @@
 "loc": "US-WA",
 "ma200": 0.45,
 "margin": null,
-"mktCap": 843289.69,
-"mom12_1": -1.0,
+"mktCap": 421644.85,
+"mom12_1": -0.99,
 "momentum": false,
 "name": "Getty Images Holdings, Inc.",
 "netCash": -1374960000.0,
@@ -22248,8 +22248,8 @@
 "shares": 421644825.0,
 "splits": [],
 "us": true,
-"vol1y": 3.89,
-"vol3m": 7.39,
+"vol1y": 3.95,
+"vol3m": 7.49,
 "warnings": []
 },
 "GEV": {
@@ -22365,7 +22365,7 @@
 "GH": {
 "beta": 1.06,
 "cash": 1026848000.0,
-"chg52": 72.4,
+"chg52": 72.41,
 "cik": 1576280,
 "cr": 3.6,
 "de": null,
@@ -22381,7 +22381,7 @@
 "loc": "US-CA",
 "ma200": 141.52,
 "margin": -37.93,
-"mktCap": 23878651677.95,
+"mktCap": 23879326704.1,
 "mom12_1": 0.54,
 "momentum": true,
 "name": "Guardant Health, Inc.",
@@ -22459,7 +22459,7 @@
 "GIII": {
 "beta": 0.88,
 "cash": 170500000.0,
-"chg52": -13.24,
+"chg52": -13.23,
 "cik": 821002,
 "cr": 2.16,
 "de": 0.16,
@@ -22475,7 +22475,7 @@
 "loc": "US-NY",
 "ma200": 30.82,
 "margin": 0.98,
-"mktCap": 1124865213.55,
+"mktCap": 1125079560.11,
 "mom12_1": 0.05,
 "momentum": false,
 "name": "G III APPAREL GROUP LTD /DE/",
@@ -23735,7 +23735,7 @@
 "GTBIF": {
 "beta": 0.84,
 "cash": 316000000.0,
-"chg52": -50.32,
+"chg52": -52.83,
 "cik": 1795139,
 "cr": 2.57,
 "de": 0.15,
@@ -23749,19 +23749,19 @@
 "gradeA": false,
 "jump5d63": 0.19,
 "loc": "US-IL",
-"ma200": 6.98,
+"ma200": 6.97,
 "margin": 7.94,
-"mom12_1": -0.23,
+"mom12_1": -0.27,
 "momentum": false,
 "name": "Green Thumb Industries Inc.",
 "netCash": 38679000.0,
 "netIncome": 98651000.0,
 "oneOff": false,
 "opIncome": 104834000.0,
-"pe": 13.28,
+"pe": 13.24,
 "peg": 0.28,
 "period": "CY2026Q3",
-"price": 3.85,
+"price": 3.84,
 "revenue": 1242414000.0,
 "roe": 5.34,
 "salesQ": 11.34,
@@ -30069,7 +30069,7 @@
 "KTOS": {
 "beta": 1.2,
 "cash": 1404300000.0,
-"chg52": -57.98,
+"chg52": -57.97,
 "cik": 1069258,
 "cr": 5.42,
 "de": null,
@@ -30085,7 +30085,7 @@
 "loc": "US-TX",
 "ma200": 51.59,
 "margin": 1.34,
-"mktCap": 6326931150.16,
+"mktCap": 6327872718.79,
 "mom12_1": -0.66,
 "momentum": false,
 "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
@@ -30094,10 +30094,10 @@
 "oneOff": false,
 "opIncome": 6400000.0,
 "pb": 1.83,
-"pe": 280.04,
+"pe": 280.08,
 "peg": null,
 "period": "CY2026Q3",
-"price": 33.6,
+"price": 33.61,
 "ps": 3.84,
 "revenue": 1646700000.0,
 "roe": 0.81,
@@ -31677,7 +31677,7 @@
 "LNWO": {
 "beta": 1.01,
 "cash": 139000000.0,
-"chg52": -25.14,
+"chg52": -24.99,
 "cik": 750004,
 "cr": 1.69,
 "de": 11.62,
@@ -31693,7 +31693,7 @@
 "loc": "US-NV",
 "ma200": 82.83,
 "margin": null,
-"mktCap": 5997893589.0,
+"mktCap": 6009836118.0,
 "mom12_1": -0.25,
 "momentum": false,
 "name": "Light & Wonder, Inc.",
@@ -31701,11 +31701,11 @@
 "netIncome": null,
 "oneOff": false,
 "opIncome": 677000000.0,
-"pb": 14.18,
-"pe": 20.59,
+"pb": 14.21,
+"pe": 20.63,
 "peg": null,
 "period": "CY2026Q3",
-"price": 77.85,
+"price": 78.0,
 "ps": 1.8,
 "revenue": 3332000000.0,
 "roe": null,
@@ -32990,7 +32990,7 @@
 "MCRI": {
 "beta": 0.73,
 "cash": 137407000.0,
-"chg52": 7.31,
+"chg52": 7.32,
 "cik": 907242,
 "cr": 1.17,
 "de": null,
@@ -33006,7 +33006,7 @@
 "loc": "US-NV",
 "ma200": 115.16,
 "margin": 20.35,
-"mktCap": 1851690293.51,
+"mktCap": 1851778425.0,
 "mom12_1": 0.08,
 "momentum": false,
 "name": "MONARCH CASINO & RESORT INC",
@@ -33019,7 +33019,7 @@
 "peg": 0.49,
 "period": "CY2026Q3",
 "price": 105.0,
-"ps": 3.27,
+"ps": 3.28,
 "revenue": 565415000.0,
 "roe": 20.4,
 "salesQ": 2.42,
@@ -37575,7 +37575,7 @@
 "NTGR": {
 "beta": 1.34,
 "cash": 178420000.0,
-"chg52": -7.4,
+"chg52": -7.38,
 "cik": 1122904,
 "cr": 2.48,
 "de": null,
@@ -37591,7 +37591,7 @@
 "loc": "US-CA",
 "ma200": 22.86,
 "margin": -4.92,
-"mktCap": 596344054.23,
+"mktCap": 596475298.77,
 "mom12_1": -0.25,
 "momentum": false,
 "name": "NETGEAR, INC.",
@@ -43011,7 +43011,7 @@
 "PRAA": {
 "beta": 1.11,
 "cash": 139096000.0,
-"chg52": -36.16,
+"chg52": -36.13,
 "cik": 1185348,
 "cr": null,
 "de": 3.48,
@@ -43029,7 +43029,7 @@
 "loc": "US-VA",
 "ma200": 17.24,
 "margin": 12.07,
-"mktCap": 421254049.28,
+"mktCap": 421442329.72,
 "mom12_1": -0.4,
 "momentum": false,
 "name": "PRA GROUP INC",
@@ -55103,7 +55103,7 @@
 "UPBD": {
 "beta": 1.01,
 "cash": 125097000.0,
-"chg52": 74.55,
+"chg52": 74.58,
 "cik": 933036,
 "cr": null,
 "de": null,
@@ -55119,7 +55119,7 @@
 "loc": "US-TX",
 "ma200": 20.33,
 "margin": 2.35,
-"mktCap": 1797170907.98,
+"mktCap": 1797462370.95,
 "mom12_1": 0.54,
 "momentum": true,
 "name": "UPBOUND GROUP, INC.",
@@ -56062,7 +56062,7 @@
 "VECO": {
 "beta": 1.52,
 "cash": 205321000.0,
-"chg52": 23.6,
+"chg52": 23.62,
 "cik": 103145,
 "cr": 3.87,
 "de": 0.25,
@@ -56078,7 +56078,7 @@
 "loc": "US-NY",
 "ma200": 48.26,
 "margin": 3.62,
-"mktCap": 2214190795.08,
+"mktCap": 2214496561.17,
 "mom12_1": 0.22,
 "momentum": false,
 "name": "VEECO INSTRUMENTS INC",
@@ -56087,7 +56087,7 @@
 "oneOff": false,
 "opIncome": 21929000.0,
 "pb": 2.4,
-"pe": 90.54,
+"pe": 90.55,
 "peg": null,
 "period": "CY2026Q3",
 "price": 36.22,
@@ -57047,7 +57047,7 @@
 "VREOF": {
 "beta": 0.89,
 "cash": 106800000.0,
-"chg52": -72.36,
+"chg52": -74.67,
 "cik": 1771706,
 "cr": 1.96,
 "de": null,
@@ -57061,19 +57061,19 @@
 "gradeA": false,
 "jump5d63": 0.43,
 "loc": "US-MN",
-"ma200": 10.17,
+"ma200": 10.13,
 "margin": -9.62,
-"mom12_1": -0.69,
+"mom12_1": -0.71,
 "momentum": false,
 "name": "Vireo Growth Inc.",
 "netCash": null,
 "netIncome": -64813908.0,
 "oneOff": false,
 "opIncome": 8451517.0,
-"pe": 4.49,
+"pe": 4.52,
 "peg": null,
 "period": "CY2026Q3",
-"price": 4.71,
+"price": 4.75,
 "revenue": 673669268.0,
 "roe": -17.49,
 "salesQ": 176.66,
@@ -60659,7 +60659,7 @@
 "name": "Low-beta value/quality: cheap, safe, high quality, large",
 "picks": [
 {
-"beta": 0.5118285190998665,
+"beta": 0.5118277219350007,
 "de": 0.23193339729503884,
 "flags": [],
 "mktCap": 65393475589.35864,
@@ -60672,7 +60672,7 @@
 "t": "ALL"
 },
 {
-"beta": 0.5083065827684042,
+"beta": 0.508305948553067,
 "de": 0.1864126652748782,
 "flags": [],
 "mktCap": 33633277616.17755,
@@ -60685,7 +60685,7 @@
 "t": "ACGL"
 },
 {
-"beta": 0.5730776562369995,
+"beta": 0.5730769266773513,
 "de": 0.2318126423991946,
 "flags": [],
 "mktCap": 34571203637.72763,
@@ -60698,7 +60698,7 @@
 "t": "HIG"
 },
 {
-"beta": 0.27632143880990057,
+"beta": 0.2763215251077699,
 "de": 0.24370201636716443,
 "flags": [],
 "mktCap": 38953779332.525024,
@@ -60711,7 +60711,7 @@
 "t": "CBOE"
 },
 {
-"beta": 0.7685593478457369,
+"beta": 0.7685589435658131,
 "de": 0.4051343080584835,
 "flags": [],
 "mktCap": 81459561187.74414,
@@ -60724,7 +60724,7 @@
 "t": "ADBE"
 },
 {
-"beta": 0.4491132804021953,
+"beta": 0.4491130373449963,
 "de": 0.11265029214840074,
 "flags": [],
 "mktCap": 183137634153.66132,
@@ -60737,7 +60737,7 @@
 "t": "TMUS"
 },
 {
-"beta": 0.6027689777887326,
+"beta": 0.6027687258173433,
 "de": 0.17441535451411536,
 "flags": [],
 "mktCap": 153534381448.49268,
@@ -60750,7 +60750,7 @@
 "t": "TJX"
 },
 {
-"beta": 1.0356041616186558,
+"beta": 1.0356056493284305,
 "de": 0.0,
 "flags": [],
 "mktCap": 10156037107.744751,
@@ -60763,7 +60763,7 @@
 "t": "LULU"
 },
 {
-"beta": 0.702279538853364,
+"beta": 0.7022790066951886,
 "de": 0.10539182398478882,
 "flags": [],
 "mktCap": 27107924699.15428,
@@ -60776,7 +60776,7 @@
 "t": "CTSH"
 },
 {
-"beta": 0.8004101670408551,
+"beta": 0.8004103235728817,
 "de": 0.15104318672010136,
 "flags": [],
 "mktCap": 61890847286.20834,
@@ -60807,7 +60807,7 @@
 }
 },
 "startDate": "2026-11-29",
-"weeksLogged": 4
+"weeksLogged": 5
 },
 "composite-v1": {
 "description": "Our own equation (built 2026-11-29). Six factors with long research records, equal weights, never tuned: return on equity (high), net margin (high), P/E (low, i.e. high earnings yield), debt/equity (low), 12-1 momentum (12-month return skipping the latest month; high), 1-year volatility (low). Every US company with revenue of $1B+ and positive earnings is ranked on each factor; the average rank decides. Top 20, at most 3 from one industry. Frozen: to change anything, add composite-v2 with a new start date.",
@@ -61124,7 +61124,7 @@
 }
 },
 "startDate": "2026-11-29",
-"weeksLogged": 4
+"weeksLogged": 5
 },
 "composite-v2": {
 "description": "Same equation as composite-v1 (six equal-weight factors: ROE, margin, low P/E, low debt, 12-1 momentum, low volatility; US companies with $1B+ revenue and positive earnings; top 20, at most 3 per 2-digit SIC group), plus two fixes found on v1's first day, before any result existed: (1) at most 3 energy companies in total (oil & gas, refining, oilfield equipment, pipelines, gas utilities, petroleum wholesale), because v1 picked 7 across different SIC groups; (2) only companies incorporated in a US state (SEC stateOfIncorporation), because v1 picked TechnipFMC, a UK plc headquartered in Houston, which breaks the no-foreign rule. Frozen 2026-12-02. composite-v1 keeps running unchanged for comparison.",
@@ -61437,7 +61437,7 @@
 }
 },
 "startDate": "2026-12-02",
-"weeksLogged": 3
+"weeksLogged": 4
 },
 "gradeA-v1": {
 "description": "The playbook's Grade A rules as a strategy so the composite score has a fair comparison: Quality screen (ROE > 15, margin > 10, 5-year EPS growth > 10, debt/equity < 0.5), P/E above 0 and at most 25, above the 200-day average and up 0-60% over a year, revenue $500M+, no red flags, US. Top 20 by market value. Frozen 2026-11-29.",
@@ -61583,7 +61583,7 @@
 }
 },
 "startDate": "2026-11-29",
-"weeksLogged": 4
+"weeksLogged": 5
 },
 "gradeA-v2": {
 "description": "Grade A rules version v2-2026-11-30: same as v1 but excluding banks, credit firms, insurers and holding companies/REITs, whose accounting doesn't fit ROE / margin / debt tests. Top 20 by revenue (always known; market value is missing for some companies, which silently dropped A. O. Smith on day one). Frozen 2026-11-30; v1 keeps running for comparison.",
@@ -61642,7 +61642,7 @@
 }
 },
 "startDate": "2026-11-30",
-"weeksLogged": 4
+"weeksLogged": 5
 },
 "steven-smallcap-v1": {
 "description": "From a social-media investing class (Nov 2026): profitable business with a net margin of at least 8%, price under 2x sales, market value $300M to $3B, debt under half of equity, US companies only, and nothing whose profits look inflated by a one-off (asset sale, tiny prior-year base). Ranked by lowest price-to-sales, then highest margin, then most net cash; top 15, at most 3 per industry. Scored against small companies (IWM), the fair yardstick. Backtest 2012-2025 (non-blind, survivorship-biased): about even with IWM and no better than cheap small caps without the quality rules.",
@@ -61863,7 +61863,7 @@
 }
 },
 "startDate": "2026-11-29",
-"weeksLogged": 4
+"weeksLogged": 5
 }
 }
 }
