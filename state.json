@@ -58,85 +58,85 @@
   }
  ],
  "lastCounts": {
-  "checked": 1319,
-  "new": 18,
+  "checked": 1323,
+  "new": 1,
   "pushed": 0
  },
- "lastRun": "2026-12-30T16:56:26+00:00",
+ "lastRun": "2026-12-30T17:00:19+00:00",
  "news_count": {},
  "news_count_day": "2026-12-30",
  "quotes": {
   "ADBE": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -1.09,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -1.16,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 205.01,
-   "price": 202.77,
+   "price": 202.63,
    "src": "Yahoo Finance chart API",
-   "weekPct": -1.52
+   "weekPct": -1.58
   },
   "AEM": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -1.33,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -1.56,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 166.67,
-   "price": 164.46,
+   "price": 164.07,
    "src": "Yahoo Finance chart API",
-   "weekPct": -1.75
+   "weekPct": -1.98
   },
   "AVGO": {
-   "asOf": "2026-12-30T16:56+00:00",
-   "currency": "USD",
-   "dayPct": -0.41,
-   "fetchedAt": "2026-12-30T16:56+00:00",
-   "lastBar": "2026-12-30",
-   "prevClose": 397.98,
-   "price": 396.35,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 1.91
-  },
-  "CBOE": {
-   "asOf": "2026-12-30T16:55+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
    "dayPct": -0.4,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "fetchedAt": "2026-12-30T17:00+00:00",
+   "lastBar": "2026-12-30",
+   "prevClose": 397.98,
+   "price": 396.395,
+   "src": "Yahoo Finance chart API",
+   "weekPct": 1.92
+  },
+  "CBOE": {
+   "asOf": "2026-12-30T16:58+00:00",
+   "currency": "USD",
+   "dayPct": -0.45,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 379.87,
-   "price": 378.36,
+   "price": 378.165,
    "src": "Yahoo Finance chart API",
-   "weekPct": 1.72
+   "weekPct": 1.66
   },
   "DINO": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -0.63,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -0.61,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 90.0,
-   "price": 89.43,
+   "price": 89.45,
    "src": "Yahoo Finance chart API",
-   "weekPct": 1.13
+   "weekPct": 1.15
   },
   "FSS": {
-   "asOf": "2026-12-30T16:55+00:00",
+   "asOf": "2026-12-30T16:59+00:00",
    "currency": "USD",
-   "dayPct": -0.65,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -0.74,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 122.41,
-   "price": 121.62,
+   "price": 121.51,
    "src": "Yahoo Finance chart API",
-   "weekPct": -1.04
+   "weekPct": -1.13
   },
   "GC=F": {
    "asOf": "2026-12-30T16:04+00:00",
    "currency": "USD",
    "dayPct": -0.58,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 3564.2,
    "price": 3543.7,
@@ -144,131 +144,131 @@
    "weekPct": -1.76
   },
   "GLD": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -0.51,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -0.71,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 324.24,
-   "price": 322.6,
+   "price": 321.924,
    "src": "Yahoo Finance chart API",
-   "weekPct": -2.15
+   "weekPct": -2.35
   },
   "IWM": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -1.41,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -1.5,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 266.58,
-   "price": 262.81,
+   "price": 262.58,
    "src": "Yahoo Finance chart API",
-   "weekPct": -1.04
+   "weekPct": -1.13
   },
   "MATX": {
    "asOf": "2026-12-30T16:56+00:00",
    "currency": "USD",
-   "dayPct": -0.05,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": 0.05,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 200.11,
-   "price": 200.0,
+   "price": 200.21,
    "src": "Yahoo Finance chart API",
-   "weekPct": 1.71
+   "weekPct": 1.82
   },
   "MLI": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -2.03,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -2.1,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 52.3,
-   "price": 51.24,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -1.33
-  },
-  "MP": {
-   "asOf": "2026-12-30T16:56+00:00",
-   "currency": "USD",
-   "dayPct": -2.84,
-   "fetchedAt": "2026-12-30T16:56+00:00",
-   "lastBar": "2026-12-30",
-   "prevClose": 42.77,
-   "price": 41.555,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 1.78
-  },
-  "NEM": {
-   "asOf": "2026-12-30T16:56+00:00",
-   "currency": "USD",
-   "dayPct": -1.28,
-   "fetchedAt": "2026-12-30T16:56+00:00",
-   "lastBar": "2026-12-30",
-   "prevClose": 106.37,
-   "price": 105.01,
+   "price": 51.2,
    "src": "Yahoo Finance chart API",
    "weekPct": -1.41
   },
-  "NVDA": {
-   "asOf": "2026-12-30T16:56+00:00",
+  "MP": {
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -2.18,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -2.64,
+   "fetchedAt": "2026-12-30T17:00+00:00",
+   "lastBar": "2026-12-30",
+   "prevClose": 42.77,
+   "price": 41.64,
+   "src": "Yahoo Finance chart API",
+   "weekPct": 1.98
+  },
+  "NEM": {
+   "asOf": "2026-12-30T17:00+00:00",
+   "currency": "USD",
+   "dayPct": -1.42,
+   "fetchedAt": "2026-12-30T17:00+00:00",
+   "lastBar": "2026-12-30",
+   "prevClose": 106.37,
+   "price": 104.86,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -1.55
+  },
+  "NVDA": {
+   "asOf": "2026-12-30T17:00+00:00",
+   "currency": "USD",
+   "dayPct": -2.19,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 140.11,
-   "price": 137.051,
+   "price": 137.04,
    "src": "Yahoo Finance chart API",
-   "weekPct": 1.57
+   "weekPct": 1.56
   },
   "PDD": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -1.71,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -1.75,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 88.15,
-   "price": 86.64,
+   "price": 86.61,
    "src": "Yahoo Finance chart API",
-   "weekPct": -3.01
+   "weekPct": -3.04
   },
   "PGR": {
-   "asOf": "2026-12-30T16:55+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -0.29,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -0.18,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 232.33,
-   "price": 231.665,
+   "price": 231.91,
    "src": "Yahoo Finance chart API",
-   "weekPct": 1.86
+   "weekPct": 1.97
   },
   "PHM": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -1.97,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -1.92,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 113.43,
-   "price": 111.195,
+   "price": 111.25,
    "src": "Yahoo Finance chart API",
-   "weekPct": -1.4
+   "weekPct": -1.35
   },
   "ROST": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T16:59+00:00",
    "currency": "USD",
-   "dayPct": -0.52,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -0.5,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 197.85,
-   "price": 196.82,
+   "price": 196.87,
    "src": "Yahoo Finance chart API",
-   "weekPct": 1.15
+   "weekPct": 1.18
   },
   "SEIC": {
    "asOf": "2026-12-30T16:55+00:00",
    "currency": "USD",
    "dayPct": -1.24,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 100.53,
    "price": 99.28,
@@ -279,7 +279,7 @@
    "asOf": "2026-12-30T16:04+00:00",
    "currency": "USD",
    "dayPct": -0.62,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 41.133,
    "price": 40.88,
@@ -287,101 +287,101 @@
    "weekPct": -0.24
   },
   "SLV": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -1.65,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -1.91,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 37.08,
-   "price": 36.47,
+   "price": 36.37,
    "src": "Yahoo Finance chart API",
-   "weekPct": -2.54
+   "weekPct": -2.81
   },
   "SPY": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -0.61,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -0.62,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 736.27,
-   "price": 731.75,
+   "price": 731.72,
    "src": "Yahoo Finance chart API",
-   "weekPct": 0.42
+   "weekPct": 0.41
   },
   "SSD": {
-   "asOf": "2026-12-30T16:46+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -1.41,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -1.57,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 182.03,
-   "price": 179.465,
+   "price": 179.17,
    "src": "Yahoo Finance chart API",
-   "weekPct": -1.19
+   "weekPct": -1.35
   },
   "TMUS": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T17:00+00:00",
    "currency": "USD",
-   "dayPct": -1.14,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -1.26,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 171.6,
-   "price": 169.64,
+   "price": 169.43,
    "src": "Yahoo Finance chart API",
-   "weekPct": 0.35
+   "weekPct": 0.22
   },
   "TRV": {
-   "asOf": "2026-12-30T16:56+00:00",
-   "currency": "USD",
-   "dayPct": -0.67,
-   "fetchedAt": "2026-12-30T16:56+00:00",
-   "lastBar": "2026-12-30",
-   "prevClose": 388.22,
-   "price": 385.63,
-   "src": "Yahoo Finance chart API",
-   "weekPct": 0.49
-  },
-  "TSM": {
-   "asOf": "2026-12-30T16:56+00:00",
-   "currency": "USD",
-   "dayPct": 0.04,
-   "fetchedAt": "2026-12-30T16:56+00:00",
-   "lastBar": "2026-12-30",
-   "prevClose": 342.59,
-   "price": 342.715,
-   "src": "Yahoo Finance chart API",
-   "weekPct": -1.26
-  },
-  "VTI": {
-   "asOf": "2026-12-30T16:56+00:00",
+   "asOf": "2026-12-30T16:59+00:00",
    "currency": "USD",
    "dayPct": -0.63,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "fetchedAt": "2026-12-30T17:00+00:00",
+   "lastBar": "2026-12-30",
+   "prevClose": 388.22,
+   "price": 385.755,
+   "src": "Yahoo Finance chart API",
+   "weekPct": 0.53
+  },
+  "TSM": {
+   "asOf": "2026-12-30T17:00+00:00",
+   "currency": "USD",
+   "dayPct": -0.04,
+   "fetchedAt": "2026-12-30T17:00+00:00",
+   "lastBar": "2026-12-30",
+   "prevClose": 342.59,
+   "price": 342.46,
+   "src": "Yahoo Finance chart API",
+   "weekPct": -1.33
+  },
+  "VTI": {
+   "asOf": "2026-12-30T17:00+00:00",
+   "currency": "USD",
+   "dayPct": -0.63,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 362.76,
-   "price": 360.48,
+   "price": 360.473,
    "src": "Yahoo Finance chart API",
-   "weekPct": 0.38
+   "weekPct": 0.37
   },
   "WRB": {
-   "asOf": "2026-12-30T16:54+00:00",
+   "asOf": "2026-12-30T16:58+00:00",
    "currency": "USD",
-   "dayPct": -0.56,
-   "fetchedAt": "2026-12-30T16:56+00:00",
+   "dayPct": -0.54,
+   "fetchedAt": "2026-12-30T17:00+00:00",
    "lastBar": "2026-12-30",
    "prevClose": 75.17,
-   "price": 74.75,
+   "price": 74.765,
    "src": "Yahoo Finance chart API",
-   "weekPct": 1.19
+   "weekPct": 1.21
   }
  },
  "quotesMeta": {
-  "at": "2026-12-30T16:56+00:00",
+  "at": "2026-12-30T17:00+00:00",
   "of": 28,
   "ok": 28
  },
  "quotesRatio": {
-  "asOf": "2026-12-30T16:56+00:00",
+  "asOf": "2026-12-30T17:00+00:00",
   "note": "COMEX front-month futures (usually 0-1.5% above spot)",
   "ratio": 86.69
  },
@@ -21938,6 +21938,7 @@
   "news:VxOGhuNEQ5X21vY2dmOUwtRXFSNkJzV21qZTZQV0ZXNVkwMXhORXhVeHM5VlVlRFVOLURDUVQ1YVFZOVpiZVFnWTFtcVlKazkyOWR0RzBSYjRBSmR2amlOOUI1V3JXQWVLbjd5RTNwYkUxMWwwNTFPcjFmZzhFUQ": "2026-12-02T17:00:20+00:00",
   "news:VxRWtfUFBiSWkyR0VmUEU2ZWQwMjhJOGNwX0lkTjB3cUhhOUV5aUxEUVNfVVVhVzRFaGVlR1RkbjZ0d05fWXBHT1VXaFVLUVUwMUE5ZjR4eDJOS2ttMUVQbExqSnkzOGpaVHFKQ2d2QnktSVJZYVRseThOSzNiVA": "2026-11-24T20:30:14+00:00",
   "news:VxRkdZekxtME9mSzVJNDItMlZDRXZ5NEJLZlR3SmhPcG8xMGVDejVRN3RPWGlQSTBFV0djRElHZzFfa3dJX2ZpNmhldHctekp5cXZuckJXRmRZWm1BaVpIMUVRUWtDWU1pSVN2WGU4cEI3eE05bWlKNnB2S214cw": "2026-12-28T20:30:16+00:00",
+  "news:VxZzdZbGRJWDZzdUpKZkg2TkxMZEVjMEVnX3ZBa1pic1o0SVRKOGhCSHVDMkFsak1abkROVmptSzkzdHV0QjE2bGxEbVRKdC0xaDU3akU2QndycDhPNm1MUkRtZXQ5aThUcnZ5TW9lVVdpT05TZGZOMHozdlN4OA": "2026-12-30T17:00:19+00:00",
   "news:Vxc2VPUVNtemRGdzkzd0NtTVA4TDJPV3R0YnBOLTFJcGxEc1ZhQ2RGQ1A5MGo2dXlQQXBNbnpwVFRGRHpUMUYzbm9ta0IyeWplczRkRWdpcmZkR25IaVJkdGEzbHpaY1ItaGVObUtUOVhoaGoxMk5xUEhCVmZPVQ": "2026-12-30T16:00:32+00:00",
   "news:VxcUdJYmhXWHhESjZUSFBOY2xGZjJTWDZlZktFTVJvOWdoekxVTEpPeWNWTGY5ZUdGUERFTDVkSF82VFVqQjQ3ZnJwZkdxVjRtTW84dmNBYkZiX1RwRC1ZU2NnbFViZi01aWJwY1RHZ2xOTFpOUEt0c21uMW43Tw": "2026-12-01T14:00:20+00:00",
   "news:VxdDY2d1VpeWlSeDZRei0yMklzMzc0U3QtT3NZdmtobVlCUXpfbkhLOXhaWlJxd2FXUGx0QWtXdTVEeHhDd281Rk1USkRBRUg4eEFhdHVySjE5SXpZOUdCalNXZ28zYUswNDJKbjJFRVJNazNXcl9oRjhUaVdlOQ": "2026-12-11T14:30:20+00:00",
@@ -38284,7 +38285,7 @@
   "gradeSeen": "2026-12-28",
   "lastScan": {
    "alerts": 0,
-   "at": "2026-12-30T16:56:26+00:00",
+   "at": "2026-12-30T17:00:19+00:00",
    "quotes": 37,
    "tickers": 37
   },
